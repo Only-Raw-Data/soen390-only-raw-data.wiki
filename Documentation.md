@@ -18,7 +18,7 @@ usability targets.)
 (Define release goals, milestone dates, version control strategy, and deployment
 phases. Align release features with user priorities and project timelines.)
 
-[Sprint 1](url)
+[Sprint 1](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Sprint-1)
 
 ##  Sprint 2
 
