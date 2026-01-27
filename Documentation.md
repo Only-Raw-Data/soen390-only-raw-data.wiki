@@ -18,9 +18,7 @@ usability targets.)
 (Define release goals, milestone dates, version control strategy, and deployment
 phases. Align release features with user priorities and project timelines.)
 
-## Sprint 1
-### Date : January 12- 25
-### Sprint Goal
+[Sprint 1](url)
 
 ##  Sprint 2
 
