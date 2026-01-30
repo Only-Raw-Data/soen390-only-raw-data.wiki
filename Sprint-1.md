@@ -29,3 +29,16 @@ We will update issue tasks more regularly to improve coordination and transparen
 Do less of:
 The Project Manager will reduce micromanagement and instead support the team by facilitating communication and removing blockers. The team will also reduce unstructured work and follow sprint plans more closely.
 ## Product Owner Feedback
+* Create a new US for importing classes from Concordia API (a way for user)
+* Adjust acceptance criteria to be verifiable
+* Start filling your wiki page
+* Define all tasks that takes time and deserve some story points
+* Define personas
+* In mockups, focus on features that you are going to implement in the next sprint (don't forget to annotate them with explanations and corresponding user stories)
+* Adjustments in domain model (path segment, POIs, etc)
+* Adjust the component diagram (think about backend component, and make the whole diagram more fine-grained)
+* Start preparing class diagram and design patterns 
+* Have a detailed R&D and write the wiki page about external libraries (pros and cons)
+* Send a link to your planning result (with sub-tasks defined, having story points)
+* Have the retro session and report the results (follow the columns mentioned in the documentation template)
+* Explain why you could not generate the burndown chart for sprint 1 (have a perfect one for sprint 2)
