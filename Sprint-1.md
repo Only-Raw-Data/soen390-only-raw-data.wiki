@@ -21,10 +21,10 @@ Start doing:
 The team will stand during scrums to keep meetings short and focused. We will also define clearer acceptance criteria before starting tasks and provide more detailed updates when moving tasks on JIRA. Additionally, we will take time to better follow Agile practices such as proper sprint planning and task breakdown.
 
 Stop doing:
-We will avoid non-work-related distractions during group work sessions to stay focused and productive. We will also stop delaying task updates until the end of the sprint.
+We will avoid non-work-related distractions during group work sessions to stay focused and productive. We will also stop delaying task updates until the end of the sprint. We will also stop doing task without opening issues.
 
 Do more of:
-We will update JIRA tasks more regularly to improve coordination and transparency. The team will also communicate earlier when blocked and collaborate more to support members who are still learning Agile practices.
+We will update issue tasks more regularly to improve coordination and transparency. The team will also communicate earlier when blocked and collaborate more to support members who are still learning Agile practices.
 
 Do less of:
 The Project Manager will reduce micromanagement and instead support the team by facilitating communication and removing blockers. The team will also reduce unstructured work and follow sprint plans more closely.
