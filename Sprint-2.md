@@ -7,6 +7,8 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 ## Burndown
 ## Sprint Retrospective
 
+During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request.
+
 Keep doing:
 Daily scrums continued to improve visibility on everyone’s progress and helped surface blockers early. Peer reviews were also valuable for maintaining code quality and knowledge sharing. The team will keep using the Discord channel as the main communication hub to stay aligned.
 
