@@ -10,6 +10,10 @@ From a design perspective, the sprint emphasized defining the domain model, crea
 
 Finally, the team invested time in planning epics, refining user stories, and preparing Sprint 2 tasks, ensuring the next sprint starts with clear priorities, acceptance criteria, and workload distribution.Some of the stories were pushed to the following sprints since our team had minimal capacity because of the hackathon weekend where most of our developers participated in the event.
 ## Sprint Stats
+
+
+
+
 ## Burndown
 ## Sprint Retrospective
 Sprint 1 was a learning experience for the team as we adjusted to working together in an Agile environment. Since several team members are new to Agile practices, coordination was sometimes challenging, and we did not always follow Agile processes consistently. This sprint helped us identify important areas to improve in communication, planning, and collaboration.
