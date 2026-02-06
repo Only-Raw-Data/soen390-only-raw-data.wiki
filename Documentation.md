@@ -36,13 +36,11 @@ architectural decisions.)
 
 ## 4.2 Domain Model
 
-(Represent key entities and their relationships relevant to the campus navigation
-system.)
+![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/Domain_Model.png)
 
 ## 4.3 Component Diagram
 
-(Visualize the interaction between core components such as user interface,
-location services, data management, and backend API.)
+![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/Component_Diagram.png)
 
 ## 4.4 ER Diagram
 
