@@ -8,7 +8,7 @@ The team also configured GitHub Projects to support Agile sprint planning and ta
 
 From a design perspective, the sprint emphasized defining the domain model, creating the component diagram, and developing user personas to better understand system interactions and target users. These artifacts helped clarify system architecture and align the team on functional expectations.
 
-Finally, the team invested time in planning epics, refining user stories, and preparing Sprint 2 tasks, ensuring the next sprint starts with clear priorities, acceptance criteria, and workload distribution.
+Finally, the team invested time in planning epics, refining user stories, and preparing Sprint 2 tasks, ensuring the next sprint starts with clear priorities, acceptance criteria, and workload distribution.Some of the stories were pushed to the following sprints since our team had minimal capacity because of the hackathon weekend where most of our developers participated in the event.
 ## Sprint Stats
 ## Burndown
 ## Sprint Retrospective
