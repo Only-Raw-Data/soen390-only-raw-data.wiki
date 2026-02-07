@@ -26,3 +26,16 @@ We will spread work more evenly throughout the sprint instead of bunching it nea
 Do less of:
 The team will reduce last-minute work by planning ahead and managing time better across the sprint. The Project Manager will also reduce micromanagement and focus more on facilitating communication and removing blockers. We will also reduce unstructured work and follow sprint plans more closely.
 ## Product Owner Feedback
+* It is crucial for everybody to attend the meeting, not only for respecting others, but also you were responsible for some tasks that you may be asked during the meeting.
+* Add personas for people with disability (1 for mobility, 1 for other types of disability) 
+* Add class diagram and design pattern in wiki page before release 1 deadline 
+* Add research result of external libraries in wiki
+* Have dedicated meetings for retrospective
+* I think the most important part in your project and team which needs to be adjusted is your board: 1- Story points needs to be assigned to all items that takes time from a team member. If user story does not have sub tasks, assign story point to it. If it is split into sub-tasks, assign story points to those sub-tasks instead of user story itself. If a task is defined without any user story (like course related jobs), it also needs story points. 2- Update the board regularly. Don't forget to put tasks in progress when you start them, and in finished when you close them. 3- You need to put some time daily for the project, instead of pushing all the work to the end of the sprint. With your current approach not only you fail to have a smooth progress in sprint (burndown chart), you may even fail to deliver all the planned tasks and features. 
+* Application: make red dots smaller (or make them disappeared on zoom out)
+* Report the story points in the burndown chart instead of the number of issues
+* Define an acceptance test issue for each user story
+* Prepare UI mockups for the next sprint
+* Define E2E for some of the features in sprint 2 before the release 1
+* PRs must pass Sonar gate before review
+* Keep track of the sonar for main branch (define regular tasks for addressing its issues)
