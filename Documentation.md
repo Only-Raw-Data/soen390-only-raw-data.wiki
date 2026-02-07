@@ -209,6 +209,75 @@ Maria is visiting campus for an open house. She is unfamiliar with university te
 - Parking and entrance guidance  
 - Large icons and clear labels  
 
+### Persona 5: Jordan — The Student with Mobility Impairment  
+
+- **Age:** 20  
+- **Program:** Psychology (Second year)  
+- **Tech Comfort:** High  
+- **Primary Device:** iPhone  
+
+#### Bio  
+Jordan uses a wheelchair due to a spinal cord injury. He is highly independent but faces daily challenges when moving between classes located in older campus buildings that aren’t always fully accessible. Jordan relies heavily on technology to plan routes and avoid facing unexpected barriers.  
+
+#### Goals  
+- Move across campus efficiently using accessible paths  
+- Avoid stairs, steep inclines, and heavy doors  
+- Quickly identify elevators and accessible entrances  
+
+#### Frustrations  
+- Maps that don’t include accessibility details  
+- Routes with unexpected stairs or blocked elevators  
+- Time lost rerouting when accessibility obstacles appear  
+
+#### Needs  
+- Accessibility-aware route planning  
+- Real-time updates on elevator/lift outages  
+- Visual indicators of accessible entrances and ramps  
+
+#### Quote  
+> “If I can trust the app to get me where I need to go without stairs or surprises, I’ll finally relax about getting to class on time.”  
+
+#### Design Implications  
+- Accessibility filters (e.g., “wheelchair-friendly route”)  
+- Routing algorithm that prioritizes ramps and elevators  
+- Clear visual cues for accessible infrastructure  
+
+---
+### Persona 6: Noor — The Student with Visual Impairment  
+
+- **Age:** 23  
+- **Program:** Political Science (Third year)  
+- **Tech Comfort:** High  
+- **Primary Device:** Android phone with screen reader  
+
+#### Bio  
+Noor has low vision and uses a screen reader and voice control to navigate apps. They are familiar with assistive technologies and expect apps to be accessible by default. Noor frequently uses navigation apps for outdoor travel but finds indoor navigation on campus difficult due to poor audio support.  
+
+#### Goals  
+- Access navigation through voice and audio feedback  
+- Understand building layouts through audio cues  
+- Navigate confidently indoors without needing visual input  
+
+#### Frustrations  
+- Poor screen reader compatibility  
+- Small touch targets and unlabeled map icons  
+- Visual-only instructions like “turn left at the statue”  
+
+#### Needs  
+- Full screen reader support  
+- Text-to-speech navigation and audio cues  
+- Large contrast-friendly text sizes and scalable UI  
+
+#### Quote  
+> “I don’t need to see the map — I need the app to talk me through it clearly and consistently.”  
+
+#### Design Implications  
+- WCAG-compliant design with ARIA labels for all UI elements  
+- Audio navigation mode (spoken turn-by-turn)  
+- Adjustable font size and high-contrast themes  
+- Reduced visual clutter and focus order optimized for screen readers
+
+
 ---
 
 ## 5.2 Equity
