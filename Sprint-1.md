@@ -13,7 +13,7 @@ Finally, the team invested time in planning epics, refining user stories, and pr
 
 | Story ID | Planned USP | Status |
 |----------|-------------|--------|
-| US 1.1.1 | 0 | PUSHED |
+| - | 0 | PUSHED |
 | **Total** | **0** | **0** |
 
 
