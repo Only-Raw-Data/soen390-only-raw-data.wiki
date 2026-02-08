@@ -448,8 +448,40 @@ The app is built for IOS users and Android users.
 
 ## 6.1 Unit Testing
 
-(Outline strategy for unit testing key components: navigation engine, map rendering,
-and data fetching modules.)
+### Overview
+
+Unit testing ensures that all critical components of the **Campus Guide** application
+which include the navigation engine, map rendering, and data fetching modules
+functions correctly and reliably across different environments.
+
+All tests follow the **Arrange–Act–Assert (AAA)** pattern:
+1. **Arrange** : set up test data, mocks, and render the component or hook.  
+2. **Act** : perform the user interaction or invoke the function under test.  
+3. **Assert** : verify that the output, state, or side effects match expectations.
+---
+
+### Mocking Strategy
+
+To isolate unit tests from platform-specific or network-dependent behavior,  
+external dependencies are mocked in `jest.setup.js`.
+
+---
+
+### Continuous Integration
+
+All unit tests are automatically executed via **GitHub Actions** on every push and pull request.
+
+```yaml
+- name: Run Tests
+  working-directory: campus-guide
+  run: npm test -- --coverage
+
+- name: Upload coverage reports to Codecov
+  uses: codecov/codecov-action@v4
+```
+
+Coverage data is uploaded to **Codecov** after each run to track and visualize  
+line, branch, and function coverage trends across the codebase.
 
 ## 6.2 Test Code Coverage
 
