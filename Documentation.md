@@ -11,6 +11,22 @@ be deployed. Outline the purpose and scope of the document.)
 constraints. Specify input/output expectations, system performance, and
 usability targets.)
 
+| # | US ID | Title | Story Points | Priority |
+|---|------|-------|--------------|----------|
+| #4 | US 1.1 | View SGW and Loyola Campuses | 2 | P0 |
+| #5 | US 1.2 | Switch Between Campuses | 3 | P0 |
+| #6 | US 1.3 | Distinguish Campus Buildings from City Buildings | 3 | P1 |
+| #8 | US 1.4 | See the Building I Am Currently Located In | 3 | P1 |
+| #9 | US 1.5 | View Additional Building Information | 2 | P1 |
+| #11 | US 2.1 | Select a Start and Destination | 5 | P0 |
+| #12 | US 2.2 | Use Current Building Location as Start | 5 | P0 |
+| #13 | US 2.3 | Show Directions on Map Using Google API | 8 | P0 |
+| #15 | US 2.4 | Support Directions Between Campuses | 13 | P1 |
+| #17 | US 2.5 | Transportation Modes | 8 | P2 |
+| #18 | US 2.6 | Find Upcoming Classroom Location | 5 | P1 |
+|     |      | **Total** | **57** |      |
+
+
 ---
 
 # 3. Release Planning
