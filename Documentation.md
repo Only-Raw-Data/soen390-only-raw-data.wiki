@@ -7,7 +7,7 @@ be deployed. Outline the purpose and scope of the document.)
 
 # 2. Requirements
 
-Backlog
+## Backlog
 | # | US ID | Title | User Need | Story Points | Priority |
 |---|------|-------|-----------|--------------|----------|
 | [#4](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/4) | US 1.1 | View SGW and Loyola Campus Maps | As a student, I want to view both SGW and Loyola campus maps so that I can navigate either campus easily. | 2 | P0 |
@@ -23,7 +23,7 @@ Backlog
 | [#20](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20) | US 2.6 | Concordia Shuttle Service | As a user, I want a shuttle service so that I can use the Concordia shuttle service efficiently. | 8 | P1 |
 |     |      | **Total** |  | **60** |      |
 
-Functional Requirements
+## Functional Requirements
 | FR ID | Related US | Functional Requirement |
 |------|------------|------------------------|
 | FR-1 | US 1.1 | The system shall display an interactive map of the SGW campus. |
@@ -47,6 +47,7 @@ Functional Requirements
 
 The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. In future releases, the system will allow users to have indoor navigation, see classes and upload their schedules. 
 
+## Non-Functional Requirements
 | NFR ID | Category | Non-Functional Requirement |
 |------|----------|----------------------------|
 | NFR-1 | Performance | The system shall load the campus map within 3 seconds on a standard mobile network connection. |
@@ -64,7 +65,7 @@ The system must satisfy user needs. To do so, the functional requirements will d
 
 The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
 
-Input and Output Expectations
+## Input and Output Expectations
 | Type | Description |
 |------|-------------|
 | Input | User-selected campus (SGW or Loyola) |
@@ -79,7 +80,7 @@ Input and Output Expectations
 | Output | Building information panel |
 | Output | Error or loading messages when services are unavailable |
 
-Technical Constraints
+## Technical Constraints
 | Constraint ID | Technical Constraint |
 |--------------|----------------------|
 | TC-1 | The application must support both iOS and Android platforms. |
