@@ -26,6 +26,29 @@ usability targets.)
 | [#20](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20) | US 2.6 | Concordia Shuttle Service | As a user, I want a shuttle service so that I can use the Concordia shuttle service efficiently. | 8 | P1 |
 |     |      | **Total** |  | **60** |      |
 
+Functional Requirements
+| FR ID | Related US | Functional Requirement |
+|------|------------|------------------------|
+| FR-1 | US 1.1 | The system shall display an interactive map of the SGW campus. |
+| FR-2 | US 1.1 | The system shall display an interactive map of the Loyola campus. |
+| FR-3 | US 1.2 | The system shall provide a toggle control allowing the user to switch between SGW and Loyola campus maps. |
+| FR-4 | US 1.3 | The system shall visually distinguish campus buildings from non-campus (city) buildings on the map. |
+| FR-5 | US 1.4 | The system shall determine the user’s approximate current location, subject to user permission. |
+| FR-6 | US 1.4 | The system shall identify and display the current or nearest campus building based on the user’s location. |
+| FR-7 | US 1.5 | The system shall allow the user to select a building on the map. |
+| FR-8 | US 1.5 | The system shall display additional information for a selected building (e.g., name, code, campus, address). |
+| FR-9 | US 2.1 | The system shall allow the user to select a start building. |
+| FR-10 | US 2.1 | The system shall allow the user to select a destination building. |
+| FR-11 | US 2.2 | The system shall allow the user to use their current location as the starting point. |
+| FR-12 | US 2.3 | The system shall request routing information from a directions service provider. |
+| FR-13 | US 2.3 | The system shall display the computed route visually on the map. |
+| FR-14 | US 2.4 | The system shall support route generation between SGW and Loyola campuses. |
+| FR-15 | US 2.5 | The system shall allow the user to select a transportation mode (e.g., walking, driving, public transit). |
+| FR-16 | US 2.5 | The system shall update route results based on the selected transportation mode. |
+| FR-17 | US 2.6 | The system shall display Concordia shuttle service information between SGW and Loyola campuses. |
+| FR-18 | US 2.6 | The system shall allow the user to view shuttle routes and stops on the map. |
+
+The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. In future releases, the system will allow users to have indoor navigation, see classes and upload their schedules. 
 
 
 
