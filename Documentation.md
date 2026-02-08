@@ -637,11 +637,11 @@ During Sprint 1, refactoring focused on cleaning and organizing the initial code
 
 ## Sprint 2 Refactorings
 
-| Refactoring Type | Commit |
-|------------------|--------|
-| Removed Unused Variable |  | [Removed Unused Variable](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141)
-| Extract Method  | | [Reduced Code Duplication](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141)
-| Removed Unused Imports / Move Method |  | [Unclutter imports](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141)
+| Refactoring Type | Link / PR |
+| :--- | :--- |
+| Removed Unused Variable | [Removed Unused Variable](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141) |
+| Extract Method | [Reduced Code Duplication](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141) |
+| Removed Unused Imports / Move Method | [Unclutter imports](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141) |
 
 ### Explanation
 
