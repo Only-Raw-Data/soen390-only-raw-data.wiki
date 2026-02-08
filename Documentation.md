@@ -416,8 +416,20 @@ Noor has low vision and uses a screen reader and voice control to navigate apps.
 
 ## 5.2 Equity
 
-(Address inclusivity and accessibility design principles. Consider visual contrast,
-language simplicity, and usability across diverse backgrounds and device types.)
+We will design the app with the goal of ensuring that users with physical disabilities, sensory needs, cognitive preferences, cultural backgrounds and device constraints can navigate the two campuses effectively and independently. 
+
+The app clearly specifies the accessibility status of each building, indicating if a building is accessible, if there is ramp for wheelchairs and if there are elevators. Icons will be added for users to quickly see the accessibility status.
+
+The app addresses equity for users who experience difficulty reading or cognitive overload. Language on the app is kept simple and icons are used when possible.
+
+To support users who are color-blind, the app avoids relying on color alone to express meaning. Accessibility indicators are reinforced using icons, labels and in text in addition to color coding.
+
+To support users who are deaf or have hearing difficulties, the app does not depend on audio cues to communicate with users. All critical content is provided visually. We will use text-based directions , instructions and notifications with symbols to indicate each type.
+
+The app is designed for all user such as current students and professors, but also for new users who are unfamiliar with both campuses. Directions indicate exactly where, to go. Every building lists the departments and services associated to them and gives an overview and sometimes a historical context behind the building.
+
+The app is built for IOS users and Android users.
+
 
 ---
 
