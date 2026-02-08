@@ -2,22 +2,27 @@
 
 # Introduction
 
- ## Project Summary
+## Project Summary
 
-  The **Concordia Campus Guide** is an interactive navigation and  information tool for Concordia University. It supports both the **Sir George      
-  Williams (SGW)** and **Loyola** campuses, helping students, staff, and visitors explore the campus
-  environment efficiently. The system provides features such as    
-  campus map
-  exploration, building search, route generation (both outdoor and 
-  indoor), shuttle
-  schedule integration, and directions to classes or points of     
-  interest.
+The **Concordia Campus Guide** is an interactive navigation and information tool
+designed for **Concordia University**. It supports both the **Sir George Williams
+(SGW)** and **Loyola** campuses, helping students, staff, and visitors efficiently
+explore the campus environment.
 
-  The project integrates the **Google Maps API** and
-  **OpenStreetMap** data to offer
-  accurate, real-time, GPS-based navigation. The platform is built 
-  as a mobile
-  application using **React Native** with **Expo**.
+The system provides several key features, including:
+- **Campus map exploration**
+- **Building search**
+- **Route generation** (both outdoor and indoor)
+- **Shuttle schedule integration**
+- **Directions to classes or points of interest**
+
+To deliver accurate and real-time navigation, the project integrates both the
+**Google Maps API** and **OpenStreetMap** data, ensuring reliable GPS-based guidance
+across all campus areas.
+
+The platform is developed as a **mobile application** using **React Native** with
+**Expo**, enabling cross-platform compatibility, modern UI design, and seamless
+performance on both Android and iOS devices.
 
 
 ## Objectives
