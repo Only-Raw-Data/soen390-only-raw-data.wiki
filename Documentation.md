@@ -441,8 +441,74 @@ Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen3
 
 # 8. Code Review Report
 
-(Summarize peer review process, adherence to coding standards, and key changes.)
+In this release, we chose the top five pull requests that had the most extensive and in-depth code reviews. Many of those PRs had discussions about code quality issues such as potential bugs, complex logic, questions about the best way to implement a feature, and more. The reviews were made directly on GitHub using inline comments on code snippets. All team members participated in the code review process.
 
+Pull Request #92 – US-1.3 - Distinguish Campus Buildings from City Buildings
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/92
+
+Issues discussed during code review:
+
+- Necessity of nullable checks for building IDs
+- Naming of a variable didn't specify what units it was using
+- Opportunities for improving code reusability
+
+How issues were resolved:
+
+- Clarified usage of optional chaining for graceful null handling
+- Explicitly stated units in variable name
+- Refactored code to enhance reusability based on feedback such has making a type
+
+Pull Request #101 – Added Shuttle Bus Schedule
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/101
+
+Issues discussed during code review:
+
+- Missing attribute in json allowed for a nullable variable
+- Unit tests not following AAA pattern
+
+How issues were resolved:
+
+- Added the attribute to avoid using the nullable type.
+- Refactored unit tests to follow AAA pattern.
+
+Pull Request #96 – US 1.5 Added Building Information
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/96
+
+Issues discussed during code review:
+
+- Presence of unused variables in component code
+- UI consistency and cleanup
+
+How issues were resolved:
+
+- Removed unused variables and cleaned up imports and props interface
+- Verified UI rendering for building information panel
+
+Pull Request #98 – [US-1.4] Add Locate Me Feature with Campus Building Detection
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/98
+
+Issues discussed during code review:
+
+- General utility functions were within component files
+- General type was being used in the type of a useState hook
+
+How issues were resolved:
+
+- Moved utility functions to a separate utils file for clear seperation of concerns
+- Created a type for 'success' | 'error' | 'info instead of putting it in the useState hook
+
+Pull Request #130 – US1.5-Fixed (View Additional Building Information)
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/130
+
+Issues discussed during code review:
+
+- Lack of clarifying comments distinguishing `selectedBuilding` (navigation) from `infoBuilding` (modal)
+- Naming consistency (`BuildingInfoPopupProps` vs `BuildingInformation`)
+
+How issues were resolved:
+
+- Added comprehensive comments explaining `selectedBuilding` (persistent bottom bar) versus `infoBuilding` (detailed modal)
+- Renamed props interface to match component name
 ---
 
 
