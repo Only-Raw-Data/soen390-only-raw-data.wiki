@@ -23,7 +23,7 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 
 ## Sprint Retrospective
 
-During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request. Although team is working well , team has to planned better to not ramp up a lot of work last minute which could cause more stress and less quality work leading to bugs. This sprint team has encountered more than 3 bugs. 
+During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request. Although team is working well , team has to planned better to not ramp up a lot of work last minute which could cause more stress and less quality work leading to bugs. This sprint team has encountered a big bug including many sonar issues.
 
 Keep doing:
 Keep communicating PRs and bugs through the channel discord. Team is pretty actif on the chat.
