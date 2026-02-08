@@ -11,20 +11,21 @@ be deployed. Outline the purpose and scope of the document.)
 constraints. Specify input/output expectations, system performance, and
 usability targets.)
 
-| # | US ID | Title | Story Points | Priority |
-|---|------|-------|--------------|----------|
-| [#4](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/4) | US 1.1 | View SGW and Loyola Campuses | 2 | P0 |
-| [#5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5) | US 1.2 | Switch Between Campuses | 3 | P0 |
-| [#6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/6) | US 1.3 | Distinguish Campus Buildings from City Buildings | 3 | P1 |
-| [#8](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/8) | US 1.4 | See the Building I Am Currently Located In | 3 | P1 |
-| [#9](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9) | US 1.5 | View Additional Building Information | 2 | P1 |
-| [#11](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11) | US 2.1 | Select a Start and Destination | 5 | P0 |
-| [#12](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/12) | US 2.2 | Use Current Building Location as Start | 5 | P0 |
-| [#13](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13) | US 2.3 | Show Directions on Map Using Google API | 8 | P0 |
-| [#15](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/15) | US 2.4 | Support Directions Between Campuses | 13 | P1 |
-| [#17](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17) | US 2.5 | Transportation Modes | 8 | P2 |
-| [#18](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/18) | US 2.6 | Find Upcoming Classroom Location | 5 | P1 |
-|     |      | **Total** | **57** |      |
+| # | US ID | Title | User Need | Story Points | Priority |
+|---|------|-------|-----------|--------------|----------|
+| [#4](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/4) | US 1.1 | View SGW and Loyola Campus Maps | As a student, I want to view both SGW and Loyola campus maps so that I can navigate either campus easily. | 2 | P0 |
+| [#5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5) | US 1.2 | Switch Between Campuses | As a user, I want a toggle button to switch between SGW and Loyola campuses so that I can quickly change views. | 3 | P0 |
+| [#6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/6) | US 1.3 | Distinguish Campus Buildings | As a user, I want campus buildings to be visually distinct from city buildings so that I can easily recognize university locations. | 3 | P1 |
+| [#8](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/8) | US 1.4 | Identify Current Building | As a user, I want to see the current building I am in so that I know my position on campus and move around easily. | 3 | P1 |
+| [#9](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9) | US 1.5 | View Building Information | As a user, I want to tap on a building to see additional information so that I can display additional information. | 2 | P1 |
+| [#11](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11) | US 2.1 | Select Start and Destination | As a user, I want to select start and destination buildings so that I can get directions between them. | 5 | P0 |
+| [#12](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/12) | US 2.2 | Use Current Location as Start | As a user, I want to use my current location as the starting point so that I don’t need to select it manually. | 5 | P0 |
+| [#13](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13) | US 2.3 | Display Directions on Map | As a user, I want to see directions displayed on the map so that I can follow the route visually. | 8 | P0 |
+| [#15](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/15) | US 2.4 | Directions Between Campuses | As a user, I want directions between SGW and Loyola and vice-versa so that I can travel between campuses. | 13 | P1 |
+| [#17](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17) | US 2.5 | Transportation Modes | As a user, I want to choose my transportation mode so that directions fit my travel method such as walking, using a car or public transportation. | 8 | P2 |
+| [#20](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20) | US 2.6 | Concordia Shuttle Service | As a user, I want a shuttle service so that I can use the Concordia shuttle service efficiently. | 8 | P1 |
+|     |      | **Total** |  | **60** |      |
+
 
 
 
