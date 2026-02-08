@@ -1,7 +1,63 @@
 # 1. Introduction
 
-(Provide a summary of the project, its objectives, and the context in which it will
-be deployed. Outline the purpose and scope of the document.)
+# Introduction
+
+## Project Summary
+
+The **Concordia Campus Guide** is an interactive navigation and information tool
+designed for **Concordia University**. It supports both the **Sir George Williams
+(SGW)** and **Loyola** campuses, helping students, staff, and visitors efficiently
+explore the campus environment.
+
+The system provides several key features, including:
+- **Campus map exploration**
+- **Building search**
+- **Route generation** (both outdoor and indoor)
+- **Shuttle schedule integration**
+- **Directions to classes or points of interest**
+
+To deliver accurate and real-time navigation, the project integrates both the
+**Google Maps API** and **OpenStreetMap** data, ensuring reliable GPS-based guidance
+across all campus areas.
+
+The platform is developed as a **mobile application** using **React Native** with
+**Expo**, enabling cross-platform compatibility, modern UI design, and seamless
+performance on both Android and iOS devices.
+
+
+## Objectives
+
+- Provide a **user-friendly digital map** for both SGW and Loyola campuses.  
+- Enable **outdoor and indoor directions** between buildings and rooms.  
+- Integrate **Google Calendar** or **Concordia’s Open Data** to generate class-related
+  routes.  
+- Offer **multi-modal navigation options** (walking, driving, public transit, and
+  Concordia shuttle).  
+- Improve **accessibility** through tailored directions for students with disabilities.  
+- Enhance the **overall campus experience** by including nearby points of interest and
+  real-time information.
+
+## Context of Deployment
+
+The Campus Guide will be deployed as a **web and/or mobile application** accessible to
+Concordia University students, staff, faculty, and visitors. It will assist new and
+existing users in navigating campus facilities, finding classrooms, and reaching their
+destinations efficiently across both campuses. The solution aligns with the
+university's goal of **digital transformation and improved student experience**.
+
+## Purpose and Scope of the Document
+
+This document defines the **purpose, objectives, and scope** of the Campus Guide
+project. It serves as an introduction to the project vision and contextual framework,
+intended for project stakeholders, developers, and decision-makers.
+
+**Scope includes:**
+- Providing an overview of the project’s goals and intended use.  
+- Establishing the deployment context and user environment.  
+- Outlining the core purpose and intended scope of the full requirements document.  
+
+This introduction forms the foundation for more detailed requirement specifications
+and technical documentation that will follow.
 
 ---
 
@@ -360,8 +416,20 @@ Noor has low vision and uses a screen reader and voice control to navigate apps.
 
 ## 5.2 Equity
 
-(Address inclusivity and accessibility design principles. Consider visual contrast,
-language simplicity, and usability across diverse backgrounds and device types.)
+We will design the app with the goal of ensuring that users with physical disabilities, sensory needs, cognitive preferences, cultural backgrounds and device constraints can navigate the two campuses effectively and independently. 
+
+The app clearly specifies the accessibility status of each building, indicating if a building is accessible, if there is ramp for wheelchairs and if there are elevators. Icons will be added for users to quickly see the accessibility status.
+
+The app addresses equity for users who experience difficulty reading or cognitive overload. Language on the app is kept simple and icons are used when possible.
+
+To support users who are color-blind, the app avoids relying on color alone to express meaning. Accessibility indicators are reinforced using icons, labels and in text in addition to color coding.
+
+To support users who are deaf or have hearing difficulties, the app does not depend on audio cues to communicate with users. All critical content is provided visually. We will use text-based directions , instructions and notifications with symbols to indicate each type.
+
+The app is designed for all user such as current students and professors, but also for new users who are unfamiliar with both campuses. Directions indicate exactly where, to go. Every building lists the departments and services associated to them and gives an overview and sometimes a historical context behind the building.
+
+The app is built for IOS users and Android users.
+
 
 ---
 
