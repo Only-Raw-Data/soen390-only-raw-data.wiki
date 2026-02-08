@@ -50,6 +50,23 @@ Functional Requirements
 
 The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. In future releases, the system will allow users to have indoor navigation, see classes and upload their schedules. 
 
+| NFR ID | Category | Non-Functional Requirement |
+|------|----------|----------------------------|
+| NFR-1 | Performance | The system shall load the campus map within 3 seconds on a standard mobile network connection. |
+| NFR-2 | Performance | Route calculation results shall be displayed within 2 seconds after start and destination selection, excluding external API failures. |
+| NFR-3 | Performance | The system shall maintain smooth map interaction (pan/zoom) without noticeable lag during normal usage. |
+| NFR-4 | Usability | Core actions (switch campus, select buildings, request directions) shall be achievable within 3 user interactions from the main screen. |
+| NFR-5 | Usability | The user interface shall be usable on common smartphone screen sizes without horizontal scrolling. |
+| NFR-6 | Reliability | If location access is denied, the system shall remain functional using manual building selection. |
+| NFR-7 | Reliability | The system shall display a clear error message when routing services are unavailable. |
+| NFR-8 | Security & Privacy | The system shall request user location access only with explicit user permission. |
+| NFR-9 | Security & Privacy | The system shall not persistently store precise user location data. |
+| NFR-10 | Security & Privacy | External API keys shall not be stored in source control and shall be loaded via secure configuration. |
+| NFR-11 | Maintainability | The system shall separate map rendering, routing logic, and UI components to support modular testing and maintenance. |
+| NFR-12 | Compatibility | The system shall support both SGW and Loyola campus geographic coordinates within a single application. |
+
+The system need to be efficient. being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
+
 
 
 ---
