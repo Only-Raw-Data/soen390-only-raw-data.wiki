@@ -639,9 +639,9 @@ During Sprint 1, refactoring focused on cleaning and organizing the initial code
 
 | Refactoring Type | Commit |
 |------------------|--------|
-| Extract Variable |  |
-| Extract Method (Mock Factory Pattern) | |
-| Extract Module / Move Method |  |
+| Removed Unused Variable |  | https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/141
+| Extract Method  | |
+| Removed Unused Imports / Move Method |  |
 
 ### Explanation
 
