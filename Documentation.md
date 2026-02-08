@@ -392,8 +392,18 @@ and data fetching modules.)
 
 ## 6.4 System/End-to-End Tests
 
-(Include automated or manual integrated tests validating complete flows:
-search > route > navigation > arrival.)
+## 6.4 System/End-to-End Tests
+
+End-to-End testing is implemented using [Maestro](https://docs.maestro.dev/) to validate complete user flows throughout the application. Each user story is tested and simulated by a separate Maestro test file, predicting user interactions across functional pages. Instructions to run automated UI tests are documented [here](https://github.com/Only-Raw-Data/soen390-only-raw-data?tab=readme-ov-file#end-to-end-testing-with-maestro).
+
+Maestro uses a system of assertion. At each stage, it is possible to halt execution to await an element's load, or the appearance of a specific section. The framework allows us to interact with elements by referencing their id or their inner text content. Maestro is the best fit for our needs due to its cross-platform compatibility and its beginner-friendly YML syntax, as well as the ease of [integration with GitHub CI](https://github.com/marketplace/actions/maestro-test-action)
+
+### Challenges
+* **Emulator performance / latency** - running tests on emulators sometimes caused slower response times or timing issues
+* **Network-dependent features** - features relying on live API calls could fail intermittently
+* **Test maintenance** - updates to UI components sometimes break multiple end-to-end tests, requiring frequent updates to selectors or test scripts
+
+Maestro allows us to cover both typical usage and edge cases, such as searching for non existent buildings with checks like `assertNotVisible`.
 
 ## 6.5 Usability Testing
 
