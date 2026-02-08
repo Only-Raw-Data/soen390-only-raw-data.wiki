@@ -4,6 +4,17 @@
 ## Sprint Summary
 This sprint was focused on delivering feature 1 and feature 2. This sprint we had coordination problem on the first week. We had to take time to properly set up the project planning. This sprint we also had to setup the sonarqube and code coverage. 
 ## Sprint Stats
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| - | 0 | PUSHED |
+| **Total** | **0** | **0** |
 ## Burndown
 <img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/a2def7be-e69a-4c06-9c9b-3abb759bc191" />
 
