@@ -11,7 +11,10 @@ From a design perspective, the sprint emphasized defining the domain model, crea
 Finally, the team invested time in planning epics, refining user stories, and preparing Sprint 2 tasks, ensuring the next sprint starts with clear priorities, acceptance criteria, and workload distribution.Some of the stories were pushed to the following sprints since our team had minimal capacity because of the hackathon weekend where most of our developers participated in the event.
 ## Sprint Stats
 
-
+| Story ID | Planned USP | Status |
+|----------|-------------|--------|
+| **US1.1.1** | 2 | DONE |
+| **Total** | **2** | **2** |
 
 
 ## Burndown
