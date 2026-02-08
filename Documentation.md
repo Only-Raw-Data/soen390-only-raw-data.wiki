@@ -1,7 +1,58 @@
 # 1. Introduction
 
-(Provide a summary of the project, its objectives, and the context in which it will
-be deployed. Outline the purpose and scope of the document.)
+# Introduction
+
+ ## Project Summary
+
+  The **Concordia Campus Guide** is an interactive navigation and  information tool for Concordia University. It supports both the **Sir George      
+  Williams (SGW)** and **Loyola** campuses, helping students, staff, and visitors explore the campus
+  environment efficiently. The system provides features such as    
+  campus map
+  exploration, building search, route generation (both outdoor and 
+  indoor), shuttle
+  schedule integration, and directions to classes or points of     
+  interest.
+
+  The project integrates the **Google Maps API** and
+  **OpenStreetMap** data to offer
+  accurate, real-time, GPS-based navigation. The platform is built 
+  as a mobile
+  application using **React Native** with **Expo**.
+
+
+## Objectives
+
+- Provide a **user-friendly digital map** for both SGW and Loyola campuses.  
+- Enable **outdoor and indoor directions** between buildings and rooms.  
+- Integrate **Google Calendar** or **Concordia’s Open Data** to generate class-related
+  routes.  
+- Offer **multi-modal navigation options** (walking, driving, public transit, and
+  Concordia shuttle).  
+- Improve **accessibility** through tailored directions for students with disabilities.  
+- Enhance the **overall campus experience** by including nearby points of interest and
+  real-time information.
+
+## Context of Deployment
+
+The Campus Guide will be deployed as a **web and/or mobile application** accessible to
+Concordia University students, staff, faculty, and visitors. It will assist new and
+existing users in navigating campus facilities, finding classrooms, and reaching their
+destinations efficiently across both campuses. The solution aligns with the
+university's goal of **digital transformation and improved student experience**.
+
+## Purpose and Scope of the Document
+
+This document defines the **purpose, objectives, and scope** of the Campus Guide
+project. It serves as an introduction to the project vision and contextual framework,
+intended for project stakeholders, developers, and decision-makers.
+
+**Scope includes:**
+- Providing an overview of the project’s goals and intended use.  
+- Establishing the deployment context and user environment.  
+- Outlining the core purpose and intended scope of the full requirements document.  
+
+This introduction forms the foundation for more detailed requirement specifications
+and technical documentation that will follow.
 
 ---
 
