@@ -7,10 +7,7 @@ be deployed. Outline the purpose and scope of the document.)
 
 # 2. Requirements
 
-(Include functional and non-functional requirements, user needs, and technical
-constraints. Specify input/output expectations, system performance, and
-usability targets.)
-
+Backlog
 | # | US ID | Title | User Need | Story Points | Priority |
 |---|------|-------|-----------|--------------|----------|
 | [#4](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/4) | US 1.1 | View SGW and Loyola Campus Maps | As a student, I want to view both SGW and Loyola campus maps so that I can navigate either campus easily. | 2 | P0 |
@@ -65,9 +62,31 @@ The system must satisfy user needs. To do so, the functional requirements will d
 | NFR-11 | Maintainability | The system shall separate map rendering, routing logic, and UI components to support modular testing and maintenance. |
 | NFR-12 | Compatibility | The system shall support both SGW and Loyola campus geographic coordinates within a single application. |
 
-The system need to be efficient. being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
+The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
 
+Input and Output Expectations
+| Type | Description |
+|------|-------------|
+| Input | User-selected campus (SGW or Loyola) |
+| Input | User-selected start building |
+| Input | User-selected destination building |
+| Input | User location coordinates (if permission is granted) |
+| Input | Selected transportation mode (walking, driving, public transit, Concordia Shuttle) |
+| Input | Shuttle service selection |
+| Output | Rendered campus map with building markers |
+| Output | Highlighted route displayed between start and destination |
+| Output | Route estimated distance and travel time |
+| Output | Building information panel |
+| Output | Error or loading messages when services are unavailable |
 
+Technical Constraints
+| Constraint ID | Technical Constraint |
+|--------------|----------------------|
+| TC-1 | The application must support both iOS and Android platforms. |
+| TC-2 | The system relies on external mapping and routing services (react-native-maps and Google Maps APIs). |
+| TC-3 | Campus building data must be stored and maintained in a structured format with geographic coordinates. |
+| TC-4 | Location-based features require explicit user permission to access device location. |
+| TC-5 | The application must handle geographic data for both SGW and Loyola campuses within a single system. |
 
 ---
 
