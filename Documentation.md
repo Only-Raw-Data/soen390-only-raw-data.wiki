@@ -493,7 +493,104 @@ Coverage reports are generated automatically by Jest, capturing metrics for all 
 
 ## 6.3 Acceptance Testing
 
-(Define user acceptance criteria and sample test cases for real-world campus scenarios.)
+User acceptance criteria define the conditions that must be satisfied for each feature to be considered complete and ready for deployment. All acceptance criteria are documented within their respective user story issues on GitHub, written in Given-When-Then format to ensure clear, testable specifications that validate functionality against real-world Concordia campus navigation scenarios.
+
+# Acceptance Criteria Structure
+
+Each user story includes acceptance criteria structured as:
+
+Scenario: [Scenario Name]  
+- **Given** [initial context or precondition]  
+- **When** [action or event occurs]  
+- **Then** [expected observable outcome]  
+- **And** [additional expected outcomes, if applicable]
+
+This format ensures that:
+- Observable behaviors align with end-user expectations  
+- Features function correctly in actual campus navigation contexts  
+- Clear success conditions exist for story completion  
+
+# Sample Test Cases for Real-World Campus Scenarios
+
+The following test cases validate the application against authentic Concordia student use cases. Each scenario references the corresponding GitHub user story where full acceptance criteria are documented.
+
+
+# Epic 1: Campus Map Display
+
+Scenario: New Student Exploring Campus
+
+Related User Stories: Epic #1 – Campus Map Display, US 1.1 – Dual Campus Maps, US 1.2 – Campus Toggle, US 1.5 – Building Information Display
+
+Context: First-year student unfamiliar with campus layout needs to locate their classroom and explore both campuses.
+
+Test Case: Default campus on launch
+- **Given** the student opens the Campus Guide app for the first time  
+- **When** the Map screen is displayed  
+- **Then** the active campus is "SGW Campus"  
+- **And** both "SGW Campus" and "Loyola Campus" toggle buttons are visible  
+
+Test Case: View building information
+- **Given** the student is viewing SGW Campus  
+- **When** they tap on a building marker (e.g., "H" building)  
+- **Then** the building information card displays the full name ("Henry F. Hall Building")  
+- **And** the card shows "SGW Campus" as the campus location  
+- **And** additional information about the building is displayed  
+- **And** a "Get Directions" button is available  
+- **And** the student can close the card and explore other buildings  
+
+Test Case: Switch between campuses
+- **Given** the student is viewing SGW Campus buildings  
+- **When** they tap "Loyola Campus" button  
+- **Then** the map transitions to display Loyola Campus  
+- **And** building markers update to show Loyola buildings  
+- **When** they tap on a Loyola building marker  
+- **Then** the building details show "Loyola Campus"  
+- **And** the building details do not show "SGW Campus"  
+
+Test Case: Only one campus active at a time
+- **Given** the user selects "SGW Campus"  
+- **When** the user opens a building on the map  
+- **Then** the building details show "SGW Campus"  
+- **And** the building details do not show "Loyola Campus"  
+- **Given** the user then selects "Loyola Campus"  
+- **When** the user opens a building on the map  
+- **Then** the building details show "Loyola Campus"  
+- **And** the building details do not show "SGW Campus"  
+
+# Epic 2: Campus Navigation
+
+Scenario: Planning Route with Preferred Transportation
+
+Related User Stories: Epic #2 – Campus Navigation, US 2.1 – Building Selection, US 2.5 – Transport Mode Selection
+
+Context: Student needs to travel from Henry F. Hall Building to John Molson Building and wants to compare different transportation options.
+
+Test Case: Select start and destination buildings
+- **Given** the student is on the Directions page  
+- **When** they tap "Start location" and search for "Henry F. Hall Building"  
+- **And** they tap "Destination" and search for "John Molson Building"  
+- **Then** both buildings are set as start and destination respectively  
+- **And** a default route is displayed on the map  
+
+Test Case: Compare transportation modes
+- **Given** directions are displayed  
+- **When** the student selects "Walk" mode  
+- **Then** the route updates to show pedestrian pathways  
+- **When** the student selects "Car" mode  
+- **Then** the route updates to show vehicle roads  
+- **When** the student selects "Public Transit" mode  
+- **Then** the route updates to show public transportation routes  
+
+# Validation and Traceability
+
+Acceptance criteria are validated through multiple stages:
+
+1. GitHub Issue Integration: Each user story's complete acceptance criteria are maintained in their corresponding GitHub issue, creating direct traceability between requirements, implementation, and testing.
+
+2. Manual Verification: Development team validates acceptance criteria during feature implementation and code review processes.
+
+3. Automated Testing: Maestro end-to-end tests programmatically verify acceptance criteria through simulated user interactions on actual devices.
+
 
 ## 6.4 System/End-to-End Tests
 
