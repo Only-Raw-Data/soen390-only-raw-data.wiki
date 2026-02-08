@@ -442,10 +442,59 @@ Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen3
 
 ---
 
+
 # 9. Refactoring Report
 
-(Document refactoring efforts, performance optimizations, and maintainability
-improvements.)
+This section documents the refactoring activities carried out throughout the project. These refactorings were performed to improve **code readability**, **reduce duplication**, **simplify logic**, and **enhance maintainability**, while ensuring that the system’s **external behavior remained unchanged**.
+
+Refactoring types follow the official catalogs:
+
+- https://refactoring.com/catalog/  
+- https://refactoring.guru/refactoring/catalog  
+
+---
+
+## Sprint 1 Refactorings
+
+| Refactoring Type | Commit |
+|------------------|--------|
+| init codebase | https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/21|
+| Simplify Conditional (Parameterized Tests) |  |
+
+### Explanation
+
+During Sprint 1, refactoring focused on cleaning and organizing the initial codebase. 
+---
+
+## Sprint 2 Refactorings
+
+| Refactoring Type | Commit |
+|------------------|--------|
+| Extract Variable |  |
+| Extract Method (Mock Factory Pattern) | |
+| Extract Module / Move Method |  |
+
+### Explanation
+
+Sprint 2 refactoring efforts targeted **technical debt reduction** and **structural improvements**. Extracting variables and methods enhanced readability and simplified complex expressions. The introduction of a **mock factory pattern** centralized test setup logic, eliminating duplicated mock configurations across test files. Additionally, moving screen-related logic into separate modules improved modularity, separation of concerns, and long-term maintainability.
+
+---
+
+## Sprint 3 Refactorings (Coming Soon)
+
+Refactoring activities for Sprint 3 will continue focusing on improving structure, readability, and maintainability as new features are implemented.
+
+---
+
+## Notes
+
+- All refactorings were performed **without changing external system behavior**  
+- Each refactoring is linked directly to its corresponding commit  
+- Refactoring types are based on recognized **refactoring catalogs**  
+- All changes were reviewed through the team’s **code review process**
+
+
+---
 
 ---
 
