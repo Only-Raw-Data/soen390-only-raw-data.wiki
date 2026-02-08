@@ -23,22 +23,22 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 
 ## Sprint Retrospective
 
-During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request.
+During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request. Although team is working well , team has to planned better to not ramp up a lot of work last minute which could cause more stress and less quality work leading to bugs. This sprint team has encountered more than 3 bugs. 
 
 Keep doing:
-Daily scrums continued to improve visibility on everyone’s progress and helped surface blockers early. Peer reviews were also valuable for maintaining code quality and knowledge sharing. The team will keep using the Discord channel as the main communication hub to stay aligned.
+Keep communicating PRs and bugs through the channel discord. Team is pretty actif on the chat.
 
 Start doing:
 The team will stand during scrums to keep meetings short and focused. We will define clearer acceptance criteria before starting tasks and provide more detailed updates when moving tasks in JIRA. We will also put more effort into properly following Agile practices, including better sprint planning and clearer task breakdown.
 
 Stop doing:
-We will avoid non-work-related distractions during group work sessions to stay productive. The team will stop delaying task updates until the end of the sprint and will no longer start tasks without creating and tracking issues first.
+We will avoid non-work-related distractions during group work sessions to stay productive. During meetings, all member needs to be present and mentally present.
 
 Do more of:
-We will spread work more evenly throughout the sprint instead of bunching it near deadlines. The team will update issues more regularly to improve coordination and transparency, communicate earlier when blocked, and collaborate more to support members who are still getting comfortable with Agile.
+We will spread work more evenly throughout the sprint instead of bunching it near deadlines. The team will update issues more regularly to improve coordination and transparency, communicate earlier when blocked, and collaborate more to support members who are still getting comfortable with Agile. We also can do more meetings if needed.
 
 Do less of:
-The team will reduce last-minute work by planning ahead and managing time better across the sprint. The Project Manager will also reduce micromanagement and focus more on facilitating communication and removing blockers. We will also reduce unstructured work and follow sprint plans more closely.
+The team will reduce last-minute work by planning ahead and managing time better across the sprint. The Project Manager will also reduce micromanagement and focus more on facilitating communication and removing blockers. We will also reduce unstructured work and follow sprint plans more closely. Also do less of meetings at the middle of the week leaving uncoordinated days
 ## Product Owner Feedback
 * It is crucial for everybody to attend the meeting, not only for respecting others, but also you were responsible for some tasks that you may be asked during the meeting.
 * Add personas for people with disability (1 for mobility, 1 for other types of disability) 
