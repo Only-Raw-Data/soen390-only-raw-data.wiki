@@ -1,6 +1,6 @@
 ## Date : January 25-8
 ## Sprint goal
-The goal of this sprint was to deliver atleast 2 features for the mobile 
+The goal of this sprint was to deliver atleast 2 features for the mobile so that we dont delay implementing features for the following sprints. Additionally , this sprint goal was to put in practice what we prepared for sprint 1 as a team and collaborate properly and give proper code reviews. 
 ## Sprint Summary
 This sprint was focused on delivering feature 1 and feature 2. This sprint we had coordination problem on the first week. We had to take time to properly set up the project planning. This sprint we also had to setup the sonarqube and code coverage. 
 ## Sprint Stats
