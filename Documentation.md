@@ -340,13 +340,13 @@ and commuters)
 
 # 7. Defect Tracking Report
 
-###Defect tracking for each release was managed through GitHub Issues. All defects were labeled with the bug tag and associated with the appropriate Sprint milestone. The links below provide filtered views of closed bug-related issues for each Sprint using GitHub’s issue query feature.
+Defect tracking for each release was managed through GitHub Issues. All defects were labeled with the bug tag and associated with the appropriate Sprint milestone. The links below provide filtered views of closed bug-related issues for each Sprint using GitHub’s issue query feature.
 
 ## Sprint 1 -CLOSED BUGS
-####Link: 
+Link: [text](url)
 
 ## Sprint 2  -CLOSED BUGS
-####Link: 
+Link: [text](url)
 
 ---
 
