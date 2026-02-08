@@ -384,11 +384,10 @@ and commuters)
 Defect tracking for each release was managed through GitHub Issues. All defects were labeled with the bug tag and associated with the appropriate Sprint milestone. The links below provide filtered views of closed bug-related issues for each Sprint using GitHub’s issue query feature.
 
 ## Sprint 1 -CLOSED BUGS
-Link: [text](url)
+no bugs we're opened or closed this sprint
 
 ## Sprint 2  -CLOSED BUGS
-Link: [text](url)
-
+Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118)
 ---
 
 # 8. Code Review Report
