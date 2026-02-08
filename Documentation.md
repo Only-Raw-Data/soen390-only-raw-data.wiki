@@ -384,13 +384,15 @@ and data fetching modules.)
 
 ## 6.2 Test Code Coverage
 
-(Specify code coverage goals and summarize results.)
+Code coverage is measured using Codecov in combination with the Jest test suite. The team established a coverage target of 80% for both the overall project and individual patch changes, as defined in the .codecov.yml configuration.
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/f95b06a1-98d2-44d6-921c-fac7f11ce91f" />
+
+Coverage reports are generated automatically by Jest, capturing metrics for all business logic, navigation components, data fetching modules, and utility functions. The reports are uploaded to Codecov, allowing both the team and CI pipelines to track progress toward the coverage goal.
 
 ## 6.3 Acceptance Testing
 
 (Define user acceptance criteria and sample test cases for real-world campus scenarios.)
-
-## 6.4 System/End-to-End Tests
 
 ## 6.4 System/End-to-End Tests
 
