@@ -437,7 +437,7 @@ The app is built for IOS users and Android users.
 
 (Include screen mockups or wireframes:  
 - 
-<img width="1472" height="1285" alt="image" src="https://github.com/user-attachments/assets/6a54cbad-bded-4c68-b986-7308ac036226" />
+<img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
 <img width="1469" height="1284" alt="image" src="https://github.com/user-attachments/assets/fd51127a-5375-4eee-9494-fcd72724f15a" />
 <img width="1468" height="1283" alt="image" src="https://github.com/user-attachments/assets/79e9b655-53b9-4253-834c-128d8a2c4c07" />
 <img width="1467" height="1285" alt="image" src="https://github.com/user-attachments/assets/d9bbf3ed-eec3-4ea5-a587-889a32019ae7" />
