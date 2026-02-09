@@ -602,8 +602,34 @@ The app is built for IOS users and Android users.
 - 
 Epic 1
 <img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
+
+## US 1.2
+<img width="439" height="948" alt="US 1.2" src="https://github.com/user-attachments/assets/a7a4f6d8-88c5-4d58-8831-1986d0c71396"  />
+
+## US 1.3
+<img width="526" height="1139" alt="US 1 3" src="https://github.com/user-attachments/assets/ae7d87f8-c542-45e6-82d5-56f94b28d4bd" />
+
+## US 1.4
+<img width="518" height="1135" alt="US 1 4" src="https://github.com/user-attachments/assets/fa1cb12a-7f44-4afb-9378-2a453d57e7b9" />
+
+## US 1.5
+<img width="500" height="1135" alt="US 1 5" src="https://github.com/user-attachments/assets/a85d73c3-358d-4a87-91b1-51c7cd092970" />
+
 Epic 2
 <img width="1469" height="1284" alt="image" src="https://github.com/user-attachments/assets/fd51127a-5375-4eee-9494-fcd72724f15a" />
+
+## US 2.1
+<img width="514" height="1135" alt="US 2 1" src="https://github.com/user-attachments/assets/d5b13dfd-f544-417a-b7ae-13e0a5f88bcd" />
+
+## US 2.3
+<img width="509" height="1137" alt="US 2 3" src="https://github.com/user-attachments/assets/d2353a12-418b-45c1-983f-8329d7f1aa8c" />
+
+## US 2.4
+<img width="519" height="1135" alt="US 2 4" src="https://github.com/user-attachments/assets/7e26c7ee-8f78-4db4-9a02-774bb9086a25" />
+
+## US 2.5
+<img width="509" height="1135" alt="US 2 5" src="https://github.com/user-attachments/assets/a2ce7daa-bde3-43de-b654-aa9c12164831" />
+
 Epic 3
 <img width="1322" height="1156" alt="image" src="https://github.com/user-attachments/assets/00f3f80c-7a4d-410d-b88d-9d5a2e67b8a1" />
 Epic 3
