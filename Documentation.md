@@ -958,9 +958,16 @@ NOTE: No metrics were collected for Sprint 1 as there was no actual coding done.
 | Sprint 1 | N/A        | N/A              | N/A                 | N/A                  | N/A                  | N/A             | N/A         |
 | Sprint 2 | 5247       | 0%               | 6.8%                | 174                  | 0.12                 | 0               | 3           |
        
+### Actions Taken to Improve Code Quality
 
-(Provide software quality metrics such as reliability, efficiency, maintainability,
-and usability scorecards.)
+At the end of each sprint, SonarQube reports were reviewed and actionable issues were prioritized. Security vulnerabilities and high-severity technical debt items were addressed immediately, while code smells and complexity issues were scheduled as refactoring tasks in subsequent sprints.
+
+The table below lists the commits and pull requests in which technical debt, security vulnerabilities, and code convention violations were addressed.
+
+| Sprint | Metric Addressed | Issue Description | Action Taken | Commit / Pull Request |
+|--------|------------------|-------------------|--------------|-----------------------|
+| Sprint 2 | Code Smells and Complexity | Code smells and high complexity for a function | Remove unused imports and reduce cognitive complexity of function | PR `#118` |
+
 
 ---
 
