@@ -949,6 +949,17 @@ Refactoring activities for Sprint 3 will continue focusing on improving structur
 # 10. Quality Measurements
 Sprint 1:
 - There were no quality measurements taken during sprint 1 as there not any actual code being produced yet.
+
+Sprint 2:
+## Sprint Code Quality Metrics
+
+| Sprint | LOC (Size) | Duplication (%) | Comment Density (%) | Cognitive Complexity | Technical Debt (hrs) | Vulnerabilities | Code Smells |
+|--------|------------|------------------|---------------------|----------------------|----------------------|-----------------|-------------|
+| Sprint 1 |            |                  |                     |                      |                      |                 |             |
+| Sprint 2 |            |                  |                     |                      |                      |                 |             |
+| Sprint 3 |            |                  |                     |                      |                      |                 |             |
+| Sprint 4 |            |                  |                     |                      |                      |                 |             |
+
 (Provide software quality metrics such as reliability, efficiency, maintainability,
 and usability scorecards.)
 
