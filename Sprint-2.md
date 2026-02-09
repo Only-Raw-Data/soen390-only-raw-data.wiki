@@ -22,7 +22,13 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 
 <img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/97c87cf0-440c-4da3-9ddc-5fae9358ebe6" />
 
+This burndown chart shows our progress across the sprint compared to the ideal burndown line.
 
+At the start of the sprint, progress was slower than expected. For the first few days, the number of outstanding issues stayed almost flat, which indicates that tasks were either still in progress or not being closed early in the sprint. This suggests we may have underestimated task complexity or delayed updating issue statuses.
+
+Around the middle of the sprint, we see a significant drop in remaining issues. This indicates that several tasks were completed in batches rather than continuously. While this helped us catch up, it also shows that work was clustered instead of being evenly distributed.
+
+Toward the end of the sprint, progress accelerated sharply, and we closed most of the remaining issues. This final steep decline suggests a last-minute push to finish tasks before the deadline.
 ## Sprint Retrospective
 
 During the sprint , the team had low capacity because of external factors such as other classes , interviews , etc. However the team worked well together. Coordinating better and sharing opinions on technical decision when it comes to pull request. Although team is working well , team has to planned better to not ramp up a lot of work last minute which could cause more stress and less quality work leading to bugs. This sprint team has encountered a big bug including many sonar issues.
