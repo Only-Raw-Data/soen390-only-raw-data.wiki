@@ -495,7 +495,7 @@ Coverage reports are generated automatically by Jest, capturing metrics for all 
 
 User acceptance criteria define the conditions that must be satisfied for each feature to be considered complete and ready for deployment. All acceptance criteria are documented within their respective user story issues on GitHub, written in Given-When-Then format to ensure clear, testable specifications that validate functionality against real-world Concordia campus navigation scenarios.
 
-# Acceptance Criteria Structure
+### Acceptance Criteria Structure
 
 Each user story includes acceptance criteria structured as:
 
@@ -510,12 +510,12 @@ This format ensures that:
 - Features function correctly in actual campus navigation contexts  
 - Clear success conditions exist for story completion  
 
-# Sample Test Cases for Real-World Campus Scenarios
+### Sample Test Cases for Real-World Campus Scenarios
 
 The following test cases validate the application against authentic Concordia student use cases. Each scenario references the corresponding GitHub user story where full acceptance criteria are documented.
 
 
-# Epic 1: Campus Map Display
+### Epic 1: Campus Map Display
 
 Scenario: New Student Exploring Campus
 
@@ -557,7 +557,7 @@ Test Case: Only one campus active at a time
 - **Then** the building details show "Loyola Campus"  
 - **And** the building details do not show "SGW Campus"  
 
-# Epic 2: Campus Navigation
+### Epic 2: Campus Navigation
 
 Scenario: Planning Route with Preferred Transportation
 
@@ -581,7 +581,7 @@ Test Case: Compare transportation modes
 - **When** the student selects "Public Transit" mode  
 - **Then** the route updates to show public transportation routes  
 
-# Validation and Traceability
+### Validation and Traceability
 
 Acceptance criteria are validated through multiple stages:
 
