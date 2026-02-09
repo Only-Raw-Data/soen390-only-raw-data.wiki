@@ -607,25 +607,6 @@ Maestro uses a system of assertion. At each stage, it is possible to halt execut
 * **Test maintenance** - updates to UI components sometimes break multiple end-to-end tests, requiring frequent updates to selectors or test scripts
 
 Maestro allows us to cover both typical usage and edge cases, such as searching for non existent buildings with checks like `assertNotVisible`.
-
-## 6.5 Usability Testing
-
-### 6.5.1 Metrics  
-(Task completion time, navigation accuracy, user satisfaction scores)
-
-### 6.5.2 Tools  
-(Use usability testing tools such as Maze, Figma prototypes, or moderated sessions)
-
-### 6.5.3 User Group Characteristics / Load Characteristics  
-(Include representative users from personas: new students, faculty, visitors,
-and commuters)
-
-### 6.5.4 Test Results  
-(Summarize findings with qualitative observation and quantitative performance)
-
-### 6.5.5 Analysis and Actions  
-(Identify UX pain points and define follow-up improvements)
-
 ---
 
 # 7. Defect Tracking Report
