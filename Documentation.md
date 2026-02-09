@@ -607,6 +607,7 @@ Maestro uses a system of assertion. At each stage, it is possible to halt execut
 * **Test maintenance** - updates to UI components sometimes break multiple end-to-end tests, requiring frequent updates to selectors or test scripts
 
 Maestro allows us to cover both typical usage and edge cases, such as searching for non existent buildings with checks like `assertNotVisible`.
+
 ---
 
 # 7. Defect Tracking Report
