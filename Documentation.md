@@ -840,6 +840,6 @@ Ethical considerations remain ongoing throughout the application's lifecycle. Th
 - Regularly reviewing and updating data sources to maintain good information accuracy
 - Maintaining transparent communication with users regarding data practices and application capabilities
 
-By embedding these ethical principles into the development process, the Campus Guide project demonstrates professional responsibility and accountability to its users and the broader Concordia University community.
+By embedding these ethical principles into the development process, the Campus Guide project demonstrates professional responsibility and accountability to its users and to the Concordia University community.
 
 ---
