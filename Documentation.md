@@ -776,7 +776,7 @@ and usability scorecards.)
 
 # 11. Professional Ethics & Accountability
 
-The Campus Guide application adheres to professional codes of conduct and ethical standards throughout its design, development, and deployment. This section discusses the project's compliance with data privacy regulations, environmental considerations, and academic integrity principles.
+The Campus Guide application adheres to professional codes of conduct and ethical standards throughout its design, and development. This section discusses the project's compliance with data privacy regulations, environmental considerations, and academic integrity principles.
 
 ### Data Privacy and Security
 
