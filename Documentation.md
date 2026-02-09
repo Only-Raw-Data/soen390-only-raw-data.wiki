@@ -776,7 +776,70 @@ and usability scorecards.)
 
 # 11. Professional Ethics & Accountability
 
-(Discuss compliance with professional codes of conduct, data privacy,
-environmental impact, and academic integrity.)
+The Campus Guide application adheres to professional codes of conduct and ethical standards throughout its design, development, and deployment. This section discusses the project's compliance with data privacy regulations, environmental considerations, and academic integrity principles.
+
+### Data Privacy and Security
+
+A primary ethical concern involves the handling of sensitive user data, particularly location information. The app requests access to users' current GPS coordinates to provide real-time navigation directions between campus buildings. To mitigate privacy risks, the application implements several protective measures:
+
+- **User Consent**: Location permissions are explicitly requested from users before any location data is accessed. Users maintain full control over whether to grant or deny location access, with the app remaining functional through manual location input if permission is denied.
+
+- **Data Minimization**: The application collects only essential data required for navigation functionality. Location data is processed locally on the device and is not stored or transmitted to external servers beyond what is necessary for Google Maps API routing calculations.
+
+- **Third-Party API Compliance**: Integration with Google Maps API adheres to Google's privacy policies and terms of service. The API key is properly secured using environment variables, preventing unauthorized access and misuse.
+
+### Accountability for Information Accuracy
+
+Users depend on the Campus Guide for accurate and timely navigation, making data accuracy a critical ethical responsibility. Outdated or incorrect information could result in missed classes, appointments, or shuttle connections, directly impacting student academic performance and well-being.
+
+To ensure accountability, the application implements the following practices:
+
+- **Verified Data Sources**: Building locations, names, and campus boundaries are sourced from official Concordia University open data. This ensures that navigation directions reflect the actual campus layout.
+
+- **Regular Updates**: Shuttle bus schedules are maintained with current departure times for both SGW and Loyola campuses, clearly indicating service variations between weekdays (Monday-Thursday vs. Friday). The app includes visual indicators (e.g., "* Last bus / Dernier départ") to help users plan their journeys effectively.
+
+- **Transport Mode Accuracy**: Direction calculations for walking, driving, and public transit modes use real-time routing algorithms from Google Maps, providing users with realistic travel time estimates based on current conditions.
+
+- **Error Handling**: The application gracefully handles scenarios such as unavailable location services or network connectivity issues, providing clear feedback to users rather than displaying misleading or incomplete information.
+
+### Professional Codes of Conduct
+
+The development process adheres to established software engineering standards and best practices:
+
+- **Code Quality**: The project follows industry-standard coding conventions, implements comprehensive testing (including Maestro end-to-end acceptance tests), and maintains clear documentation for maintainability and collaboration.
+
+- **Accessibility**: User interface design prioritizes usability for all students, including clear visual distinction between buildings, readable text labels, and intuitive navigation controls that accommodate diverse user needs.
+
+- **Version Control**: All code changes are tracked through Git, with meaningful commit messages and branch-based workflows that ensure traceability and accountability for modifications.
+
+- **Open Collaboration**: The project is developed collaboratively using GitHub, peer review, and adherence to team established development standards.
+
+### Environmental and Social Impact
+
+While primarily a software application, the Campus Guide contributes to environmental sustainability and social responsibility:
+
+- **Sustainable Transportation Promotion**: By providing accurate information for walking, public transit, and shuttle services alongside driving directions, the app encourages users to consider environmentally-friendly transportation options. The shuttle schedule integration specifically facilitates the use of Concordia's inter-campus shuttle service, reducing individual car trips between campuses.
+
+- **Resource Efficiency**: As a mobile application, the Campus Guide minimizes physical resource consumption compared to printed campus maps or paper shuttle schedules, reducing paper waste across the student population.
+
+- **Inclusive Design**: The dual campus support ensures that students at both SGW (downtown Montreal) and Loyola campuses have equal access to navigation tools, promoting equity across the university community.
+
+### Academic Integrity
+
+The project maintains high standards of academic integrity throughout its development:
+
+- **Proper Attribution**: All third-party libraries, frameworks, and APIs are properly documented in the project's `package.json` and configuration files. The use of Google Maps API, Expo framework, React Native, and Maestro testing framework is transparently declared.
+
+- **Testing Integrity**: Acceptance tests are designed to validate actual user requirements rather than merely achieving test coverage metrics, ensuring that the application genuinely meets user needs as specified in GitHub user story issues.
+
+### Continuous Ethical Responsibility
+
+Ethical considerations remain ongoing throughout the application's lifecycle. The team commits to:
+
+- Promptly addressing reported issues related to data accuracy, privacy concerns, or accessibility barriers
+- Regularly reviewing and updating data sources to maintain good information accuracy
+- Maintaining transparent communication with users regarding data practices and application capabilities
+
+By embedding these ethical principles into the development process, the Campus Guide project demonstrates professional responsibility and accountability to its users and the broader Concordia University community.
 
 ---
