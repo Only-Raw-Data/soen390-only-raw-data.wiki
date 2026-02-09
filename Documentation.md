@@ -951,12 +951,12 @@ To ensure code quality, maintainability, and security throughout the development
 
 NOTE: No metrics were collected for Sprint 1 as there was no actual coding done.
 
+### Sprint Metrics Summary
+
 | Sprint | LOC (Size) | Duplication (%) | Comment Density (%) | Cognitive Complexity | Technical Debt (hrs) | Vulnerabilities | Code Smells |
-|--------|------------|------------------|---------------------|----------------------|----------------------|-----------------|-------------|
+|--------|------------|------------------|---------------------|----------------------|----------------------|-----------------|-------------| N/A
 | Sprint 1 |      N/A      |        N/A           |     N/A                 |       N/A                |     N/A                  |    N/A              |             |
-| Sprint 2 |            |                  |                     |                      |                      |                 |             |
-| Sprint 3 |            |                  |                     |                      |                      |                 |             |
-| Sprint 4 |            |                  |                     |                      |                      |                 |             |
+| Sprint 2 |        5247    |     0%              |   6.8%                  |       174               |           0.3           |   0              | 0            
 
 (Provide software quality metrics such as reliability, efficiency, maintainability,
 and usability scorecards.)
