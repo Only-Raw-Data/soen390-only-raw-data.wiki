@@ -12,12 +12,12 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 | US1.3 | 3 | DONE |
 | US2.1 | 5 | DONE |
 | US2.2 | 5 | DONE |
-| US1.4 | 3 | IN PROGRESS |
+| US1.4 | 3 | DONE |
 | US2.3 | 8 | IN PROGRESS |
-| US2.4 | 13 | IN PROGRESS |
-| US2.5 | 8 | IN PROGRESS |
-| US2.6 | 8 | IN PROGRESS |
-| **Total** | **60** | **6 DONE / 5 IN PROGRESS** |
+| US2.4 | 13 | PUSHED TO SPRINT 3|
+| US2.5 | 8 | PUSHED TO SPRINT 3 |
+| US2.6 | 8 | PUSHED TO SPRINT 3 |
+| **Total** | **60** | 23 |
 ## Burndown
 <img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/a2def7be-e69a-4c06-9c9b-3abb759bc191" />
 
