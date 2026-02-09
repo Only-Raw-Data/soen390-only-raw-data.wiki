@@ -947,15 +947,13 @@ Refactoring activities for Sprint 3 will continue focusing on improving structur
 ---
 
 # 10. Quality Measurements
-Sprint 1:
-- There were no quality measurements taken during sprint 1 as there not any actual code being produced yet.
+To ensure code quality, maintainability, and security throughout the development process, a set of code quality metrics was collected and reviewed at the end of each sprint. All metrics were obtained using SonarQube and correspond to the final commit of each sprint. These metrics were used not only to monitor the state of the codebase but also to guide refactoring and remediation efforts across sprints.
 
-Sprint 2:
-## Sprint Code Quality Metrics
+NOTE: No metrics were collected for Sprint 1 as there was no actual coding done.
 
 | Sprint | LOC (Size) | Duplication (%) | Comment Density (%) | Cognitive Complexity | Technical Debt (hrs) | Vulnerabilities | Code Smells |
 |--------|------------|------------------|---------------------|----------------------|----------------------|-----------------|-------------|
-| Sprint 1 |            |                  |                     |                      |                      |                 |             |
+| Sprint 1 |      N/A      |        N/A           |     N/A                 |       N/A                |     N/A                  |    N/A              |             |
 | Sprint 2 |            |                  |                     |                      |                      |                 |             |
 | Sprint 3 |            |                  |                     |                      |                      |                 |             |
 | Sprint 4 |            |                  |                     |                      |                      |                 |             |
