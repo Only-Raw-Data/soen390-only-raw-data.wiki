@@ -437,11 +437,17 @@ The app is built for IOS users and Android users.
 
 (Include screen mockups or wireframes:  
 - 
+Epic 1
 <img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
+Epic 2
 <img width="1469" height="1284" alt="image" src="https://github.com/user-attachments/assets/fd51127a-5375-4eee-9494-fcd72724f15a" />
+Epic 3
 <img width="1322" height="1156" alt="image" src="https://github.com/user-attachments/assets/00f3f80c-7a4d-410d-b88d-9d5a2e67b8a1" />
-<img width="1324" height="1155" alt="image" src="https://github.com/user-attachments/assets/2e9c0474-e4b8-4a30-847b-7ec5f9ceef6d" />
+Epic 3
 <img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
+Epic 3
+<img width="1324" height="1155" alt="image" src="https://github.com/user-attachments/assets/2e9c0474-e4b8-4a30-847b-7ec5f9ceef6d" />
+Epic 4
 <img width="1473" height="1288" alt="image" src="https://github.com/user-attachments/assets/908f904f-739b-4d17-b048-348e45f61bb7" />
 
 
