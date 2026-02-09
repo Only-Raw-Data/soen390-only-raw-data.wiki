@@ -121,21 +121,6 @@ The system must satisfy user needs. To do so, the functional requirements will d
 
 The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
 
-## Input and Output Expectations
-| Type | Description |
-|------|-------------|
-| Input | User-selected campus (SGW or Loyola) |
-| Input | User-selected start building |
-| Input | User-selected destination building |
-| Input | User location coordinates (if permission is granted) |
-| Input | Selected transportation mode (walking, driving, public transit, Concordia Shuttle) |
-| Input | Shuttle service selection |
-| Output | Rendered campus map with building markers |
-| Output | Highlighted route displayed between start and destination |
-| Output | Route estimated distance and travel time |
-| Output | Building information panel |
-| Output | Error or loading messages when services are unavailable |
-
 ## Technical Constraints
 | Constraint ID | Technical Constraint |
 |--------------|----------------------|
