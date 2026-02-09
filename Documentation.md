@@ -947,7 +947,8 @@ Refactoring activities for Sprint 3 will continue focusing on improving structur
 ---
 
 # 10. Quality Measurements
-
+Sprint 1:
+- There were no quality measurements taken during sprint 1 as there not any actual code being produced yet.
 (Provide software quality metrics such as reliability, efficiency, maintainability,
 and usability scorecards.)
 
