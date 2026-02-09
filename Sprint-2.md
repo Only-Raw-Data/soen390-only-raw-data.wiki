@@ -19,7 +19,9 @@ This sprint was focused on delivering feature 1 and feature 2. This sprint we ha
 | US2.6 | 8 | PUSHED TO SPRINT 3 |
 | **Total** | **60** | 23 |
 ## Burndown
-<img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/a2def7be-e69a-4c06-9c9b-3abb759bc191" />
+
+<img width="770" height="370" alt="image" src="https://github.com/user-attachments/assets/97c87cf0-440c-4da3-9ddc-5fae9358ebe6" />
+
 
 ## Sprint Retrospective
 
