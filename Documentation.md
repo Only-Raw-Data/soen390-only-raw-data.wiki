@@ -949,7 +949,7 @@ Refactoring activities for Sprint 3 will continue focusing on improving structur
 # 10. Quality Measurements
 To ensure code quality, maintainability, and security throughout the development process, a set of code quality metrics was collected and reviewed at the end of each sprint. All metrics were obtained using SonarQube and correspond to the final commit of each sprint. These metrics were used not only to monitor the state of the codebase but also to guide refactoring and remediation efforts across sprints.
 
-NOTE: No metrics were collected for Sprint 1 as there was no actual coding done.
+No metrics were collected for Sprint 1, as no implementation work was performed during that sprint.
 
 ### Sprint Metrics Summary
 
@@ -967,6 +967,33 @@ The table below lists the commits and pull requests in which technical debt, sec
 | Sprint | Metric Addressed | Issue Description | Action Taken | Commit / Pull Request |
 |--------|------------------|-------------------|--------------|-----------------------|
 | Sprint 2 | Code Smells and Complexity | Code smells and high complexity for a function | Remove unused imports and reduce cognitive complexity of function | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118) |
+
+### Evolution of Metrics Across Sprints
+
+To visualize the impact of continuous improvement efforts, grouped charts were created to illustrate
+the evolution of key quality metrics across sprints. Metrics were grouped based on their conceptual
+relationship to improve readability and reduce visual clutter.
+
+Since SonarQube was introduced in Sprint 2, the charts below establish a baseline for tracking future
+improvements in code quality and security.
+
+#### Maintainability and Design Quality
+This chart groups maintainability-related metrics, including cognitive complexity, technical debt,
+and code smells.
+
+<img width="630" height="470" alt="Maintainability metrics over sprints" src="https://github.com/user-attachments/assets/eddbb97d-52b4-45de-85f1-e94a4af4c2f7" />
+
+#### Code Structure and Documentation
+This chart highlights metrics related to code structure and readability, including duplication
+percentage and comment density.
+
+<img width="630" height="470" alt="Code structure and documentation metrics over sprints" src="https://github.com/user-attachments/assets/8c989a83-71ca-40ee-8832-a703ca09f01f" />
+
+#### Security
+This chart shows the number of security vulnerabilities detected per sprint.
+
+<img width="630" height="470" alt="Security vulnerabilities over sprints" src="https://github.com/user-attachments/assets/c3f1b147-d34a-498d-8004-5032bd6ae103" />
+
 
 
 ---
