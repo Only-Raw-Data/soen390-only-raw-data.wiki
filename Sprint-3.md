@@ -4,4 +4,6 @@
 ## Sprint Stats
 ## Burndown
 ## Sprint Retrospective
+- review more , pr pushed earlier 
+- do docs earlier , 
 ## Product Owner Feedback
