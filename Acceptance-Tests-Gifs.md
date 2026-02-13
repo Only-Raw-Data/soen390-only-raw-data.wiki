@@ -17,7 +17,8 @@
 <img src="https://github.com/user-attachments/assets/6c9aeb0b-2bb3-4add-9e40-28141c88e3d3" width="1200" />
 
 ## US1.2
-Content for US-2...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>.</p>
+<img src="https://github.com/user-attachments/assets/17e3d21a-ad2c-4dc3-80b1-fbb5fdbe411e" width="1200" />
 
 ## US1.3
 Content for US-3...
