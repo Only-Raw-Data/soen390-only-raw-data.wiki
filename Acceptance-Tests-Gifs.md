@@ -71,8 +71,8 @@
 
 ## US2.5
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/b7e6b67f-905d-4632-91d4-c51be126aced" width="1200" />
 
 ## US2.6
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/d7c1821b-1762-4471-954e-45832b7b8e69" width="1200" />
