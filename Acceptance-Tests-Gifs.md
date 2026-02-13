@@ -21,30 +21,40 @@
 <img src="https://github.com/user-attachments/assets/17e3d21a-ad2c-4dc3-80b1-fbb5fdbe411e" width="1200" />
 
 ## US1.3
-Content for US-3...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>.</p>
+<p>SGW Campus:</p>
+<img src="https://github.com/user-attachments/assets/53ceca94-1d39-466c-96fd-c16451e1d733" width="1200" />
+<p>Loyola Campus:</p>
+<img src="https://github.com/user-attachments/assets/e509776d-798d-4721-8b88-be84cca59dfe" width="1200" />
 
 ## US1.4
-Content for US-4...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
 
 ## US1.5
-Content for US-5...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
 
 ## US2.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/86">AT-2.1.4</a>.</p>
 <img src="https://github.com/user-attachments/assets/9e78e1ee-fc6a-4fa4-99cf-a86443703a62" width="600" />
 
 ## US2.2
-Content for US-5...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
 
 ## US2.3
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/89">AT-2.3.5</a>.</p>
 <img src="https://github.com/user-attachments/assets/61831d15-37bf-4e58-a357-10fca1ccaff5" width="600" />
 
 ## US2.4
-Content for US-5...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
 
 ## US2.5
-Content for US-5...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
 
 ## US2.6
-Content for US-5...
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
+<img src="" width="1200" />
