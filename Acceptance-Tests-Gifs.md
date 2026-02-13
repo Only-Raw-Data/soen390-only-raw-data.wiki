@@ -47,11 +47,15 @@
 
 ## US2.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/86">AT-2.1.4</a>.</p>
-<img src="https://github.com/user-attachments/assets/9e78e1ee-fc6a-4fa4-99cf-a86443703a62" width="600" />
+<img src="https://github.com/user-attachments/assets/e5ff2489-cd28-4675-837a-048e6f0dc8fc" width="1200" />
 
 ## US2.2
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/150">AT-1.2.1</a>. CHANGE THIS</p>
-<img src="" width="1200" />
+<p>SGW Campus:</p>
+<img src="https://github.com/user-attachments/assets/0c634592-70e3-4696-86e4-d2c0043b1b61" width="1200" />
+
+<p>Loyola Campus:</p>
+<img src="https://github.com/user-attachments/assets/0ca2f549-17e7-4ddf-9774-d17625f7301a" width="1200" />
 
 ## US2.3
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/89">AT-2.3.5</a>.</p>
