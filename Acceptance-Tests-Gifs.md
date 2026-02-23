@@ -9,6 +9,7 @@
 - [US2.4: Support Directions Between Campuses](#us24)
 - [US2.5 Transportation Modes](#us25)
 - [US2.6: Concordia Shuttle Service](#us26)
+- [US3.1: Locate Room Indoors](#us31)
 
 ---
 
@@ -76,3 +77,6 @@
 ## US2.6
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/148">AT-2.6.4</a>.</p>
 <img src="https://github.com/user-attachments/assets/d7c1821b-1762-4471-954e-45832b7b8e69" width="1200" />
+
+## US3.1
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/107">AT-2.6.4</a>.</p>
