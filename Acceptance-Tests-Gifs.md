@@ -79,7 +79,7 @@
 <img src="https://github.com/user-attachments/assets/d7c1821b-1762-4471-954e-45832b7b8e69" width="1200" />
 
 ## US3.1
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/107">AT-2.6.4</a>.</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/107">AT-3.1.4</a>.</p>
 <p>Succesful search:</p>
 <img src="https://github.com/user-attachments/assets/8e2f67f9-8de5-417e-86c8-d72e9abad720" width="1200" />
 <p>Failed search:</p>
