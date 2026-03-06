@@ -6,6 +6,83 @@
 <img width="770" height="432" alt="Iteration 3 Burndown Chart" src="https://github.com/user-attachments/assets/59eda567-6669-42ac-9b30-bd5c7335a3c8" />
 
 ## Sprint Retrospective
-- review more , pr pushed earlier 
-- do docs earlier , 
+# Sprint Retrospective — M.A.R.I.A.
+**Retro: Sprint <3>**
+
+---
+
+## 📊 M — Metrics / Mood
+*How did the sprint feel overall? Any velocity or quality metrics to note?*
+
+- Sprint velocity needs to be tracked
+- Test coverage checked and uploaded to SonarQube
+
+---
+
+## ➕ A — Add
+*What should we start doing?*
+
+- Add: PR template checklist (Definition of Done)
+- Add: Performance profiling before sprint close
+- Add: Story point assignments to tasks (instead of assigning to US)
+- Add: Annotations to mockup components (buttons, inputs, etc.) with explanations
+- Add: Real map imagery to mockups for realism
+- Add: Coverage report upload to SonarQube for tracking
+- Add: Dotted/solid line distinction for different transportation types on map
+- Add: Display current user location even when outside campus
+- Add: A distinguishable highlight color for the building the user is currently in
+- Add: Building names displayed on map (replacing red dots)
+- Add: Usability testing plan and documented findings
+- Add: Retro results documented in the project Wiki
+
+---
+
+## 🗑️ R — Remove
+*What should we stop doing?*
+
+- Remove: Red dots on map — replace with building name labels
+- Remove: Vague/non-descriptive PR titles — enforce descriptive naming convention
+- Remove: Treating bug issues differently from regular issues (they must be defined in the board and prioritized)
+
+---
+
+## 🔧 I — Improve
+*What should we do better?*
+
+- Improve: Class diagram — clarify connections between classes and annotate design patterns with their specific role in the application
+- Improve: External library documentation — adopt a comparative format (pros/cons + justification for chosen library)
+- Improve: Mockups — add real map views, annotate all UI components (buttons, inputs, nav elements)
+- Improve: Issue board — plan bug issues by priority like any other issue, include story point estimates
+- Improve: PR titles — make them descriptive enough to understand the change without opening the PR
+
+---
+
+## 🙏 A — Appreciate
+*Shoutouts and things that went well.*
+
+- Appreciate: added automation, bug fixing
+
+---
+
+## 🎯 A — Action Items
+*Concrete tasks to carry forward*
+Parent retro story US #203 [[text](url)](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/203)
+
 ## Product Owner Feedback
+Well done team, here are some notes for adjustments:
+
+Be prepared for our meetings, take the responsibility for explaining the tasks and demo the application
+The connections between classes in the class diagram are not clear
+Elaborate more on how each design pattern helps in each specific part of the application
+Have a comparative approach for external libraries (pros/cons and justification)
+Make sure to add the retro results in wiki
+Assign story points to tasks instead of US
+Annotate different components in mockups (buttons, etc.) with explanation, and make mockups more realistic (add real maps)
+Upload coverage report to sonar to keep track of it
+Show current location even outside the campus
+replace red dots with the name of the buildings 
+Have a distinguishable color for the building I am currently located at
+Have a different line (dotted/solid) for different types of transportation
+Make the title of PRs more descriptive 
+Tream bug issues like regular issues, define them in your board and plan them based on their priority
+Document your findings and plan for usability testing
