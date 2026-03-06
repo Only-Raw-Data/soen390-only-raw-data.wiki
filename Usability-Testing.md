@@ -22,15 +22,28 @@ Participants are asked to complete the following 5 tasks while they're encourage
 
 | Task # | Description |
 |--------|-------------|
-| **Task 1** | Toggle between the Loyola campus and SGW on the home page ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
-| **Task 2** | Select a building (random) and read its information out loud ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
-| **Task 3** | Navigate to destination page. Select a start and end building ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
-| **Task 4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
-| **Task 5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus") |
+| **1** | Toggle between the Loyola campus and SGW on the home page ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
+| **2** | Select a building (random) and read its information out loud ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
+| **3** | Navigate to destination page. Select a start and end building ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
+| **4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
+| **5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus") |
 
-Loopback asks will be updated during release 3
+Loopback tasks will be updated during release 3
 
 ## 2.3 Google Forms
+
+After completing the tasks, participants fill out a **Google Forms** questionnaire to measure their satisfaction with the app. We ask the following 8 questions using a 5-point scale:
+
+| # | Question | 1 (Strongly Disagree) | 2 (Disagree) | 3 (Neutral) | 4 (Agree) | 5 (Strongly Agree) |
+|---|----------|:----------------------:|:-------------:|:------------:|:----------:|:-------------------:|
+| 1 | It was easy to find what I was looking for | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 2 | The map responded quickly when I moved around | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 3 | Building information (details) was clearly displayed | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 4 | I knew where to tap without guessing | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 5 | The app helped me understand where buildings are on campus | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 6 | I would use this app during my first week at Concordia | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 7 | The app felt reliable (no crashes or freezes) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 8 | I would recommend this app to other students | ☐ | ☐ | ☐ | ☐ | ☐ |
 
 # 3. Participants
 
