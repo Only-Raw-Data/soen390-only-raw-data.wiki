@@ -804,7 +804,20 @@ Maestro uses a system of assertion. At each stage, it is possible to halt execut
 Maestro allows us to cover both typical usage and edge cases, such as searching for non existent buildings with checks like `assertNotVisible`.
 ## 6.5 Usability testing
 ### 6.5.1 Metrics
-(List the metrics that you will use along with a description/definition.)
+
+To evaluate the usability of the Campus Guide app, we will conduct task-based testing where participants are asked to complete a series of specific actions that represent core app functionalities. Each participant will receive the same set of tasks (derived from our previously defined user stories). Their interactions will be recorded and analyzed to assess how effectively the app supports these key user goals. There will also be a post-use feedback system to gain supplementary insight.
+
+The following metrics will be used to measure usability:
+
+| Metric | Description | How It Will Be Measured |
+|--------|-------------|------------------------|
+| **Task Success Rate** | The percentage of participants who successfully complete each assigned task without assistance. A task is considered successful if the user reaches the intended destination or outcome. | Each task will be scored as success (1) or failure (0); the rate will be calculated as (successful completions / total participants) × 100%. |
+| **Time on Task** | The duration (in seconds) each participant takes to complete a given task, measured from the moment they begin until they indicate completion or give up. | Task completion times will be extracted from session recordings; average, minimum, and maximum times will be calculated per task. |
+| **Error Rate** | The number of mistakes, wrong turns, or mis-clicks participants make while attempting each task. This includes navigating to incorrect screens, tapping non-interactive elements, or misunderstanding instructions. | Errors will be counted manually during session replay analysis; the average number of errors per task will be reported. |
+| **User Satisfaction** | Participants' subjective ratings of the app's ease of use and their overall experience after completing all tasks. | A post-test questionnaire using a 5-point Likert scale (e.g., "The app was easy to use," "I felt confident navigating the campus") will be administered. An average satisfaction score will be calculated per question and overall. |
+
+These metrics were selected because they provide a balanced view of usability: task success measures effectiveness, time on task measures efficiency, error rate reveals friction points, and user satisfaction captures the subjective experience. Together, they will help identify specific areas where the app's interface and navigation can be improved.
+
 ### 6.5.2 Tools
 (Discuss the research you did on tools and justify the selection of the tool(s) you will use.)
 ### 6.5.3 User group characteristics/Load characteristics 
