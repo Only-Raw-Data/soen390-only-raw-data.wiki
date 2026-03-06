@@ -831,7 +831,7 @@ We then evaluated **Lookback's embedded SDK**. Investigation revealed critical l
 #### Final Solution: Lookback Participate + Google Forms
 After evaluating these options, we selected **Lookback Participate** combined with **Google Forms**. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
 
-A more precise representation of how we plan on using both of those tools can be found in the project Wiki: [Usability Testing - Method](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#2-method)
+**A more precise representation of how we plan on using both of those tools can be found in the project Wiki: [Usability Testing - Method](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#2-method)**
 
 ### 6.5.3 User group characteristics/Load characteristics 
 
