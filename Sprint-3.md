@@ -60,7 +60,17 @@
 ## A — Appreciate
 *Shoutouts and things that went well.*
 
-- Appreciate: added automation, bug fixing
+- Appreciate: 
+
+Team communication was a strong point. Regular meeting and daily communication on Discord kept everyone aligned, blockers were raised early, and  updates on Discord reduced meeting overhead. Merge conflicts were rare thanks to our communication.
+
+Our development workflow improved, with consistent PR reviews catching bugs before merging and branch naming conventions making tracking easier. 
+
+GitHub Projects helped visualize sprint progress.
+
+Writing tests alongside features rather than after made coverage easier to maintain.
+
+Using same style and enforcing in reviews a standard code style helped with maintaining the code base as well.
 
 ---
 
