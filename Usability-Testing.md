@@ -25,7 +25,7 @@ Participants are asked to complete the following 4 tasks while they're encourage
 | **1** | Toggle to the Loyola Campus on the home page. ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
 | **2** | Select a building (random) and read its information out loud. ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
 | **3** | Navigate to destination page. Select a start and end building and click on the CTA button. ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
-| **4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
+| **4** | (Following task 4) Toggle between different transportation modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
 
 Loopback tasks will be updated during release 3
 
