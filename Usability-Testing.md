@@ -32,7 +32,7 @@ Loopback tasks will be updated during release 3
 
 ## 2.3 Google Forms
 
-After completing the tasks, participants fill out a **Google Forms** questionnaire to measure their satisfaction with the app. We ask the following 8 questions using a 5-point scale:
+After completing the tasks, participants fill out a [**Google Forms** questionaire](https://forms.gle/xoR8UZjaNTPjTKoG6) to measure their satisfaction with the app. We ask the following 8 questions using a 5-point scale:
 
 | # | Question | 1 (Strongly Disagree) | 2 (Disagree) | 3 (Neutral) | 4 (Agree) | 5 (Strongly Agree) |
 |---|----------|:----------------------:|:-------------:|:------------:|:----------:|:-------------------:|
@@ -44,10 +44,6 @@ After completing the tasks, participants fill out a **Google Forms** questionnai
 | 6 | I would use this app during my first week at Concordia | ☐ | ☐ | ☐ | ☐ | ☐ |
 | 7 | The app felt reliable (no crashes or freezes) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | 8 | I would recommend this app to other students | ☐ | ☐ | ☐ | ☐ | ☐ |
-
-Google Forms URL: [LINK](https://forms.gle/xoR8UZjaNTPjTKoG6)
-
-# 3. Participants
 
 A total of **[TBD]** will take part in usability testing. The first two participants (P-999 and P-000) will serve as the release two pilot tests to identify any issues with the test setup full use. The remaining participants will form the main test group.
 
