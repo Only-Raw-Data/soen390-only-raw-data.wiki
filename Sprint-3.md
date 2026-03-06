@@ -11,7 +11,7 @@
 
 ---
 
-## 📊 M — Metrics / Mood
+## M — Metrics / Mood
 *How did the sprint feel overall? Any velocity or quality metrics to note?*
 
 - Sprint velocity needs to be tracked
@@ -19,7 +19,7 @@
 
 ---
 
-## ➕ A — Add
+## A — Add
 *What should we start doing?*
 
 - Add: PR template checklist (Definition of Done)
@@ -37,7 +37,7 @@
 
 ---
 
-## 🗑️ R — Remove
+## R — Remove
 *What should we stop doing?*
 
 - Remove: Red dots on map — replace with building name labels
@@ -46,7 +46,7 @@
 
 ---
 
-## 🔧 I — Improve
+## I — Improve
 *What should we do better?*
 
 - Improve: Class diagram — clarify connections between classes and annotate design patterns with their specific role in the application
@@ -57,14 +57,14 @@
 
 ---
 
-## 🙏 A — Appreciate
+## A — Appreciate
 *Shoutouts and things that went well.*
 
 - Appreciate: added automation, bug fixing
 
 ---
 
-## 🎯 A — Action Items
+## A — Action Items
 *Concrete tasks to carry forward*
 Parent retro story US #203 [[text](url)](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/203)
 
