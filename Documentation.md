@@ -823,7 +823,7 @@ These metrics were selected because they provide a balanced view of usability: t
 ### 6.5.2 Tools
 
 #### UXCam Evaluation
-We initially researched **UXCam**, a platform offering session recordings and heatmaps through their React Native library. However, UXCam requires **native modules**, meaning our app cannot run in Expo Go, our standard development environment. Implementing it would require custom development builds using EAS Build, adding couple of hours of setup per developer and significant ongoing maintenance. This complexity outweighed the benefits that UXCam can offer for our basic usability testing needs.
+We initially researched **UXCam**, a platform offering session recordings and heatmaps through their React Native library. However, UXCam requires **native modules**, meaning our app cannot run in Expo Go, our standard development environment. Implementing it would require custom development builds using EAS Build, adding a couple of hours of setup per developer and significant ongoing maintenance. This complexity outweighed the benefits that UXCam can offer for our basic usability testing needs.
 
 #### Lookback SDK Evaluation
 We then evaluated **Lookback's embedded SDK**. Investigation revealed critical limitations: the [react-native-lookback](https://github.com/spotify/react-native-lookback) library is **unmaintained** (last update 7 years ago) and, more importantly, is **iOS-only**. Since our Campus Guide app targets both Android and iOS users, and our team primarily develops on Android through Expo, an iOS-only solution was incompatible with our requirements.
