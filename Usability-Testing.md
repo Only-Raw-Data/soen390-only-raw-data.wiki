@@ -74,6 +74,14 @@ Below is a screenshot of the Lookback lobby dashboard before any sessions have b
 
 As sessions are completed, they will appear in this dashboard with additional information.
 
+### Live Session Dashboard
+
+Below is a screenshot of the Lookback lobby dashboard during an active test session with participant P-999:
+
+<img width="1000" alt="lookback_sample_use" src="https://github.com/user-attachments/assets/500ceba6-9768-41a0-a23b-e4709ff9491d" />
+
+This view shows valuable information, such as the current task being done, how much time was spent in between tasks and user voice/video.
+
 ---
 
 ### P-999 — Yousef Bisharah (Pilot Test)
