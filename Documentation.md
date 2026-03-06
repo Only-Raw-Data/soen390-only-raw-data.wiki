@@ -862,12 +862,12 @@ We will ask students to help test the app by:
 While our test users are primarily Concordia students, the intended end-users also include faculty (professors), teaching assistants, and visitors such as CEGEP students touring the campus. Due to limited access to these groups, we will not include them in our testing. However, students represent the largest segment of app end-users, and our sample includes both new and returning students from various programs, which reasonably approximates the broader user population.
 
 ### 6.5.4 Test results
-(Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-
-clicks, engagement time, time to complete a task, user errors).
-In Release #3 you will add the reports after your UI improvements and compare with the previous ones.)
+
+_*To be completed in Release #3,_
+
 ### 6.5.5 Analysis and actions
-(Analyze the reports and explain the actions you will take for UI improvements.
-In Release #3, include pull requests implementing the actions for UI improvements.)
+
+_*To be completed in Release #3,_
 
 ---
 
