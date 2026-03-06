@@ -8,6 +8,12 @@ The results captured here as well as the analytics serve as a baseline for conti
 
 # 2. Method
 
+## 2.1 Recruitment
+
+## 2.2 Lookback Participate
+
+## 2.3 Google Forms
+
 # 3. Participants
 
 # 4. Session Recordings
