@@ -22,11 +22,11 @@ Participants are asked to complete the following 5 tasks while they're encourage
 
 | Task # | Description |
 |--------|-------------|
-| **Task 1** | Find the nearest building that has a coffee shop |
-| **Task 2** | Get directions from the Library to the Engineering building |
-| **Task 3** | Save the Hall Building to your favorites |
-| **Task 4** | Find the opening hours for the Student Union building |
-| **Task 5** | Share a building's location with a friend |
+| **Task 1** | Toggle between the Loyola campus and SGW on the home page ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
+| **Task 2** | Select a building (random) and read its information out loud ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
+| **Task 3** | Navigate to destination page. Select a start and end building ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
+| **Task 4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
+| **Task 5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus") |
 
 Loopback asks will be updated during release 3
 
