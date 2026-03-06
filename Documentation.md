@@ -1,7 +1,5 @@
 # 1. Introduction
 
-# Introduction
-
 ## Project Summary
 
 The **Concordia Campus Guide** is an interactive navigation and information tool
