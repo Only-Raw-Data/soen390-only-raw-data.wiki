@@ -863,11 +863,11 @@ While our test users are primarily Concordia students, the intended end-users al
 
 ### 6.5.4 Test results
 
-_*To be completed in Release #3,_
+_*To be completed in Release #3_
 
 ### 6.5.5 Analysis and actions
 
-_*To be completed in Release #3,_
+_*To be completed in Release #3_
 
 ---
 
