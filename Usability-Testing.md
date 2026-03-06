@@ -45,6 +45,8 @@ After completing the tasks, participants fill out a [**Google Forms** questionai
 | 7 | The app felt reliable (no crashes or freezes) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | 8 | I would recommend this app to other students | ☐ | ☐ | ☐ | ☐ | ☐ |
 
+# 3. Participants
+
 A total of **[TBD]** will take part in usability testing. The first two participants (P-999 and P-000) will serve as the release two pilot tests to identify any issues with the test setup full use. The remaining participants will form the main test group.
 
 | Participant | Name | Age | Program | Year | Gender | Device | Notes |
