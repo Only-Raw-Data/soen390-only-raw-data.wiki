@@ -10,7 +10,25 @@ The results captured here as well as the analytics serve as a baseline for conti
 
 ## 2.1 Recruitment
 
+We recruit participants through direct messages and posts in Concordia student groups. Below is a sample message used to reach out to our first user for pilot testing (release 2):
+
+<img width="700" alt="discord_recruit" src="https://github.com/user-attachments/assets/e6f3e399-097e-4110-91d6-d0f677a0b734" />
+
 ## 2.2 Lookback Participate
+
+Usability testing is conducted using **Lookback Participate**, which records users' screens, voice, and facial expressions (optional) as they complete tasks. Each participant receives the same link, installs the Lookback Participate app on their phone, and then opens the Campus Guide app to begin testing.
+
+Participants are asked to complete the following 5 tasks while they're encouraged to think aloud:
+
+| Task # | Description |
+|--------|-------------|
+| **Task 1** | Find the nearest building that has a coffee shop |
+| **Task 2** | Get directions from the Library to the Engineering building |
+| **Task 3** | Save the Hall Building to your favorites |
+| **Task 4** | Find the opening hours for the Student Union building |
+| **Task 5** | Share a building's location with a friend |
+
+Loopback asks will be updated during release 3
 
 ## 2.3 Google Forms
 
