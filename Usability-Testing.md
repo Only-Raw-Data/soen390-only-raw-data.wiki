@@ -86,12 +86,12 @@ This view shows valuable information, such as the current task being done, how m
 
 ### P-999 — Yousef Bisharah (Pilot Test)
 
--- video here
+**Yousef's test run can be found [here](https://lookback.io/public/8m832gx57J4sRtCzH)**
 
 **Observations:**
-- 
-- 
-- 
+- The think-aloud commentary is clear and natural. This is a great way to store user live reaction.
+- The right-side panel is very insightful relative to our metrics defined in the [Wiki Section 6.5.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Documentation#651-metrics).
+- Lookback Participate captures exactly what we need.
 
 # 5. Survey Results
 
