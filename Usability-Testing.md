@@ -95,6 +95,18 @@ This view shows valuable information, such as the current task being done, how m
 
 # 5. Survey Results
 
+## 5. Survey Results
+
+After completing their recorded sessions, participants fill out a Google Forms questionnaire to capture their subjective experience with the app. Google Forms automatically generates visual summaries of responses, including pie charts for each question, making it easy to identify patterns and outliers at a glance.
+
+Below is a preview of how responses appear in Google Forms:
+
+<img width="1035" alt="survey_results" src="https://github.com/user-attachments/assets/d9d4288e-c8ac-4275-9fd5-91ae39e57bef" />
+
+These automatically generated visualizations will help us quickly assess satisfaction trends across participants and map them against the quantitative metrics (task success, time per task, error rate) captured during Lookback sessions.
+
+Full survey results, including compiled charts and individual responses, will be added here in **Release #3** after all testing is complete.
+
 # 6. Resultant Data
 
 _*Release 3_
