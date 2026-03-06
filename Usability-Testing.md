@@ -18,7 +18,7 @@ We recruit participants through direct messages and posts in Concordia student g
 
 Usability testing is conducted using **Lookback Participate**, which records users' screens, voice, and facial expressions (optional) as they complete tasks. Each participant receives the same link, installs the Lookback Participate app on their phone, and then opens the Campus Guide app to begin testing.
 
-Participants are asked to complete the following 5 tasks while they're encouraged to think aloud:
+Participants are asked to complete the following 4 tasks while they're encouraged to think aloud:
 
 | Task # | Description |
 |--------|-------------|
@@ -26,7 +26,6 @@ Participants are asked to complete the following 5 tasks while they're encourage
 | **2** | Select a building (random) and read its information out loud. ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
 | **3** | Navigate to destination page. Select a start and end building and click on the CTA button. ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
 | **4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
-| **5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus"). |
 
 Loopback tasks will be updated during release 3
 
