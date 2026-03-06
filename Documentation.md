@@ -830,9 +830,39 @@ We then evaluated **Lookback's embedded SDK**. Investigation revealed critical l
 After evaluating these options, we selected **Lookback Participate** combined with **Google Forms**. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
 
 ### 6.5.3 User group characteristics/Load characteristics 
-(For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user
-group. If the test users are not the actual end-users, show that the characteristics of the test users are
-similar to those of the intended end-users.)
+
+## 6.5.3 User Group Characteristics
+
+For usability testing of the Campus Guide app, we will recruit **6-8 participants** from Concordia University's student population. This sample size should give us enough feedback to identify common usability issues without being too difficult to manage.
+
+#### Participant Recruitment
+
+Participants will be recruited from **Concordia University students**, including:
+- Students from different programs
+- Both new students and those who have been at Concordia for a while
+- Students who commute and those who live near/on campus
+
+#### Target User Characteristics
+
+| Characteristic | Target | Why It Matters |
+|----------------|--------|----------------|
+| **Age range** | 18-30 | This is the typical age range for university students |
+| **Gender** | Male / Female / Other | Ensures that the app is fit for everyone |
+| **Technical comfort** | Some tech-savvy, some not | The app should be easy to use for all students, not just software engineering ones |
+| **Time spent at Concordia** | Both new and returning students | New students need help finding buildings; returning students might use more advanced features |
+| **Program** | Different faculties | Different buildings are used by different programs, so we want to test various locations |
+| **Phone type** | Both iPhone and Android | Ensures that the app works on both platforms |
+
+#### Where We'll Find Participants
+
+We will ask students to help test the app by:
+- Asking friends and classmates in our own classes
+- Reaching out to students from various programs
+
+#### Test User Representation
+
+While our test users are primarily Concordia students, the intended end-users also include faculty (professors), teaching assistants, and visitors such as CEGEP students touring the campus. Due to limited access to these groups, we will not include them in our testing. However, students represent the largest segment of app end-users, and our sample includes both new and returning students from various programs, which reasonably approximates the broader user population.
+
 ### 6.5.4 Test results
 (Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-
 clicks, engagement time, time to complete a task, user errors).
