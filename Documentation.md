@@ -831,8 +831,6 @@ After evaluating these options, we selected **Lookback Participate** combined wi
 
 ### 6.5.3 User group characteristics/Load characteristics 
 
-## 6.5.3 User Group Characteristics
-
 For usability testing of the Campus Guide app, we will recruit **6-8 participants** from Concordia University's student population. This sample size should give us enough feedback to identify common usability issues without being too difficult to manage.
 
 #### Participant Recruitment
