@@ -22,11 +22,11 @@ Participants are asked to complete the following 5 tasks while they're encourage
 
 | Task # | Description |
 |--------|-------------|
-| **1** | Toggle between the Loyola campus and SGW on the home page ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
-| **2** | Select a building (random) and read its information out loud ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
-| **3** | Navigate to destination page. Select a start and end building ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
-| **4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
-| **5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus") |
+| **1** | Toggle between the Loyola campus and SGW on the home page. ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
+| **2** | Select a building (random) and read its information out loud. ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
+| **3** | Navigate to destination page. Select a start and end building and click on the CTA button. ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
+| **4** | (Following task 4) Toggle between different transpiration modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
+| **5** | Verify if there is a shuttle bus ([US 2.6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20)) leaving Loyola campus within the next 10 minutes (say "bus passes" or "no bus"). |
 
 Loopback tasks will be updated during release 3
 
@@ -61,6 +61,30 @@ A total of **[TBD]** will take part in usability testing. The first two particip
 | P-6 | TBD | TBD | TBD | TBD | TBD | TBD | |
 
 # 4. Session Recordings
+
+As mentioned above, recordings are produced with **Lookback Participate**. Participants receive a unique participant link that directs them to download the Lookback Participate app and begin their recorded session. The team can monitor live sessions or watch recordings later through the Lookback lobby dashboard.
+
+- **Participant Link**: [https://participate.lookback.io/8e4upz](https://participate.lookback.io/8e4upz) - testers use this to join
+- **Team Lobby**: [https://lookback.io/lobby/9yXnpJ](https://lookback.io/lobby/9yXnpJ) - where the team can watch sessions live and access recordings
+
+### Dashboard Preview
+
+Below is a screenshot of the Lookback lobby dashboard before any sessions have been recorded:
+
+<img width="700" alt="lookback dashboard" src="https://github.com/user-attachments/assets/74373c3c-aa6b-4f00-a5a6-c25a23efe04c" />
+
+As sessions are completed, they will appear in this dashboard with recordings, timestamps, and optional face camera footage.
+
+---
+
+### P-999 — Yousef Bisharah (Pilot Test)
+
+-- video here
+
+**Observations:**
+- 
+- 
+- 
 
 # 5. Survey Results
 
