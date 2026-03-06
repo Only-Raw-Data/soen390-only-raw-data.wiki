@@ -809,7 +809,7 @@ To evaluate the usability of the Campus Guide app, we will conduct task-based te
 
 The following metrics will be used to measure usability:
 
-| Metric | Description | How It Will Be Measured |
+| Metric | Description | Measurement |
 |--------|-------------|------------------------|
 | **Task Success Rate** | The percentage of participants who successfully complete each assigned task without assistance. A task is considered successful if the user reaches the intended destination or outcome. | Each task will be scored as success (1) or failure (0); the rate will be calculated as (successful completions / total participants) × 100%. |
 | **Time on Task** | The duration (in seconds) each participant takes to complete a given task, measured from the moment they begin until they indicate completion or give up. | Task completion times will be extracted from session recordings; average, minimum, and maximum times will be calculated per task. |
@@ -819,7 +819,16 @@ The following metrics will be used to measure usability:
 These metrics were selected because they provide a balanced view of usability: task success measures effectiveness, time on task measures efficiency, error rate reveals friction points, and user satisfaction captures the subjective experience. Together, they will help identify specific areas where the app's interface and navigation can be improved.
 
 ### 6.5.2 Tools
-(Discuss the research you did on tools and justify the selection of the tool(s) you will use.)
+
+#### UXCam Evaluation
+We initially researched **UXCam**, a platform offering session recordings and heatmaps through their React Native library. However, UXCam requires **native modules**, meaning our app cannot run in Expo Go, our standard development environment. Implementing it would require custom development builds using EAS Build, adding couple of hours of setup per developer and significant ongoing maintenance. This complexity outweighed the benefits that UXCam can offer for our basic usability testing needs.
+
+#### Lookback SDK Evaluation
+We then evaluated **Lookback's embedded SDK**. Investigation revealed critical limitations: the [react-native-lookback](https://github.com/spotify/react-native-lookback) library is **unmaintained** (last update 7 years ago) and, more importantly, is **iOS-only**. Since our Campus Guide app targets both Android and iOS users, and our team primarily develops on Android through Expo, an iOS-only solution was incompatible with our requirements.
+
+#### Final Solution: Lookback Participate + Google Forms
+After evaluating these options, we selected **Lookback Participate** combined with **Google Forms**. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
+
 ### 6.5.3 User group characteristics/Load characteristics 
 (For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user
 group. If the test users are not the actual end-users, show that the characteristics of the test users are
