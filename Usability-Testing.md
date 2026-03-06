@@ -47,6 +47,19 @@ After completing the tasks, participants fill out a **Google Forms** questionnai
 
 # 3. Participants
 
+A total of **[TBD]** will take part in usability testing. The first two participants (P-999 and P-000) will serve as the release two pilot tests to identify any issues with the test setup full use. The remaining participants will form the main test group.
+
+| Participant | Name | Age | Program | Year | Gender | Device | Notes |
+|-------------|------|-----|---------|------|--------|--------|-------|
+| P-999 | Yousef Bisharah | 24 | Software Engineering | 3rd | Male | iPhone | Pilot test |
+| P-000 | TBD | TBD | TBD | TBD | TBD | TBD | Pilot test |
+| P-1 | TBD | TBD | TBD | TBD | TBD | TBD | |
+| P-2 | TBD | TBD | TBD | TBD | TBD | TBD | |
+| P-3 | TBD | TBD | TBD | TBD | TBD | TBD | |
+| P-4 | TBD | TBD | TBD | TBD | TBD | TBD | |
+| P-5 | TBD | TBD | TBD | TBD | TBD | TBD | |
+| P-6 | TBD | TBD | TBD | TBD | TBD | TBD | |
+
 # 4. Session Recordings
 
 # 5. Survey Results
