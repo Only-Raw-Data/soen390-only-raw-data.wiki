@@ -815,7 +815,7 @@ similar to those of the intended end-users.)
 (Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-
 clicks, engagement time, time to complete a task, user errors).
 In Release #3 you will add the reports after your UI improvements and compare with the previous ones.)
-###6.5.5 Analysis and actions
+### 6.5.5 Analysis and actions
 (Analyze the reports and explain the actions you will take for UI improvements.
 In Release #3, include pull requests implementing the actions for UI improvements.)
 
