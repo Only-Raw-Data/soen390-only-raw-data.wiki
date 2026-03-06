@@ -25,9 +25,9 @@ Participants are asked to complete the following 4 tasks while they're encourage
 | **1** | Toggle to the Loyola Campus on the home page. ([US 1.2](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/5)) |
 | **2** | Select a building (random) and read its information out loud. ([US 1.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/9)) |
 | **3** | Navigate to destination page. Select a start and end building and click on the CTA button. ([US 2.1](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/11)) |
-| **4** | (Following task 4) Toggle between different transportation modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
+| **4** | (Following task 3) Toggle between different transportation modes and observe polyline ([US 2.3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/13)) / time difference. ([US 2.5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17)) |
 
-Loopback tasks will be updated during release 3
+Lookback tasks will be updated during release 3
 
 ## 2.3 Google Forms
 
@@ -46,7 +46,7 @@ After completing the tasks, participants fill out a [**Google Forms** questionai
 
 # 3. Participants
 
-A total of **[TBD]** will take part in usability testing. The first two participants (P-999 and P-000) will serve as the release two pilot tests to identify any issues with the test setup full use. The remaining participants will form the main test group.
+A total of **[TBD]** will take part in usability testing. The first two participants (P-999 and P-000) will serve as the release 2 pilot tests to identify any issues with the test setup before full use. The remaining participants will form the main test group.
 
 | Participant | Name | Age | Program | Year | Gender | Device | Notes |
 |-------------|------|-----|---------|------|--------|--------|-------|
@@ -99,7 +99,7 @@ After completing their recorded sessions, participants fill out a Google Forms q
 
 Below is a preview of how responses appear in Google Forms:
 
-<img width="1035" alt="survey_results" src="https://github.com/user-attachments/assets/d9d4288e-c8ac-4275-9fd5-91ae39e57bef" />
+<img width="800" alt="survey_results" src="https://github.com/user-attachments/assets/d9d4288e-c8ac-4275-9fd5-91ae39e57bef" />
 
 These automatically generated visualizations will help us quickly assess satisfaction trends across participants and map them against the quantitative metrics (task success, time per task, error rate) captured during Lookback sessions.
 
