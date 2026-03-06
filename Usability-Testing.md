@@ -95,8 +95,6 @@ This view shows valuable information, such as the current task being done, how m
 
 # 5. Survey Results
 
-## 5. Survey Results
-
 After completing their recorded sessions, participants fill out a Google Forms questionnaire to capture their subjective experience with the app. Google Forms automatically generates visual summaries of responses, including pie charts for each question, making it easy to identify patterns and outliers at a glance.
 
 Below is a preview of how responses appear in Google Forms:
