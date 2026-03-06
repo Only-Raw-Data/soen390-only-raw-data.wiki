@@ -800,6 +800,7 @@ Maestro uses a system of assertion. At each stage, it is possible to halt execut
 * **Test maintenance** - updates to UI components sometimes break multiple end-to-end tests, requiring frequent updates to selectors or test scripts
 
 Maestro allows us to cover both typical usage and edge cases, such as searching for non existent buildings with checks like `assertNotVisible`.
+
 ## 6.5 Usability testing
 
 The data collected here serves as preliminary research as well as the base for our [Usability Testing (Wiki)](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing) solution.
