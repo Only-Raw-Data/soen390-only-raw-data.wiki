@@ -861,6 +861,10 @@ We will ask students to help test the app by:
 
 While our test users are primarily Concordia students, the intended end-users also include faculty (professors), teaching assistants, and visitors such as CEGEP students touring the campus. Due to limited access to these groups, we will not include them in our testing. However, students represent the largest segment of app end-users, and our sample includes both new and returning students from various programs, which reasonably approximates the broader user population.
 
+A detailed breakdown of participant demographics, including age, program, year, and device type, is maintained in the project wiki: [Usability Testing - Participants](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#3-participants)
+
+A sample outreach message (which is one of our recruitment methods) can also be found in the project wiki: [Usability Testing - Method - Recruitment](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#21-recruitment)
+
 ### 6.5.4 Test results
 
 _*To be completed in Release #3_
