@@ -71,9 +71,9 @@ As mentioned above, recordings are produced with **Lookback Participate**. Parti
 
 Below is a screenshot of the Lookback lobby dashboard before any sessions have been recorded:
 
-<img width="700" alt="lookback dashboard" src="https://github.com/user-attachments/assets/74373c3c-aa6b-4f00-a5a6-c25a23efe04c" />
+<img width="1000" alt="lookback dashboard" src="https://github.com/user-attachments/assets/74373c3c-aa6b-4f00-a5a6-c25a23efe04c" />
 
-As sessions are completed, they will appear in this dashboard with recordings, timestamps, and optional face camera footage.
+As sessions are completed, they will appear in this dashboard with additional information.
 
 ---
 
