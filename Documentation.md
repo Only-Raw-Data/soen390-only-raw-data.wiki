@@ -645,11 +645,12 @@ Epic 2
 
 ## US 2.4
 <img width="566" height="486" alt="image" src="https://github.com/user-attachments/assets/074ab8e0-f116-4ad9-9817-83ee33f895b4" />
+
 ## US 2.5 
-<img width="701" height="502" alt="image" src="https://github.com/user-attachments/assets/9a6956e6-fdfb-4568-acd1-7b142e63823c" />
+<img width="554" height="447" alt="image" src="https://github.com/user-attachments/assets/e2b23c91-0d3a-4298-bec5-a3efbcbae4de" />
 
 ## US 2.6
-<img width="509" height="1135" alt="US 2 5" src="https://github.com/user-attachments/assets/a2ce7daa-bde3-43de-b654-aa9c12164831" />
+<img width="701" height="496" alt="image" src="https://github.com/user-attachments/assets/956c153b-6a2d-42e4-a456-024b371bbd24" />
 
 Epic 3
 <img width="457" height="487" alt="image" src="https://github.com/user-attachments/assets/dc3517d6-b775-433b-801d-a176e148a14b" />
