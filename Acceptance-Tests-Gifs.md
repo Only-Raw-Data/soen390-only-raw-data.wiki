@@ -47,8 +47,13 @@
 <img src="https://github.com/user-attachments/assets/1424371b-abe2-419e-a357-0a645a21aa00" width="1200" />
 
 ## US1.5
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/">AT-1.5.1</a>. CHANGE THIS</p>
-<img src="" width="1200" />
+<p>SGW:</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/153">AT-1.5.3</a></p>
+<img src="https://github.com/user-attachments/assets/12a2a61a-8b99-45e9-9aee-68adcc98aee5" width="1200" />
+
+<p>Loyola:</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/153">AT-1.5.3</a></p>
+<img src="https://github.com/user-attachments/assets/5510ab76-115a-4fb9-845b-3402dce77018" width="1200" />
 
 ## US2.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/86">AT-2.1.4</a>.</p>
