@@ -277,7 +277,7 @@ Complex UI screens are built by composing small, focused functional components.
 
 **Benefit**: Highly flexible UI. We can easily toggle navigation overlays or building details based on the application state without complex class hierarchies.
 
-### 4.6 Potential Future Design Patterns
+## 4.6 Potential Future Design Patterns
 
 To further improve the scalability and maintainability of the project, the following design patterns are recommended for future implementation:
 
