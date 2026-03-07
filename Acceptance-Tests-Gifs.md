@@ -85,9 +85,9 @@
 ## US3.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/107">AT-3.1.4</a>.</p>
 <p>Succesful search:</p>
-<img src="https://github.com/user-attachments/assets/8e2f67f9-8de5-417e-86c8-d72e9abad720" width="1200" />
+<img src="https://github.com/user-attachments/assets/6f7ed633-704c-4468-bff8-0116528fb0c1" width="1200" />
 <p>Failed search:</p>
-<img src="https://github.com/user-attachments/assets/c5c7b531-0ad2-4e5e-8611-b981b080e9c3" width="1200" />
+<img src="https://github.com/user-attachments/assets/71c4c958-22a2-4956-a694-f678e8e8caee" width="1200" />
 
 ## US3.2
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/112">AT-3.2.5</a>.</p>
@@ -103,4 +103,4 @@
 
 ## US3.5
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/129">AT-3.5.5</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/eebd7df3-2c89-4705-b8b4-08329479887c" width="1200" />
