@@ -6,6 +6,11 @@ In addition to feature implementation, the team emphasized improving development
 
 By the end of Sprint 3, the objective was to deliver the planned user stories, ensure the system remained stable through automated tests, and prepare the project for the next development phase.
 ## Sprint Summary
+During Sprint 3, the team worked on completing both previously pushed user stories and newly planned features. A total of **58 story points** were included in the sprint backlog. The team successfully completed **five user stories**: **US2.3, US2.4, US2.5, US2.6, and US3.1**, representing **45 completed story points**.
+
+While working on the implementation of these requirements, it was important for the team to carefully **document the system behavior, code structure, and development decisions**. This additional documentation effort required more time than initially expected. As a result, the final user story **US3.2 (13 story points)** could not be completed within the sprint timeframe and was **pushed to Sprint 4**.
+
+Despite this carryover, the team demonstrated **improved sprint planning compared to the previous sprint**, where **23 story points had been pushed forward**. In Sprint 3, only **13 story points were carried over**, showing better estimation and planning. Overall, the sprint resulted in strong progress in feature implementation, improved development practices, and better preparation for the next sprint.
 ## Sprint Stats
 | User Story | Story Points | Status |
 |------------|--------------|--------|
