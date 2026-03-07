@@ -9,7 +9,8 @@
 | US2.5      | 8            | DONE   |
 | US2.6      | 8            | DONE   |
 | US3.1      | 8            | DONE   |
-| **Total**  | **45**       | **Completed** |
+| US3.2      | 13           | PUSHED TO SPRINT 4 |
+| **Total**  | **58**       | **13** |
 ## Burndown
 <img width="770" height="432" alt="Iteration 3 Burndown Chart" src="https://github.com/user-attachments/assets/59eda567-6669-42ac-9b30-bd5c7335a3c8" />
 
