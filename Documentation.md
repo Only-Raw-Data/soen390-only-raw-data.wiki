@@ -163,11 +163,11 @@ This architecture emphasizes **composition over inheritance**, clear separation 
 
 ## 4.3 Component Diagram
 
-![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/Component_Diagram.svg)
+![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/Component_Diagram.png)
 
 ## 4.4 Class Diagram
 
-![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/class_diagram.png)
+![alt](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/docs/class_diagram.svg)
 
 ## 4.5 Design Patterns
 
