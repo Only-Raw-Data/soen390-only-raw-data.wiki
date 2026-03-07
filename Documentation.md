@@ -640,11 +640,8 @@ More Information page
 <img width="500" height="1135" alt="US 1 5" src="https://github.com/user-attachments/assets/a85d73c3-358d-4a87-91b1-51c7cd092970" />
 
 Epic 2
-## US 2.1
+## US 2.1 - 2.3
 <img width="477" height="484" alt="image" src="https://github.com/user-attachments/assets/d283309c-173c-44f0-a591-b776a33f5edd" />
-
-## US 2.3
-<img width="509" height="1137" alt="US 2 3" src="https://github.com/user-attachments/assets/d2353a12-418b-45c1-983f-8329d7f1aa8c" />
 
 ## US 2.4
 <img width="566" height="486" alt="image" src="https://github.com/user-attachments/assets/074ab8e0-f116-4ad9-9817-83ee33f895b4" />
