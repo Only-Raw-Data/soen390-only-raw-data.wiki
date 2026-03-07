@@ -147,7 +147,15 @@ phases. Align release features with user priorities and project timelines.)
 
 ## 4.1 Overview of the Architecture
 
-The Campus Guide app follows a **layered, component-driven architecture** optimized for mobile UX and location-based features. Presentation is implemented with React Native and Expo, with reusable UI components keeping the UI thin and focused on rendering. App-scoped state and orchestration are handled by React Context providers, such as `DirectionsContext.tsx`, enabling multiple components to react to state changes without prop drilling. Platform integrations and side effects, including geolocation and building data, are encapsulated behind custom hooks (e.g., `useUserLocation.ts`, `useBuildingPolygons.ts`) and stateless service facades (e.g., `directionsService.ts`) to separate concerns and simplify testing. Models, types, and constants provide a single source of truth, while utility functions handle shared logic like distance calculations. This architecture emphasizes **composition over inheritance**, clear separation of concerns, and extensibility, allowing features such as indoor navigation or calendar integration to be added incrementally without major refactors.
+The Campus Guide app follows a **layered, component-driven architecture** optimized for mobile UX and location-based features. Presentation is implemented with React Native and Expo, with reusable UI components keeping the UI thin and focused on rendering. App-scoped state and orchestration are handled by React Context providers, such as `DirectionsContext.tsx` and `IndoorMapContext.tsx`, enabling multiple components to react to state changes without prop drilling. 
+
+Key architectural components include:
+- **Navigation Engine**: Handles both outdoor (Google Routes API) and indoor (custom Dijkstra-based) routing.
+- **Service Layer**: Stateless facades (e.g., `directionsService.ts`, `indoorGraphService.ts`) encapsulate complex logic and API interactions.
+- **Reactive State**: Context Providers manage global application state, from user location to active navigation paths.
+- **Platform Abstraction**: Custom hooks (e.g., `useUserLocation.ts`, `useBuildingPolygons.ts`) wrap platform-specific APIs into React-idiomatic interfaces.
+
+This architecture emphasizes **composition over inheritance**, clear separation of concerns, and extensibility, allowing features such as indoor navigation, shuttle bus tracking, or calendar integration to be integrated seamlessly.
 
 ## 4.2 Domain Model
 
@@ -163,126 +171,111 @@ The Campus Guide app follows a **layered, component-driven architecture** optimi
 
 ## 4.5 Design Patterns
 
-This section outlines the main architectural and design patterns used in the codebase, where they appear, and why they were chosen. The goal is to keep the system **modular, maintainable, and scalable** as features like indoor navigation and calendar integration are added.
+This section outlines the main architectural and design patterns used in the codebase. These patterns were chosen to ensure the system remains **modular, maintainable, and scalable**.
 
 ---
 
 ### 1. Context + Observer (Publisher–Subscriber)
 
 **Where**
-- `app/context/DirectionsContext.tsx`
-- Planned: `IndoorNavigationContext`, `CalendarContext`
+- `app/context/DirectionsContext.tsx`: Manages outdoor routing state.
+- `app/context/IndoorMapContext.tsx`: Orchestrates indoor navigation, floor selection, and room highlighting.
 
 **Why**  
-React Context combined with custom hooks acts as an observable state source. Components subscribe to state changes by calling hooks such as `useDirections()` or `useUserLocation()`.
+React Context combined with custom hooks acts as an observable state source. Components subscribe to state changes by calling hooks such as `useDirections()` or `useIndoorMap()`.
 
-This pattern works especially well for mobile UIs, where many components need to react to the same shared state (e.g., start/destination, active route, loading or error state) without prop drilling. It ensures synchronized updates across the UI with minimal coupling.
+**Benefit**: This pattern is crucial for mobile UIs where multiple UI layers (e.g., Search Bar, Map Markers, Routing Overlays) must stay synchronized with a single source of truth without complex prop-drilling.
 
 ---
 
 ### 2. Service / Facade
 
 **Where**
-- `app/services/directionsService.ts`
-- Planned: `CalendarService`, `IndoorNavigationService`, `POIService`
+- `app/services/directionsService.ts`: Facade for Google Routes API and cross-campus shuttle logic.
+- `app/services/indoorGraphService.ts`: Logic for building navigation graphs from GeoJSON data.
+- `app/services/indoorPathService.ts`: Implementation of Dijkstra's algorithm for indoor routing.
 
 **Why**  
-Services encapsulate:
-- External API calls (Google Routes API, Overpass API)
-- Data parsing and transformation (e.g., polyline decoding)
-- Non-UI business logic
+Services encapsulate external API calls, complex data transformations (like haversine distance or polyline decoding), and non-UI business logic.
 
-By treating services as **stateless facades**, contexts and components remain simple and focused. This cleanly separates API/HTTP concerns from UI state management and makes services easy to test and reuse.
+**Benefit**: By treating services as **stateless facades**, we keep Contexts and Components focused on state management and rendering. This makes the core logic easier to unit test in isolation from the React lifecycle.
 
 ---
 
-### 3. Custom Hooks as Adapters
+### 3. Custom Hooks as Adapters / Specialized Controllers
 
 **Where**
-- `app/hooks/useUserLocation.ts`
-- `app/hooks/useBuildingPolygons.ts`
-- Planned: `useIndoorNavigation`, `usePOILocations`, `useCalendarIntegration`
+- `app/hooks/useUserLocation.ts`: Adapts `expo-location` into the app's coordinate system.
+- `app/hooks/useBuildingPolygons.ts`: Adapts Overpass API data for map rendering.
 
 **Why**  
-Custom hooks adapt external libraries and platform APIs (such as `expo-location` or Overpass queries) into the app’s internal data models and lifecycle.
+Custom hooks adapt external libraries and platform APIs into the app’s internal data models.
 
-They provide a composable, React-idiomatic interface that:
-- Encapsulates side effects
-- Handles loading and error states
-- Keeps components declarative and clean
+**Benefit**: They encapsulate side effects (like permissions and subscription cleanup) and handle loading/error states in a reusable, declarative way, keeping components clean.
 
 ---
 
 ### 4. Provider as a Singleton-like Registry
 
 **Where**
-- `app/(tabs)/_layout.tsx` wrapping the app with `DirectionsProvider`
+- `app/(tabs)/_layout.tsx`: Wraps the application in `DirectionsProvider` and `IndoorMapProvider`.
 
 **Why**  
-Each Context Provider is instantiated once per app lifecycle, effectively acting like a **singleton** while still following React best practices.
+Each Provider is instantiated once per app lifecycle, effectively acting like a **singleton** within the React component tree.
 
-This guarantees a single source of truth for global state (e.g., directions data) without introducing manual singleton patterns or global variables.
+**Benefit**: Guarantees a single, consistent state for global features (like the current active route) while adhering to React's unidirectional data flow.
 
 ---
 
-### 5. MVC-like Separation of Concerns
+### 5. MVC (Model-View-Controller) Separation
 
 **Where**
-- **Presentation**: `app/components/*`
-- **Controller**: `app/context/*`
-- **Model**: `app/types/*`, `constants/*`
+- **Model**: `app/types/*`, `constants/buildings.json` (Data definitions and static data).
+- **View**: `app/components/*` (Stateless UI components like `MapView`, `IndoorMapView`).
+- **Controller**: `app/context/*` (Contexts acting as controllers that orchestrate state and services).
 
 **Why**  
-Although not a strict MVC implementation, this separation helps:
-- Keep UI components focused purely on rendering
-- Centralize logic and orchestration in contexts
-- Isolate data definitions and constants
+This separation guides where logic should live. If it’s about "how it looks," it's a Component. If it's "how it changes," it's a Context. If it's "what it is," it's a Type or Constant.
 
-This improves readability, testability, and long-term maintainability.
+**Benefit**: Significant improvement in testability and readability, as responsibilities are clearly demarcated.
 
 ---
 
-### 6. Repository / Data Source Abstraction (Lightweight)
+### 6. Repository Pattern (Data Abstraction)
 
 **Where**
-- `constants/buildings.ts`
-- `constants/buildings.json`
-- `useBuildingPolygons` (Overpass caching and abstraction)
+- `constants/buildings.ts`, `constants/buildings.json`
+- `constants/indoorData/*.json`: Local storage for building GeoJSON.
 
 **Why**  
-These files act as centralized data sources for building and campus data. Abstracting data access:
-- Reduces repeated API queries
-- Provides caching
-- Makes it easy to swap or extend data-loading strategies later
+These act as centralized data sources. For indoor navigation, the app "queries" these local JSON files through helper functions.
+
+**Benefit**: Decouples the application logic from the underlying storage format (local JSON vs. remote database).
 
 ---
 
-### 7. Strategy Pattern (Simple Behavioral Mapping)
+### 7. Strategy Pattern (Behavioral Mapping)
 
 **Where**
-- `app/services/directionsService.ts` (`modeMapping`)
+- `app/services/directionsService.ts` (`modeMapping`): Maps UI transportation modes to API travel modes.
+- `app/services/indoorGraphService.ts`: Different cost penalties for Elevators vs. Staircases during pathfinding.
 
 **Why**  
-Transportation modes are mapped to API travel modes through a strategy-like mapping. This makes it easy to:
-- Add new traversal modes
-- Modify routing behavior per mode
-- Extend routing logic without changing consumers
+Determines routing behavior dynamically based on the user's selection or the environment.
+
+**Benefit**: Adding new transportation methods or routing constraints (e.g., "accessible route only") is as simple as adding a new strategy mapping.
 
 ---
 
 ### 8. Composition over Inheritance
 
 **Where**
-- UI components such as `MapViewApp` composing:
-  - `BuildingSearchComponent`
-  - `BuildingInformation`
-  - `MapView`
+- `app/components/MapView.tsx` and `app/components/IndoorMapView.tsx`: Composed of multiple specialized sub-components like `Marker`, `Polyline`, and `Polygon`.
 
 **Why**  
-React favors functional composition over class inheritance. This approach:
-- Keeps components reusable
-- Encourages small, focused building blocks
-- Fits well with dynamic mobile UI layouts
+Complex UI screens are built by composing small, focused functional components.
+
+**Benefit**: Highly flexible UI. We can easily toggle navigation overlays or building details based on the application state without complex class hierarchies.
 
 ## 4.6 External Libraries
 
@@ -292,16 +285,19 @@ This section lists the major libraries, frameworks, and external APIs used (or p
 
 ### 1. Core UI & Frameworks
 - **React / React Native**
-  - Role: Core UI framework and component model
-  - Where: All components under `app/components/*` and pages under `app/(tabs)/*`
+  - **Role**: Core UI framework and component model.
+  - **Where**: All components under `app/components/*` and pages under `app/(tabs)/*`.
+  - **Comparative Choice**: Chosen over **Swift** (iOS) and **Kotlin** (Android) because **React Native** allows for a **single codebase** to support both platforms, significantly reducing development time and maintenance overhead. Compared to native development, React Native ensures faster updates and cross-platform compatibility with minimal effort. We also avoided frameworks like **Zamarin** and **Flutter** due to their additional complexity or lack of deep integration with the platform's native ecosystem. The team was more familiar with JavaScript-based environments, making **React Native** a natural choice for leveraging existing skills and achieving optimal productivity.
   
 - **Expo**
-  - Role: Development and runtime platform (builds, permissions, managed workflow)
-  - Where: `app.json`, usage of `expo-location`, `expo-router`, and other Expo APIs
+  - **Role**: Development and runtime platform (builds, permissions, managed workflow).
+  - **Where**: `app.json`, usage of `expo-location`, `expo-router`, and other Expo APIs.
+  - **Comparative Choice**: Chosen over raw React Native for its **managed workflow** that simplifies **build configuration** and **environment setup**. **Expo** allows the team to avoid complex native code configurations, which are common in a traditional React Native setup. With Expo’s rich suite of APIs (e.g., **expo-location** for geolocation), the team can focus on building features instead of dealing with low-level configuration, speeding up development and reducing the risk of errors.
 
 - **TypeScript**
-  - Role: Static typing, interfaces, and type safety
-  - Where: `app/types/*`, `constants/*`
+  - **Role**: Static typing, interfaces, and type safety.
+  - **Where**: `app/types/*`, `constants/*`.
+  - **Comparative Choice**: **TypeScript** was preferred over **JavaScript** for its **type safety** and improved developer experience. By using TypeScript, the team can avoid common pitfalls of dynamic typing and catch errors early in the development process, leading to more reliable and maintainable code. **TypeScript** enhances **code readability** and **collaboration** by providing clear contracts between components, services, and contexts. This decision was driven by the team’s experience with **TypeScript** in other projects and the added benefits of scalability in larger codebases.
 
 ---
 
@@ -309,30 +305,38 @@ This section lists the major libraries, frameworks, and external APIs used (or p
 - **react-native-maps**
   - Role: Map rendering (MapView, Marker, Polygon, Polyline)
   - Where: `app/components/MapView.tsx`
+  - **Comparative Choice**: Selected over *Mapbox GL* or *Google Maps SDK*. Benefits from seamless integration with the Expo managed workflow and provides a robust, free baseline for multiple platforms (iOS/Android) without the complex setup of binary dependencies.
   
 - **expo-location**
   - Role: Geolocation permissions and tracking
   - Where: `app/hooks/useUserLocation.ts`
+  - **Comparative Choice**: Chosen over *react-native-geolocation-service*. It provides a unified, cross-platform API that handles system-level permissions and background tracking out of the box, which is essential for Expo-based environments.
   
 - **Google Maps Routes API v2** (external)
   - Role: Primary routing and directions provider
   - Where: `app/services/directionsService.ts`
   - Note: Requires `EXPO_PUBLIC_GOOGLE_MAPS_API_KEY` in environment
+  - **Comparative Choice**: Transitioned to *v2* over the legacy *Directions API (v1)* and *Mapbox Directions*. v2 offers a modernized REST interface with field masks for payload optimization and superior support for multimodal routing (walking, driving, transit).
   
+- **@googlemaps/polyline-codec**
+  - Role: Decodes encoded polyline strings from Google Routes API into coordinate arrays.
+  - Where: `app/services/directionsService.ts`
+
 - **Overpass API (OpenStreetMap)** (external)
   - Role: Building polygons and POI data source
-  - Where: `app/hooks/useBuildingPolygons.ts` and planned `POIService`
+  - Where: `app/hooks/useBuildingPolygons.ts`
+  - **Comparative Choice**: Selected over *Google Places API* for geometry data. Overpass allows for precise retrieval of building footprints (polygons), which is critical for our indoor navigation graph and 3D-like map overlays, data that is not readily available via traditional search APIs.
 
 ---
 
-### 3. Optional / Planned APIs
+### 3. Planned APIs
 - **Google Places API**
   - Role: Additional POI data
-  - Where: Planned `POIService`
+  - Where: Potential `POIService`
   
 - **Google Calendar API & OAuth 2.0**
   - Role: Calendar sync, user events, and classroom directions
-  - Where: Planned `CalendarService` and `useCalendarIntegration`
+  - Where: Potential `CalendarService`
 
 ---
 
@@ -358,6 +362,7 @@ This section lists the major libraries, frameworks, and external APIs used (or p
 - **Maestro**
   - Role: End-to-end test automation (UI flows, integration scenarios)
   - Where: Test scripts under `.maestro/*`
+  - **Comparative Choice**: Preferred over *Appium* or *Detox*. Maestro's YAML-based syntax and lack of flaky "flakiness hunters" (like ID-based waits) make it significantly faster for the team to write and maintain mobile E2E flows compared to traditional Selenium-based alternatives.
 
 
 ---
