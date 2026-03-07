@@ -624,40 +624,45 @@ Epic 1
 <img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
 
 ## US 1.2
-<img width="439" height="948" alt="US 1.2" src="https://github.com/user-attachments/assets/a7a4f6d8-88c5-4d58-8831-1986d0c71396"  />
+<img width="549" height="486" alt="image" src="https://github.com/user-attachments/assets/f76d7021-e5e8-4d16-99f3-020804bfeff2" />
 
 ## US 1.3
-<img width="526" height="1139" alt="US 1 3" src="https://github.com/user-attachments/assets/ae7d87f8-c542-45e6-82d5-56f94b28d4bd" />
+<img width="576" height="484" alt="image" src="https://github.com/user-attachments/assets/46abfb48-bb24-49a7-8a90-d6a967bbbfb3" />
 
 ## US 1.4
 <img width="518" height="1135" alt="US 1 4" src="https://github.com/user-attachments/assets/fa1cb12a-7f44-4afb-9378-2a453d57e7b9" />
 
 ## US 1.5
+<img width="580" height="484" alt="image" src="https://github.com/user-attachments/assets/e79a8389-97fb-4522-96bc-7a7ca62731f4" />
+
+## US 1.5
+More Information page 
 <img width="500" height="1135" alt="US 1 5" src="https://github.com/user-attachments/assets/a85d73c3-358d-4a87-91b1-51c7cd092970" />
 
 Epic 2
-<img width="1469" height="1284" alt="image" src="https://github.com/user-attachments/assets/fd51127a-5375-4eee-9494-fcd72724f15a" />
-
 ## US 2.1
-<img width="514" height="1135" alt="US 2 1" src="https://github.com/user-attachments/assets/d5b13dfd-f544-417a-b7ae-13e0a5f88bcd" />
+<img width="477" height="484" alt="image" src="https://github.com/user-attachments/assets/d283309c-173c-44f0-a591-b776a33f5edd" />
 
 ## US 2.3
 <img width="509" height="1137" alt="US 2 3" src="https://github.com/user-attachments/assets/d2353a12-418b-45c1-983f-8329d7f1aa8c" />
 
 ## US 2.4
-<img width="519" height="1135" alt="US 2 4" src="https://github.com/user-attachments/assets/7e26c7ee-8f78-4db4-9a02-774bb9086a25" />
+<img width="566" height="486" alt="image" src="https://github.com/user-attachments/assets/074ab8e0-f116-4ad9-9817-83ee33f895b4" />
+## US 2.5 
+<img width="701" height="502" alt="image" src="https://github.com/user-attachments/assets/9a6956e6-fdfb-4568-acd1-7b142e63823c" />
 
-## US 2.5
+## US 2.6
 <img width="509" height="1135" alt="US 2 5" src="https://github.com/user-attachments/assets/a2ce7daa-bde3-43de-b654-aa9c12164831" />
 
 Epic 3
-<img width="1322" height="1156" alt="image" src="https://github.com/user-attachments/assets/00f3f80c-7a4d-410d-b88d-9d5a2e67b8a1" />
-Epic 3
-<img width="1324" height="1155" alt="image" src="https://github.com/user-attachments/assets/2e9c0474-e4b8-4a30-847b-7ec5f9ceef6d" />
+<img width="457" height="487" alt="image" src="https://github.com/user-attachments/assets/dc3517d6-b775-433b-801d-a176e148a14b" />
 Epic 4
 <img width="1473" height="1288" alt="image" src="https://github.com/user-attachments/assets/908f904f-739b-4d17-b048-348e45f61bb7" />
 Epic 4
 <img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
+Epic 4
+<img width="646" height="511" alt="image" src="https://github.com/user-attachments/assets/3d29f6a5-d74b-4857-abbb-eca2e0abf160" />
+
 
 
 ---
