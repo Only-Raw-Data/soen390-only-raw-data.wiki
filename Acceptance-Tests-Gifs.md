@@ -10,6 +10,10 @@
 - [US2.5 Transportation Modes](#us25)
 - [US2.6: Concordia Shuttle Service](#us26)
 - [US3.1: Locate Room Indoors](#us31)
+- [US3.2: Shortest Indoor Path](#us32)
+- [US3.3: Accessible Indoor Directions](#us33)
+- [US3.4: Indoor Points of Interest](#us34)
+- [US3.5: Multi-Floor Indoor Directions](#us35)
 
 ---
 
@@ -84,3 +88,19 @@
 <img src="https://github.com/user-attachments/assets/8e2f67f9-8de5-417e-86c8-d72e9abad720" width="1200" />
 <p>Failed search:</p>
 <img src="https://github.com/user-attachments/assets/c5c7b531-0ad2-4e5e-8611-b981b080e9c3" width="1200" />
+
+## US3.2
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/112">AT-3.2.5</a>.</p>
+<img src="" width="1200" />
+
+## US3.3
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/117">AT-3.3.5</a>.</p>
+<img src="" width="1200" />
+
+## US3.4
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/123">AT-3.4.5</a>.</p>
+<img src="" width="1200" />
+
+## US3.5
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/129">AT-3.5.5</a>.</p>
+<img src="" width="1200" />
