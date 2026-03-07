@@ -2,19 +2,14 @@
 ## Sprint goal
 ## Sprint Summary
 ## Sprint Stats
-|----------|-------------|--------|
-| US1.1 | 3 | DONE |
-| US1.2 | 2 | DONE |
-| US1.5 | 2 | DONE |
-| US1.3 | 3 | DONE |
-| US2.1 | 5 | DONE |
-| US2.2 | 5 | DONE |
-| US1.4 | 3 | DONE |
-| US2.3 | 8 | IN PROGRESS |
-| US2.4 | 13 | PUSHED TO SPRINT 3|
-| US2.5 | 8 | PUSHED TO SPRINT 3 |
-| US2.6 | 8 | PUSHED TO SPRINT 3 |
-| **Total** | **60** | 23 |
+| User Story | Story Points | Status |
+|------------|--------------|--------|
+| US2.3      | 8            | DONE   |
+| US2.4      | 13           | DONE   |
+| US2.5      | 8            | DONE   |
+| US2.6      | 8            | DONE   |
+| US3.1      | 8            | DONE   |
+| **Total**  | **45**       | **Completed** |
 ## Burndown
 <img width="770" height="432" alt="Iteration 3 Burndown Chart" src="https://github.com/user-attachments/assets/59eda567-6669-42ac-9b30-bd5c7335a3c8" />
 
