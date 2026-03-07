@@ -277,7 +277,24 @@ Complex UI screens are built by composing small, focused functional components.
 
 **Benefit**: Highly flexible UI. We can easily toggle navigation overlays or building details based on the application state without complex class hierarchies.
 
-## 4.6 External Libraries
+### 4.6 Potential Future Design Patterns
+
+To further improve the scalability and maintainability of the project, the following design patterns are recommended for future implementation:
+
+| Pattern                        | Application Area       | Benefit                                                                 |
+| ------------------------------ | ---------------------- | ----------------------------------------------------------------------- |
+| State Machine (FSM)             | Navigation Flow & Auth | Eliminates impossible UI states and simplifies complex transitions (Outdoor ↔ Indoor). |
+| Strategy                        | Multi-modal Routing    | Decouples specific routing logic (Google API, Shuttle, Dijkstra) from the core state. |
+| Factory                         | Map Markers & POIs     | Centralizes the creation and styling of diverse map elements (Rooms, Buildings, Stops). |
+| Chain of Responsibility         | Location Resolution    | Sequentially searches through local DBs before falling back to external APIs. |
+| Proxy                           | Data Caching           | Enhances performance and offline support for GeoJSON and Map data. |
+
+Additionally, some **React Native specific** patterns to maintain include:
+- **Atomic Components**: Maintaining the modular and reusable nature of components.
+- **Stateful/Stateless Separation**: Keeping components clean and functional by separating state management.
+- **Container/Presentation Component Separation**: Ensuring that containers handle logic and presentation components focus purely on rendering.
+
+## 4.7 External Libraries
 
 This section lists the major libraries, frameworks, and external APIs used (or planned) in the app and their purpose.
 
