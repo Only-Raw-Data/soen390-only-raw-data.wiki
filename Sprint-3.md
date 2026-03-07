@@ -1,5 +1,10 @@
 ## Date : Feb 9 – Feb 22
 ## Sprint goal
+The goal of Sprint 3 was to complete the remaining user stories that were pushed from the previous sprint while continuing the development of new core features. During this sprint, the team focused on implementing the planned functionality, improving the overall stability of the application, and strengthening the testing infrastructure.
+
+In addition to feature implementation, the team emphasized improving development practices by writing unit tests, conducting code reviews through pull requests, and documenting refactoring efforts. The sprint also included preparing UI mockups for upcoming Sprint 4 features and researching usability testing tools to support future usability evaluations.
+
+By the end of Sprint 3, the objective was to deliver the planned user stories, ensure the system remained stable through automated tests, and prepare the project for the next development phase.
 ## Sprint Summary
 ## Sprint Stats
 | User Story | Story Points | Status |
