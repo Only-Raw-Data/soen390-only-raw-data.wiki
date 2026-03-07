@@ -65,24 +65,25 @@
 * Improve documentation by annotating class diagrams with relationships and design patterns, and documenting external libraries using a pros/cons comparison format.
 * Treat bugs as regular issues in the sprint board, with clear priority and story point estimates.
 
-*Concrete tasks to carry forward*
-Parent retro story US #203 [[text](url)](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/203)
 
 ## Product Owner Feedback
 Well done team, here are some notes for adjustments:
 
-Be prepared for our meetings, take the responsibility for explaining the tasks and demo the application
-The connections between classes in the class diagram are not clear
-Elaborate more on how each design pattern helps in each specific part of the application
-Have a comparative approach for external libraries (pros/cons and justification)
-Make sure to add the retro results in wiki
-Assign story points to tasks instead of US
-Annotate different components in mockups (buttons, etc.) with explanation, and make mockups more realistic (add real maps)
-Upload coverage report to sonar to keep track of it
-Show current location even outside the campus
-replace red dots with the name of the buildings 
-Have a distinguishable color for the building I am currently located at
-Have a different line (dotted/solid) for different types of transportation
-Make the title of PRs more descriptive 
-Tream bug issues like regular issues, define them in your board and plan them based on their priority
-Document your findings and plan for usability testing
+* Be prepared for our meetings, take the responsibility for explaining the tasks and demo the application
+* The connections between classes in the class diagram are not clear
+* Elaborate more on how each design pattern helps in each specific part of the application
+* Have a comparative approach for external libraries (pros/cons and justification)
+* Make sure to add the retro results in wiki
+* Assign story points to tasks instead of US
+* Annotate different components in mockups (buttons, etc.) with explanation, and make mockups more realistic (add real maps)
+* Upload coverage report to sonar to keep track of it
+* Show current location even outside the campus
+* Replace red dots with the name of the buildings 
+* Have a distinguishable color for the building I am currently located at
+* Have a different line (dotted/solid) for different types of transportation
+* Make the title of PRs more descriptive 
+* Tream bug issues like regular issues, define them in your board and plan them based on their priority
+* Document your findings and plan for usability testing
+
+*Concrete tasks to carry forward*
+Parent retro and PM feedback story US #203 [[text](url)](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/203)
