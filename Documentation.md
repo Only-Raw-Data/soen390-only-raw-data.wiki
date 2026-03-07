@@ -1027,9 +1027,17 @@ Sprint 2 refactoring efforts targeted **technical debt reduction** and **structu
 
 ---
 
-## Sprint 3 Refactorings (Coming Soon)
+## Sprint 3 Refactorings
 
-Refactoring activities for Sprint 3 will continue focusing on improving structure, readability, and maintainability as new features are implemented.
+| Refactoring Type | Link / PR |
+| :--- | :--- |
+| Reduce Cognitive Complexity | [Reduce Cognitive Complexity](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
+| Fix TypeScript Types | [Fix TypeScript Types](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
+| Use Aliases | [Use Aliases](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/182) |
+
+### Explanation
+
+For Sprint 3, as the codebase grew, and the complexity of the tasks increased, we saw an increase of Cognitive Complexity in some files and variables who did not have a type or needed one. The refactorings mainly cover these issues to reduce Cognitive Complexity as well to improve variable understanding and readability. Also, we tried to normalize the way files get imported by using Aliases instead of relative paths.
 
 ---
 
