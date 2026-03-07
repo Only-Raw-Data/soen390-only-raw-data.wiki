@@ -6,83 +6,65 @@
 <img width="770" height="432" alt="Iteration 3 Burndown Chart" src="https://github.com/user-attachments/assets/59eda567-6669-42ac-9b30-bd5c7335a3c8" />
 
 ## Sprint Retrospective
-# Sprint Retrospective — M.A.R.I.A.
-**Retro: Sprint <3>**
+
+---
+## What should we keep doing
+
+* Daily communication through Discord to keep the team aligned.
+* Our development workflow improved, with consistent PR reviews catching bugs before merging and branch naming conventions making tracking easier. 
+* Using GitHub Projects helped visualize sprint progress.
+* Writing tests alongside features rather than after made coverage easier to maintain above 80%.
+* Using same style and enforcing in reviews a consistent code style helped with maintaining the code base as well.
 
 ---
 
-## M — Metrics / Mood
-*How did the sprint feel overall? Any velocity or quality metrics to note?*
+## What should we start doing?
 
-- Sprint velocity needs to be tracked as we were delayed once again by overestimating tasks and their time to complete them
-- Test coverage checked, stayed above 80% and duplication of new code needs to be below 3%.
-
----
-
-## A — Add
-*What should we start doing?*
-
-- Add: PR template checklist (Definition of Done)
-- Add: Performance profiling before sprint close
-- Add: Story point assignments to tasks (instead of assigning to US)
-- Add: Annotations to mockup components (buttons, inputs, etc.) with explanations
-- Add: Real map imagery to mockups for realism
-- Add: Coverage report upload to SonarQube for tracking
-- Add: Dotted/solid line distinction for different transportation types on map
-- Add: Display current user location even when outside campus
-- Add: A distinguishable highlight color for the building the user is currently in
-- Add: Building names displayed on map (replacing red dots)
-- Add: Usability testing plan and documented findings
-- Add: Retro results documented in the project Wiki
+* Assign story points to individual tasks instead of only user stories to improve estimation accuracy, we believed story points go to user stories not tasks.
+* Use a PR template with a Definition of Done checklist as it will allow to reduce confusion and close user stories quicker, we had not thought of adding one.
+* Document retro results in the project Wiki to keep track of what we need to keep doing, start doing,, stop doing, do more of and do less of. We thought retrospectives were a summary of our meetings and an action plan, after reviewing the documentation template, we changed to the proper practice.
+* Upload coverage reports to SonarQube for better tracking. We had issues with SonarQube keys not allowing us to attach the coverage to SonarQube dashboard.
+* Annotate mockups with UI component explanations. We were previously unable to add a map or images to the mockups on figma.
+* Conduct usability testing and document findings as it needs to be done for end of release.
 
 ---
 
-## R — Remove
-*What should we stop doing?*
+## What should we stop doing?
 
-- Remove: Red dots on map: replace with building name labels
-- Remove: Vague/non-descriptive PR titles: enforce descriptive naming convention
-- Remove: Treating bug issues differently from regular issues (they must be defined in the board and prioritized)
-
----
-
-## I — Improve
-*What should we do better?*
-
-- Improve: Class diagram: clarify connections between classes and annotate design patterns with their specific role in the application
-- Improve: External library documentation: adopt a comparative format (pros/cons + justification for chosen library)
-- Improve: Mockups: add real map views, annotate all UI components (buttons, inputs, nav elements)
-- Improve: Issue board: plan bug issues by priority like any other issue, include story point estimates
-- Improve: PR titles: make them descriptive enough to understand the change without opening the PR
-
-We had some problems with tasks taking long to finish. This was an issue during Sprint 3. We had midterms at the time of the sprint and some tasks just took longer than we thought they would. We also had some issues, there were bugs from previous sprints that we had to fix before we could move on to new things.
-
-We had some issues with communication. Our team talked to each other well but sometimes we did not tell everyone about changes to important functions which can cause confusion if reused. PR reviews needed to be quicker, so we made a bot to help us notify us right away. We also had some delays with testing, since testers had to wait until something was fully implemented before we could test it.
-
-We had some design problems too. From previous sprints we had a hard time making good mockups with a real map view. Also, we were missing annotations for the UI components. This was because it was tricky to add maps into our design tool, Figma.
-
-Class diagrams, external library comparison, issue board needed to be more clear.
+* Creating vague PR titles, all PRs must clearly describe the change. Our PRs were not following proper practices as we followed previous semester practices.
+* Treating bug issues differently from other issues; bugs must be prioritized and estimated like other tasks. We were not aware bugs needed points but after reflection realized bugs take effort and need an estimate as well.
+* Waiting until end of sprint to document. Due to midterms, documentation was very slow.
+* Waiting until end of sprint to merge pull requests. Due to midterms, PR reviews were sometimes slow or alerting a PR is ready to be merged was slow.
 
 ---
 
-## A — Appreciate
-*Shoutouts and things that went well.*
+## What should we do more of?
 
-- Appreciate: 
-
-Team communication was a strong point. Regular meeting and daily communication on Discord kept everyone aligned, blockers were raised early, and  updates on Discord reduced meeting overhead. Merge conflicts were rare thanks to our communication.
-
-Our development workflow improved, with consistent PR reviews catching bugs before merging and branch naming conventions making tracking easier. 
-
-GitHub Projects helped visualize sprint progress.
-
-Writing tests alongside features rather than after made coverage easier to maintain.
-
-Using same style and enforcing in reviews a standard code style helped with maintaining the code base as well.
+* Communicating changes to important functions or shared components to avoid confusion.
+* Planning and prioritizing bug fixes earlier in the sprint.
+* Reviewing PRs more quickly to reduce development delays.
+* Improving class diagrams and documentation for better clarity.
 
 ---
 
-## A — Action Items
+## What should we do less of
+
+* Overestimating the amount of work that can be completed during a sprint.
+* Waiting until full implementation before testing features.
+* Rushing mockup creation without proper annotations or realistic map elements.
+
+---
+
+## Action Items
+
+* Assign story points to individual tasks rather than only to user stories, and consider external constraints such as exams when planning sprint capacity.
+* Use the PR notification bot and encourage faster review turnaround so that PRs are reviewed within a reasonable time after submission.
+* Require developers to mention major function or API changes in the PR description and in the team Discord channel.
+* Encourage developers to write tests alongside feature implementation so testing can happen earlier in the development process.
+* Improve mockups by adding real map screenshots and annotating UI components (buttons, inputs, navigation elements) to clarify design intent.
+* Improve documentation by annotating class diagrams with relationships and design patterns, and documenting external libraries using a pros/cons comparison format.
+* Treat bugs as regular issues in the sprint board, with clear priority and story point estimates.
+
 *Concrete tasks to carry forward*
 Parent retro story US #203 [[text](url)](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/203)
 
