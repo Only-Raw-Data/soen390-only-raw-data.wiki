@@ -8,7 +8,7 @@
 <img width="1279" height="729" alt="Burndown Chart Iteration 4" src="https://github.com/user-attachments/assets/88f0a577-1a42-473a-8cef-4b0a21330f50" />
 
 ## Sprint Retrospective
-
+## [team meeting for retro](https://github.com/Only-Raw-Data/soen390-only-raw-data/discussions/265)
 ---
 ## What should we keep doing
 
