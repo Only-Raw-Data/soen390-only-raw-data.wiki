@@ -1076,7 +1076,9 @@ no bugs we're opened or closed this sprint
 ## Sprint 2  -CLOSED BUGS
 Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118)
 Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/102)
-
+# Sprint 3 - 
+# Sprint 4 - 
+[SONARQUBE BUG](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/258)
 ---
 
 # 8. Code Review Report
