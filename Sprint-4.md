@@ -1,6 +1,7 @@
 ## Date : February 22- March 8
 ## Sprint goal
 ## Sprint Summary
+
 ## Sprint Stats
 ## Burndown
 
@@ -11,7 +12,7 @@
 ---
 ## What should we keep doing
 
-* We need to continue automating alerts for pull requests and important updates so the team continues being notified quickly when action is required. This has been very helpful during sprint 4.
+* We need to continue automating alerts for pull requests and important updates so the team continues being notified quickly when action is required. This has been very helpful during sprint 4. One of the key improvements was the implementation of a PR Discord Alert Bot, which automatically sends notifications to the team whenever a pull request is opened. This helped ensure that team members were quickly aware of pending reviews and allowed pull requests to be reviewed and merged faster
 * We need to continue addressing and implementing feedback from the PM to ensure the project continues to align with his requirements. We started using a bot to generate stories for his feedback and this has ensured we implemented his sprint 3 and will be implementing his sprint 4 feedback.
 * Continue maintaining test coverage well above 80%, which has helped ensure code quality, reliability and allowed us to add features easier.
 * Continue reviewing pull requests faster to reduce delays, we were able to merge quicker in sprint 4.
