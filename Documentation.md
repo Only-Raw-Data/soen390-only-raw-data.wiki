@@ -1066,6 +1066,23 @@ For Sprint 3, as the codebase grew, and the complexity of the tasks increased, w
 
 ---
 
+## Sprint 4 Refactorings
+
+| Refactoring Type | Link / PR |
+| :--- | :--- |
+| [Remove Dead Code](https://refactoring.com/catalog/removeDeadCode.html)  | [Remove Dead Code](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/48e5949fa154bc4afaf4a64be473a625363fce1d) |
+| [Replace Magic Literals](https://refactoring.com/catalog/replaceMagicLiteral.html) | [Replace Magic Literals](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/fd5bad6d2b129b91d9acdbdc590453ab86e73434) |
+| [Extract Function](https://refactoring.com/catalog/extractFunction.html) | [Extract Function](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/71c0751f4c65623481ccb70c3935fb955d0d1b69) |
+| Replace Conditional with Ternary | [Replace Conditional with Ternary](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/a45b58a0aee82c26cdc778416d6215526d6ad0b9) |
+| [Extract Function](https://refactoring.com/catalog/extractFunction.html) | [Extract Function](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/0978048b576ca25f2336bc21c7cdcb0da40d906c) |
+| [Introduce Special Case](https://refactoring.com/catalog/introduceSpecialCase.html) | [Introduce Special Case](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/9d42c80d8f93c156211b0e26a81fea7d11fe001b) |
+
+### Explanation
+
+Sprint 4 refactoring focused on cleaning up individual functions and reducing duplication. Debug logs and dead code were removed, magic literals were replaced with named constants, and complex inline logic was extracted into focused named functions. A dev-mode branch was also isolated behind a single factory decision to simplify the hook it lived in.
+
+---
+
 ## Notes
 
 - All refactorings were performed **without changing external system behavior**  
