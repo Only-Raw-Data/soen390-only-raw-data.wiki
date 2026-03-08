@@ -51,15 +51,15 @@
 
 ## Action Items
 
-* Continue using the PR notification bot.
-* Plan a short design preparation meeting at the end of each sprint starting sprint 5 to prepare mockups for the next sprint.
-* During sprint planning, ensure all tasks are created and assigned to team members so responsibilities are clear from the beginning.
-* Assign story points to only tasks instead of both user stories and tasks, allowing better sprint estimation.
-* Before pushing major changes, we should test features on both Android and iOS simulators/devices to verify consistent behavior.
-* Encourage to review related code when implementing features and create bug tickets immediately when issues are found.
-* When a class becomes too large or handles multiple responsibilities, split it into smaller classes following the single responsibility principle.
-* Start development earlier in the sprint and track progress through GitHub Projects to avoid end-of-sprint rush.
-* Once the acceptance criteria are met and the PR is merged, close the user story immediately to keep the sprint board accurate. (Could automate this in sprint 5)
+* We will keep using the PR notification bot.
+* At the end of each sprint starting from sprint 5 we need to have a meeting to make mockups.
+* During planning we must make sure all tasks are created and assigned to team members. This way everyone knows what they have to do.
+* We should only give story points to tasks not to user stories or tasks combined. This will help us with our sprint estimates. Prevent issues with the burndown chart. The PR notification bot and the burndown chart are tools that help us so we need to use them
+* Before making changes we need to test features on both Android and iOS devices. This is very important to reduce bugs.
+* We must assign bug stories quickly. Bug stories are like tasks. We need to take care of them fast.
+* When a class becomes too large or handles tasks we should split it into smaller classes. Each class should have one responsibility.
+* We should start working on tasks and use GitHub Projects to track our progress. This will help us avoid last-minute rushes. The GitHub Projects tool is very helpful for this.
+* Once all requirements are met and the PR is merged we should close the user story immediately. This will keep our sprint board and Burndown chart accurate. 
 
 ## Product Owner Feedback
 * Report commits and PRs for the implementation of design patterns
