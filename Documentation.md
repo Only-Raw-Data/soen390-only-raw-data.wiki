@@ -645,7 +645,7 @@ The app is built for IOS users and Android users.
 
 (Include screen mockups or wireframes:  
 - 
-Epic 1
+# Epic 1
 <img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
 
 ## US 1.2
@@ -664,7 +664,7 @@ Epic 1
 More Information page 
 <img width="500" height="1135" alt="US 1 5" src="https://github.com/user-attachments/assets/a85d73c3-358d-4a87-91b1-51c7cd092970" />
 
-Epic 2
+# Epic 2
 ## US 2.1 - 2.3
 <img width="477" height="484" alt="image" src="https://github.com/user-attachments/assets/d283309c-173c-44f0-a591-b776a33f5edd" />
 
@@ -677,16 +677,16 @@ Epic 2
 ## US 2.6
 <img width="701" height="496" alt="image" src="https://github.com/user-attachments/assets/956c153b-6a2d-42e4-a456-024b371bbd24" />
 
-Epic 3
+# Epic 3
 <img width="457" height="487" alt="image" src="https://github.com/user-attachments/assets/dc3517d6-b775-433b-801d-a176e148a14b" />
 
-Epic 4
+# Epic 4
 <img width="1473" height="1288" alt="image" src="https://github.com/user-attachments/assets/908f904f-739b-4d17-b048-348e45f61bb7" />
 
-Epic 4
+# Epic 4
 <img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
 
-Epic 5
+# Epic 5
 <img width="646" height="511" alt="image" src="https://github.com/user-attachments/assets/3d29f6a5-d74b-4857-abbb-eca2e0abf160" />
 
 
