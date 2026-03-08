@@ -829,6 +829,133 @@ Test Case: Compare transportation modes
 - **Then** the route updates to show vehicle roads  
 - **When** the student selects "Public Transit" mode  
 - **Then** the route updates to show public transportation routes  
+### Epic 3: Indoor Navigation
+
+Scenario: Locating a Room on the Indoor Map
+
+Related User Stories: US 3.1 – Locate Rooms Indoors
+
+Context: A student needs to find a specific room inside Henry F. Hall Building using the indoor map search feature, and the system must highlight the correct room or handles exceptions.
+
+Test Case: Display Correct Room
+
+Given the student is on the Indoor navigation screen
+When they enter "H-813" in the Start room field and press enter
+Then room H813 is highlighted on the indoor map
+And floor 8 is automatically selected
+
+Test Case: Handle Invalid Room
+
+Given the student is on the Indoor navigation screen
+When they enter an invalid identifier "H2222" in the Start room field and press enter
+Then "Room not found" is displayed
+And no room is highlighted on the map
+
+
+Scenario: Getting Directions Between Two Indoor Rooms
+
+Related User Stories: US 3.2 – Indoor Directions
+
+Context: A student wants to navigate from room H-813 to room H-827 within Henry F. Hall Building and needs the shortest path to be calculated and displayed.
+
+Test Case: Valid Path Calculation
+
+Given the student is on the Indoor navigation screen
+When they enter "H-813" as the Start room and "H-827" as the Destination room
+Then a valid path is returned
+And the route is displayed on the indoor map
+
+Test Case: Same Start and Destination
+
+Given the student is on the Indoor navigation screen
+When the same room is entered as both the Start and Destination
+Then no movement path is returned
+And the student remains at the same location
+
+Scenario: Routing with Accessibility Mode
+
+Related User Stories: US 3.3 – Accessible Indoor Directions
+
+Context: A student with mobility constraints wants to navigate from floor 8 to floor 9 inside Henry F. Hall Building without using stairs, relying on elevators instead.
+
+Test Case: Accessibility Mode Enabled
+
+Given the student is on the Indoor navigation screen
+And the Accessible Route toggle is OFF
+When the student enables Accessible Route
+Then the toggle switches to ON
+And when a route is generated between H-813 and H-920
+Then the path does not include any staircase segments
+And the route uses elevator transitions between floors
+
+Test Case: Accessibility Mode Disabled
+
+Given the student is on the Indoor navigation screen
+And the Accessible Route toggle is OFF
+When a route is generated between H-813 and H-920
+Then the path includes staircase segments as part of the route
+
+Scenario: Viewing Indoor Points of Interest
+
+Related User Stories: US 3.4 – Indoor Points of Interest
+
+Context: A student browsing the indoor map of Henry F. Hall Building wants to see all points of interest (restrooms, elevators, water fountains, vending machine, eating areas, and fire extinguishers) on a given floor, and be able to hide them when not needed.
+
+Test Case: POIs Render Correctly When Enabled
+
+Given the student is on the Indoor navigation screen on floor 8
+When Indoor POIs are enabled
+Then all POI types are displayed on the map
+And the Indoor POIs toggle shows "ON"
+
+Test Case: POIs Hidden When Disabled
+
+Given Indoor POIs are currently enabled on the indoor map
+When the student disables the Indoor POIs toggle
+Then no POIs are displayed on the map
+And the Indoor POIs toggle shows "OFF"
+
+Scenario: Navigating Between Different Floors
+
+Related User Stories: US 3.5 – Multi-Floor Indoor Directions
+
+Context: A student needs to move from room H-813 on floor 8 to room H-920 on floor 9 within Henry F. Hall Building, needing a floor transition as part of the route.
+
+Test Case: Same-Floor Route
+
+Given the student is on the Indoor navigation screen
+When the Start and Destination rooms are on the same floor
+Then no floor transition is included in the route
+And the route is displayed within a single floor view
+
+Test Case: Cross-Floor Route
+
+Given the student is on the Indoor navigation screen
+When they enter "H-813" as the Start room (floor 8) and "H-920" as the Destination room (floor 9)
+Then a valid route is displayed
+And the route includes at least one floor transition
+And the directions reference a floor change
+
+Scenario: Navigating Between Rooms in Different Buildings
+
+Related User Stories: US 3.6 – Cross-Building Navigation
+
+Context: A student needs to travel from room H-813 in Henry F. Hall Building to a room in John Molson Building. Since these are separate buildings, the app must detect this and provide a combined indoor-outdoor-indoor route instead of returning no path.
+
+Test Case: Cross-Building Detection
+
+Given the student is on the Indoor navigation screen
+When they enter "H-813" as the Start room (Hall Building)
+And a room in John Molson Building as the Destination
+Then the app routes the cross-building navigation
+
+Test Case: Multi-Segment Route
+
+Given cross-building navigation is required between Hall Building and John Molson Building
+When the route is generated
+Then the system provides steps to exit the starting building
+And walk outdoors to the destination building
+And navigate inside the destination building to the target room
 
 ### Validation and Traceability
 
