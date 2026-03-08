@@ -645,47 +645,47 @@ The app is built for IOS users and Android users.
 
 (Include screen mockups or wireframes:  
 - 
-# Sprint 1
+### Sprint 1
 <img width="1327" height="1157" alt="image" src="https://github.com/user-attachments/assets/6c009b71-9995-4f77-ba7e-23ae52e3bc41" />
 
-## US 1.2
+### US 1.2
 <img width="549" height="486" alt="image" src="https://github.com/user-attachments/assets/f76d7021-e5e8-4d16-99f3-020804bfeff2" />
 
-## US 1.3
+### US 1.3
 <img width="576" height="484" alt="image" src="https://github.com/user-attachments/assets/46abfb48-bb24-49a7-8a90-d6a967bbbfb3" />
 
-## US 1.4
+### US 1.4
 <img width="518" height="1135" alt="US 1 4" src="https://github.com/user-attachments/assets/fa1cb12a-7f44-4afb-9378-2a453d57e7b9" />
 
-## US 1.5
+### US 1.5
 <img width="580" height="484" alt="image" src="https://github.com/user-attachments/assets/e79a8389-97fb-4522-96bc-7a7ca62731f4" />
 
-## US 1.5
+### US 1.5
 More Information page 
 <img width="500" height="1135" alt="US 1 5" src="https://github.com/user-attachments/assets/a85d73c3-358d-4a87-91b1-51c7cd092970" />
 
-# Sprint 2
-## US 2.1 - 2.3
+### Sprint 2
+### US 2.1 - 2.3
 <img width="477" height="484" alt="image" src="https://github.com/user-attachments/assets/d283309c-173c-44f0-a591-b776a33f5edd" />
 
-## US 2.4
+### US 2.4
 <img width="566" height="486" alt="image" src="https://github.com/user-attachments/assets/074ab8e0-f116-4ad9-9817-83ee33f895b4" />
 
-## US 2.5 
+### US 2.5 
 <img width="554" height="447" alt="image" src="https://github.com/user-attachments/assets/e2b23c91-0d3a-4298-bec5-a3efbcbae4de" />
 
-## US 2.6
+### US 2.6
 <img width="701" height="496" alt="image" src="https://github.com/user-attachments/assets/956c153b-6a2d-42e4-a456-024b371bbd24" />
 
-# Sprint 4
+### Sprint 4
 <img width="457" height="487" alt="image" src="https://github.com/user-attachments/assets/dc3517d6-b775-433b-801d-a176e148a14b" />
 
-# Sprint 4
+### Sprint 4
 <img width="1473" height="1288" alt="image" src="https://github.com/user-attachments/assets/908f904f-739b-4d17-b048-348e45f61bb7" />
 
 <img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
 
-# Sprint 5
+### Sprint 5
 <img width="646" height="511" alt="image" src="https://github.com/user-attachments/assets/3d29f6a5-d74b-4857-abbb-eca2e0abf160" />
 
 
