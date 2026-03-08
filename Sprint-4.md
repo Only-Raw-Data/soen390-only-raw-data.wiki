@@ -5,7 +5,7 @@
 ## Sprint Stats
 ## Burndown
 
-<img width="1279" height="726" alt="Iteration 4 Burndown Chart" src="https://github.com/user-attachments/assets/26f0247f-42f7-40ec-af69-87b853d9c911" />
+<img width="1279" height="729" alt="Burndown Chart Iteration 4" src="https://github.com/user-attachments/assets/88f0a577-1a42-473a-8cef-4b0a21330f50" />
 
 ## Sprint Retrospective
 
