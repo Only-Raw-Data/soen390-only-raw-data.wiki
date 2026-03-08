@@ -14,6 +14,7 @@
 - [US3.3: Accessible Indoor Directions](#us33)
 - [US3.4: Indoor Points of Interest](#us34)
 - [US3.5: Multi-Floor Indoor Directions](#us35)
+- [US3.6: Cross-Building Navigation](#us36)
 
 ---
 
@@ -109,3 +110,7 @@
 ## US3.5
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/129">AT-3.5.5</a>.</p>
 <img src="https://github.com/user-attachments/assets/eebd7df3-2c89-4705-b8b4-08329479887c" width="1200" />
+
+## US3.6
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/254">AT-3.6.6</a>.</p>
+<img src="" width="1200" />
