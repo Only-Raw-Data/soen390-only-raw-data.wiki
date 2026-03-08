@@ -104,7 +104,7 @@
 
 ## US3.4
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/123">AT-3.4.5</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/5f66afc5-5230-4dc3-ac2f-ed393431d878" width="1200" />
 
 ## US3.5
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/129">AT-3.5.5</a>.</p>
