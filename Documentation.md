@@ -1196,9 +1196,9 @@ Sprint 2 refactoring efforts targeted **technical debt reduction** and **structu
 
 | Refactoring Type | Link / PR |
 | :--- | :--- |
-| Reduce Cognitive Complexity | [Reduce Cognitive Complexity](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
-| Fix TypeScript Types | [Fix TypeScript Types](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
-| Use Aliases | [Use Aliases](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/182) |
+| Extract Methods | [Extract Functions](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
+| Rename Field (Type) | [Rename Field (Type)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
+| Removed Unused Imports | [Removed Unused Imports](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/182) |
 
 ### Explanation
 
