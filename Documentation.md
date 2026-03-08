@@ -1080,8 +1080,8 @@ Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen3
 Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/102)
 # Sprint 3 - 
 # Sprint 4 - 
-[SONARQUBE BUG](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/258)
-commit #eb140a1c534200d998be1cd65a75f5cfd50d4ade
+## [SONARQUBE BUG](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/258)
+## commit #eb140a1c534200d998be1cd65a75f5cfd50d4ade
 ---
 
 # 8. Code Review Report
