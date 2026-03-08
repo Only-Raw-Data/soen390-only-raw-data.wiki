@@ -740,9 +740,9 @@ We are well above are target of 80%.
 
 <img width="744" height="832" alt="Screenshot 2026-03-08 at 5 08 07 PM" src="https://github.com/user-attachments/assets/47b2b8ec-7fbf-4d4e-bb38-e3667e016407" />
 
+<img width="716" height="39" alt="Screenshot 2026-03-08 at 5 08 27 PM" src="https://github.com/user-attachments/assets/2ed43c73-15e7-4134-95d9-723dcdd5ac30" />
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/f95b06a1-98d2-44d6-921c-fac7f11ce91f" />
-<img width="716" height="39" alt="Screenshot 2026-03-08 at 5 08 27 PM" src="https://github.com/user-attachments/assets/2ed43c73-15e7-4134-95d9-723dcdd5ac30" />
 
 Coverage reports are generated automatically by Jest, capturing metrics for all business logic, navigation components, data fetching modules, and utility functions. The reports are uploaded to Codecov, allowing both the team and CI pipelines to track progress toward the coverage goal.
 
