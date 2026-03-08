@@ -11,40 +11,41 @@
 ---
 ## What should we keep doing
 
-* Automating alerts for pull requests and important updates so the team is notified quickly when action is required.
-* Addressing and implementing feedback from the PM to ensure the project continues to align with requirements.
-* Maintaining test coverage well above 80%, which helps ensure code quality and reliability.
-* Reviewing pull requests faster to reduce delays in merging completed work.
+* We need to continue automating alerts for pull requests and important updates so the team continues being notified quickly when action is required. This has been very helpful during sprint 4.
+* We need to continue addressing and implementing feedback from the PM to ensure the project continues to align with his requirements. We started using a bot to generate stories for his feedback and this has ensured we implemented his sprint 3 and will be implementing his sprint 4 feedback.
+* Continue maintaining test coverage well above 80%, which has helped ensure code quality, reliability and allowed us to add features easier.
+* Continue reviewing pull requests faster to reduce delays, we were able to merge quicker in sprint 4.
 
 ---
 
 ## What should we start doing?
 
-* Getting mockups for the next sprint prepared earlier with proper annotations so development can begin with clear design expectations.
-* Assigning tasks at the beginning of the sprint to ensure everyone understands their responsibilities from the start.
+* We need to get mockups for the next sprint prepared with more detail earlier with proper annotations. This will allow us to have proper expectations and get ahead in documentation.
+* We need to give tasks at the beginning of the sprint so everyone knows their role for the sprint from the start. We sometimes had overlapping work.
 
 ---
 
 ## What should we stop doing?
 
-* Assigning story points only to user stories when tasks exist, since tasks represent the actual development work and should be estimated individually. We had misunderstood the PM and thought we needed to put to both.
+* We have to stop assigning story points to user stories when tasks exist, since tasks represent the actual work and the PM does not want us to have a turndown chart that confuses both. We had misunderstood the PM and thought we needed to put to both.
 
 ---
 
 ## What should we do more of?
 
-* Checking functionality on both Android and iOS before pushing changes to ensure cross-platform compatibility.
+* We need to check functionality on both Android and iOS before pushing changes because many bugs have been due to platform differences.
 * Looking for bugs proactively during development instead of only during testing phases.
 * Refactoring code to reduce large “god classes” that hold too many responsibilities.
 * Refactoring code to implement design patterns where appropriate to improve maintainability.
+* What should we do less of
 
 ---
 
 ## What should we do less of
 
-* Bundling too much logic into a single class, which makes code harder to maintain and test. Due to unit tests, it has been hard to to refactor in smaller components.
-* Waiting until the second week of the sprint to complete most tasks, which creates time pressure near the end of the sprint. This was due to midterms and the reading week where some people went on vacation and had less available hours. Planning should have taken that into account.
-* Waiting to close user stories after the work is already done instead of closing them as soon as the acceptance criteria are satisfied. This would also cause us to be blocked waiting for the merge as people had less availability during this sprint to review.
+* We have to stop bundling too much logic into a single class, which makes code harder to maintain and test. Due to unit tests, it has been hard to to refactor in smaller components.
+* We have to stop waiting until the second week of the sprint to complete most tasks, which creates pressure, this was due to midterms and the reading week where some people went on vacation and had less available hours. Planning should have taken that into account.
+* We keep keeping user stories that are done instead of closing them as soon which gives an inaccurate burndoxwnchart.
 
 ---
 
