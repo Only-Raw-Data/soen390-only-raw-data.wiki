@@ -18,9 +18,9 @@ Despite this carryover, the team demonstrated **improved sprint planning compare
 | US2.4      | 13           | DONE   |
 | US2.5      | 8            | DONE   |
 | US2.6      | 8            | DONE   |
-| US3.1      | 8            | DONE   |
-| US3.2      | 13           | PUSHED TO SPRINT 4 |
-| **Total**  | **58**       | **13** |
+| US3.1      | 9            | DONE   |
+| US3.2      | 22           | PUSHED TO SPRINT 4 |
+| **Total**  | **68**       | **22** |
 ## Burndown
 <img width="770" height="432" alt="Iteration 3 Burndown Chart" src="https://github.com/user-attachments/assets/59eda567-6669-42ac-9b30-bd5c7335a3c8" />
 
