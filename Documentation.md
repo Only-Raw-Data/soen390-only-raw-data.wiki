@@ -75,7 +75,13 @@ and technical documentation that will follow.
 | [#15](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/15) | US 2.4 | Directions Between Campuses | As a user, I want directions between SGW and Loyola and vice-versa so that I can travel between campuses. | 13 | P1 |
 | [#17](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/17) | US 2.5 | Transportation Modes | As a user, I want to choose my transportation mode so that directions fit my travel method such as walking, using a car or public transportation. | 8 | P2 |
 | [#20](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/20) | US 2.6 | Concordia Shuttle Service | As a user, I want a shuttle service so that I can use the Concordia shuttle service efficiently. | 8 | P1 |
-|     |      | **Total** |  | **60** |      |
+| [#23](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/23) | US 3.1 | Locate Rooms Indoors | As a student, I want to locate rooms on indoor maps so that I can find specific classrooms on floors. | 9 | P0 |
+| [#24](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/24) | US 3.2 | Shortest Indoor Path | As a user, I want the shortest indoor path so that I reach my destination efficiently. | 22 | P0 |
+| [#25](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/25) | US 3.3 | Accessible Indoor Directions | As a student with disabilities, I want accessible routes so that I can navigate buildings safely. | 30 | P1 |
+| [#26](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/26) | US 3.4 | Indoor Points of Interest | As a user, I want indoor points of interest highlighted so that I can find facilities easily. | 11 | P2 |
+| [#27](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/27) | US 3.5 | Multi-Floor Indoor Directions | As a user, I want directions across floors so that I can navigate multi-level buildings. | 16 | P1 |
+| [#248](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/248) | US 3.6 | Cross-Building Navigation | As a user, I want directions between rooms in different buildings so that I can navigate from one indoor location to another even if it requires going outside. | 20 | P1 |
+|     |      | **Total** |  | **168** |      |
 
 ## Functional Requirements
 | FR ID | Related US | Functional Requirement |
@@ -98,8 +104,21 @@ and technical documentation that will follow.
 | FR-16 | US 2.5 | The system shall update route results based on the selected transportation mode. |
 | FR-17 | US 2.6 | The system shall display Concordia shuttle service information between SGW and Loyola campuses. |
 | FR-18 | US 2.6 | The system shall allow the user to view shuttle routes and stops on the map. |
+| FR-19 | US 3.1 | The system shall display indoor maps for supported buildings. |
+| FR-20 | US 3.1 | The system shall allow the user to search for a valid room on an indoor map. |
+| FR-21 | US 3.1 | The system shall highlight the correct room and show the correct floor when a valid room is selected. |
+| FR-22 | US 3.2 | The system shall allow the user to select two rooms for indoor navigation. |
+| FR-23 | US 3.2 | The system shall generate and display the shortest available indoor path between the selected rooms. |
+| FR-24 | US 3.3 | The system shall provide an accessibility mode for indoor directions. |
+| FR-25 | US 3.3 | The system shall avoid stairs and prefer elevators or ramps when accessibility mode is enabled. |
+| FR-26 | US 3.4 | The system shall display indoor points of interest such as washrooms, water fountains, stairs, and elevators on the map. |
+| FR-27 | US 3.5 | The system shall detect when a destination is located on a different floor from the start point. |
+| FR-28 | US 3.5 | The system shall generate routes that include vertical navigation elements for multi-floor directions. |
+| FR-29 | US 3.5 | The system shall indicate floor transitions during multi-floor indoor navigation. |
+| FR-30 | US 3.6 | The system shall support route generation between indoor rooms located in different buildings. |
+| FR-31 | US 3.6 | The system shall combine indoor and outdoor navigation segments when cross-building routing is required. |
 
-The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. In future releases, the system will allow users to have indoor navigation, see classes and upload their schedules. 
+The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. the system will allow users to have indoor navigation to classes, bathrooms, water fountains and cross-building navigation as well. In future iterations, students will be able to upload their schedules and get directions to outdoor POIs. 
 
 ## Non-Functional Requirements
 | NFR ID | Category | Non-Functional Requirement |
@@ -116,8 +135,13 @@ The system must satisfy user needs. To do so, the functional requirements will d
 | NFR-10 | Security & Privacy | External API keys shall not be stored in source control and shall be loaded via secure configuration. |
 | NFR-11 | Maintainability | The system shall separate map rendering, routing logic, and UI components to support modular testing and maintenance. |
 | NFR-12 | Compatibility | The system shall support both SGW and Loyola campus geographic coordinates within a single application. |
+| NFR-13 | Performance | Indoor route generation shall complete within a reasonable time for supported campus buildings. |
+| NFR-14 | Usability | Indoor maps shall remain legible and usable on IOS or Android screen sizes. |
+| NFR-15 | Usability | Floor transitions and indoor navigation cues shall be clearly understandable to users. |
+| NFR-18 | Reliability | If accessibility routing cannot be satisfied fully, the system shall inform the user clearly. |
+| NFR-19 | Compatibility | The system shall support multi-floor indoor navigation and cross-building navigation within a single application flow. |
 
-The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola.
+The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola. The system needs to be able to support navigation between classes, indoor point of interests, multi-floor and cross-buildings. Routes and instructions need to be readable and clear.
 
 ## Technical Constraints
 | Constraint ID | Technical Constraint |
@@ -127,6 +151,7 @@ The system needs to be efficient, being able to quickly load the map and let use
 | TC-3 | Campus building data must be stored and maintained in a structured format with geographic coordinates. |
 | TC-4 | Location-based features require explicit user permission to access device location. |
 | TC-5 | The application must handle geographic data for both SGW and Loyola campuses within a single system. |
+| TC-6 | Campus floor building data must be stored and maintained in a structured format. |
 
 ---
 
