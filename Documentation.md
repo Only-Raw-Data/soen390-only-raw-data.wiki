@@ -729,9 +729,15 @@ All unit tests are automatically executed via **GitHub Actions** on every push a
 Coverage data is uploaded to **Codecov** after each run to track and visualize  
 line, branch, and function coverage trends across the codebase.
 
+<img width="1187" height="655" alt="Screenshot 2026-03-08 at 5 12 19 PM" src="https://github.com/user-attachments/assets/84d6e6c3-d5a4-4180-b6c5-d163db5242f6" />
+<img width="1417" height="452" alt="Screenshot 2026-03-08 at 5 12 36 PM" src="https://github.com/user-attachments/assets/4f108946-f857-4c99-9801-1829f2792631" />
+
 ## 6.2 Test Code Coverage
 
 Code coverage is measured using Codecov in combination with the Jest test suite. The team established a coverage target of 80% for both the overall project and individual patch changes, as defined in the .codecov.yml configuration.
+The detailed coverage report showing line coverage, statement coverage, function coverage, branch coverage is created using jest and includes every file from our project. CodeCov then shows the coverage based on included files (not showing excluded files).
+We are well above are target of 80%.
+
 <img width="744" height="832" alt="Screenshot 2026-03-08 at 5 08 07 PM" src="https://github.com/user-attachments/assets/47b2b8ec-7fbf-4d4e-bb38-e3667e016407" />
 
 
