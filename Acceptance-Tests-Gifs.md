@@ -97,7 +97,11 @@
 
 ## US3.2
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/112">AT-3.2.5</a>.</p>
+<p>Different Rooms:</p>
 <img src="https://github.com/user-attachments/assets/d6ba429b-7d70-4dde-b7e2-ae5498bb30ef" width="1200" />
+
+<p>Same Room:</p>
+<img src="https://github.com/user-attachments/assets/f90ee540-0fb0-450f-a0a5-494824b992d9" width="1200" />
 
 ## US3.3
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/117">AT-3.3.5</a>.</p>
