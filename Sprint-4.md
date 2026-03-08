@@ -20,7 +20,7 @@
 
 ## What should we start doing?
 
-* Getting mockups for the next sprint prepared earlier so development can begin with clear design expectations.
+* Getting mockups for the next sprint prepared earlier with proper annotations so development can begin with clear design expectations.
 * Assigning tasks at the beginning of the sprint to ensure everyone understands their responsibilities from the start.
 
 ---
@@ -51,13 +51,12 @@
 ## Action Items
 
 * Continue using the PR notification bot.
-* Plan a short design preparation meeting at the end of each sprint starting sprint 5 to prepare mockups for the next sprint before development begins.
+* Plan a short design preparation meeting at the end of each sprint starting sprint 5 to prepare mockups for the next sprint.
 * During sprint planning, ensure all tasks are created and assigned to team members so responsibilities are clear from the beginning.
 * Assign story points to only tasks instead of both user stories and tasks, allowing better sprint estimation.
 * Before pushing major changes, we should test features on both Android and iOS simulators/devices to verify consistent behavior.
 * Encourage to review related code when implementing features and create bug tickets immediately when issues are found.
 * When a class becomes too large or handles multiple responsibilities, split it into smaller classes following the single responsibility principle.
-* Identify areas where patterns such as Factory, Strategy, or Observer could simplify architecture and refactor those components gradually.
 * Start development earlier in the sprint and track progress through GitHub Projects to avoid end-of-sprint rush.
 * Once the acceptance criteria are met and the PR is merged, close the user story immediately to keep the sprint board accurate. (Could automate this in sprint 5)
 
