@@ -4,19 +4,8 @@ The goal of Sprint 4 was to complete the implementation of User Stories 3.2 to 3
 ## Sprint Summary
 During Sprint 4, the team planned 106 story points and completed 104 story points. The sprint focused mainly on finishing User Stories 3.2 to 3.6, while the acceptance testing for User Story 3.6 was pushed to Sprint 5. In addition to feature implementation, the team resolved two bugs, including a critical Sonar/CI pipeline issue that affected analysis on non-main branches. Major work completed during the sprint included building a PR Bot, improving the CI pipeline by adding manual workflow execution and code coverage artifacts, and creating a structured GitHub bug report issue template to improve traceability. The main blocker encountered was related to SonarCloud configuration and branch analysis limitations, but the team still closed nearly all planned work successfully.
 
-For the slide sections, you can replace the text with this:
 
-Completed story points
-
-104 / 106 completed
-
-US3.2 to US3.6 implemented
-
-2 bugs fixed, including a critical Sonar CI bug
-
-AT for US3.6 pushed to Sprint 5
-
-Major tasks completed
+## Major tasks completed
 
 Implemented PR Bot
 
@@ -30,11 +19,6 @@ Created bug report issue template
 
 Fixed SonarCloud PR / branch analysis workflow
 
-Blockers encountered
-
-SonarCloud non-main branch limitation
-
-CI / Sonar access issues
 
 Minor carryover of acceptance testing for US3.6
 ## Sprint Stats
