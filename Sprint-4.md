@@ -38,8 +38,6 @@
 * Looking for bugs proactively during development instead of only during testing phases.
 * Refactoring code to reduce large “god classes” that hold too many responsibilities.
 * Refactoring code to implement design patterns where appropriate to improve maintainability.
-* What should we do less of
-
 ---
 
 ## What should we do less of
