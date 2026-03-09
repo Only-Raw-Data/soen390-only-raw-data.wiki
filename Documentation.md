@@ -734,9 +734,9 @@ line, branch, and function coverage trends across the codebase.
 
 <img width="1364" height="743" alt="Screenshot 2026-03-08 at 9 03 10 PM" src="https://github.com/user-attachments/assets/2fef85e8-60eb-4cbd-93c6-b0b912f761e6" />
 
-<img width="1363" height="783" alt="Screenshot 2026-03-08 at 9 03 22 PM" src="https://github.com/user-attachments/assets/f7e6f8d3-a86c-416f-b90c-f10aca57d188" />
-<img width="1325" height="446" alt="Screenshot 2026-03-08 at 9 03 40 PM" src="https://github.com/user-attachments/assets/2a4514a3-85af-4a3c-8c13-5b9e73f9a373" />
-<img width="1344" height="783" alt="Screenshot 2026-03-08 at 9 03 33 PM" src="https://github.com/user-attachments/assets/63bb8dee-82e5-4627-860d-b5957453b681" />
+<img width="1326" height="818" alt="Screenshot 2026-03-08 at 9 13 38 PM" src="https://github.com/user-attachments/assets/6254890d-624c-48af-b882-bee16d9afd18" />
+<img width="1315" height="785" alt="Screenshot 2026-03-08 at 9 14 02 PM" src="https://github.com/user-attachments/assets/e36c2a26-da54-4087-891f-0448f881e215" />
+<img width="1296" height="427" alt="Screenshot 2026-03-08 at 9 14 19 PM" src="https://github.com/user-attachments/assets/fa250d17-fef7-435e-bad6-13afed197394" />
 
 
 ## 6.2 Test Code Coverage
