@@ -731,18 +731,21 @@ All unit tests are automatically executed via **GitHub Actions** on every push a
 Coverage data is uploaded to **Codecov** after each run to track and visualize  
 line, branch, and function coverage trends across the codebase.
 
-<img width="1187" height="655" alt="Screenshot 2026-03-08 at 5 12 19 PM" src="https://github.com/user-attachments/assets/84d6e6c3-d5a4-4180-b6c5-d163db5242f6" />
-<img width="1417" height="452" alt="Screenshot 2026-03-08 at 5 12 36 PM" src="https://github.com/user-attachments/assets/4f108946-f857-4c99-9801-1829f2792631" />
+
+<img width="1364" height="743" alt="Screenshot 2026-03-08 at 9 03 10 PM" src="https://github.com/user-attachments/assets/2fef85e8-60eb-4cbd-93c6-b0b912f761e6" />
+
+<img width="1363" height="783" alt="Screenshot 2026-03-08 at 9 03 22 PM" src="https://github.com/user-attachments/assets/f7e6f8d3-a86c-416f-b90c-f10aca57d188" />
+<img width="1325" height="446" alt="Screenshot 2026-03-08 at 9 03 40 PM" src="https://github.com/user-attachments/assets/2a4514a3-85af-4a3c-8c13-5b9e73f9a373" />
+<img width="1344" height="783" alt="Screenshot 2026-03-08 at 9 03 33 PM" src="https://github.com/user-attachments/assets/63bb8dee-82e5-4627-860d-b5957453b681" />
+
 
 ## 6.2 Test Code Coverage
 
 Code coverage is measured using Codecov in combination with the Jest test suite. The team established a coverage target of 80% for both the overall project and individual patch changes, as defined in the .codecov.yml configuration.
-The detailed coverage report showing line coverage, statement coverage, function coverage, branch coverage is created using jest and includes every file from our project. CodeCov then shows the coverage based on included files (not showing excluded files).
-We are well above are target of 80%.
+The detailed coverage report showing line coverage, statement coverage, function coverage, branch coverage is created using jest and includes every file from our project. We are well above are target of 80%. Our code coverage contains some files with 0% as these files are layout/routing files and entry point/config files.
 
-<img width="744" height="832" alt="Screenshot 2026-03-08 at 5 08 07 PM" src="https://github.com/user-attachments/assets/47b2b8ec-7fbf-4d4e-bb38-e3667e016407" />
-
-<img width="716" height="39" alt="Screenshot 2026-03-08 at 5 08 27 PM" src="https://github.com/user-attachments/assets/2ed43c73-15e7-4134-95d9-723dcdd5ac30" />
+<img width="827" height="825" alt="Screenshot 2026-03-08 at 9 09 25 PM" src="https://github.com/user-attachments/assets/6f1140e7-f73f-4d94-a763-40cd50a294cd" />
+<img width="772" height="93" alt="Screenshot 2026-03-08 at 9 09 36 PM" src="https://github.com/user-attachments/assets/5fab4876-4dbf-4ea1-900c-f5c748e3084f" />
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/f95b06a1-98d2-44d6-921c-fac7f11ce91f" />
 
