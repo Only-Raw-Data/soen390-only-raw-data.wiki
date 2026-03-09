@@ -688,7 +688,7 @@ More Information page
 <img width="613" height="499" alt="image" src="https://github.com/user-attachments/assets/eda8d338-b572-49cc-bf9f-f7ba81081332" />
 <img width="564" height="490" alt="image" src="https://github.com/user-attachments/assets/ff98af5e-cfc9-4d44-96df-d4eaee443273" />
 
-###Sprint 6
+### Sprint 6
 <img width="646" height="511" alt="image" src="https://github.com/user-attachments/assets/3d29f6a5-d74b-4857-abbb-eca2e0abf160" />
 
 
