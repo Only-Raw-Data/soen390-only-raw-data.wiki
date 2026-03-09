@@ -1076,6 +1076,22 @@ _*To be completed in Release #3_
 
 Defect tracking for each release was managed through GitHub Issues. All defects were labeled with the bug tag and associated with the appropriate Sprint milestone. The links below provide filtered views of closed bug-related issues for each Sprint using GitHub’s issue query feature.
 
+Workflow:​
+Create issue via template (Bug / Performance) to standardize reporting​
+Triage + label: bug vs performance + severity/* + priority/* + area/*​
+Reproduce + attach evidence: steps, expected vs actual, screenshots/recording, logs​
+Fix in PR with traceability: PR references issue (“Fixes #123”) + link fix commit (+ test commit if added)​
+Verify + close: QA reruns repro steps, checks tests pass, closes issue with links​
+
+Bug Report Template Fields:​
+Summary​
+Steps to reproduce​
+Expected vs Actual​
+Environment (device/OS/build)​
+Evidence (screenshots/logs)​
+Impact/Severity​
+Links: PR + fix commit + test
+
 ## Sprint 1 -CLOSED BUGS
 no bugs we're opened or closed this sprint
 
@@ -1083,9 +1099,12 @@ no bugs we're opened or closed this sprint
 Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118)
 Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/102)
 # Sprint 3 - 
+https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/168
 # Sprint 4 - 
 ## [SONARQUBE BUG](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/258)
 ## commit #eb140a1c534200d998be1cd65a75f5cfd50d4ade
+https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/219
+https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/202
 ---
 
 # 8. Code Review Report
