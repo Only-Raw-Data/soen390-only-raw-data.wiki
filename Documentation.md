@@ -683,9 +683,8 @@ More Information page
 ### Sprint 4
 <img width="1473" height="1288" alt="image" src="https://github.com/user-attachments/assets/908f904f-739b-4d17-b048-348e45f61bb7" />
 
-<img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
-
 ### Sprint 5
+<img width="1468" height="1288" alt="image" src="https://github.com/user-attachments/assets/19bef779-5928-49a9-ab09-841de471e25c" />
 <img width="646" height="511" alt="image" src="https://github.com/user-attachments/assets/3d29f6a5-d74b-4857-abbb-eca2e0abf160" />
 
 
