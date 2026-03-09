@@ -1394,6 +1394,7 @@ The table below lists the commits and pull requests in which technical debt, sec
 | Sprint | Metric Addressed | Issue Description | Action Taken | Commit / Pull Request |
 |--------|------------------|-------------------|--------------|-----------------------|
 | Sprint 2 | Code Smells and Complexity | Code smells and high complexity for a function | Remove unused imports and reduce cognitive complexity of function | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118) |
+| Sprint 4 | Code Smells and Complexity | Code smells and high complexity identified in the codebase | Refactored affected code to improve maintainability and reduce cognitive complexity | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
 
 ### Evolution of Metrics Across Sprints
 
