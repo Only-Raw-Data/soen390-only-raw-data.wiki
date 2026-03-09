@@ -1091,6 +1091,8 @@ Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-d
 
 In this release, we chose the top five pull requests that had the most extensive and in-depth code reviews. Many of those PRs had discussions about code quality issues such as potential bugs, complex logic, questions about the best way to implement a feature, and more. The reviews were made directly on GitHub using inline comments on code snippets. All team members participated in the code review process.
 
+## Release 1
+
 Pull Request #92 – US-1.3 - Distinguish Campus Buildings from City Buildings
 Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/92
 
@@ -1158,6 +1160,75 @@ How issues were resolved:
 - Added comprehensive comments explaining `selectedBuilding` (persistent bottom bar) versus `infoBuilding` (detailed modal)
 - Renamed props interface to match component name
 ---
+
+## Release 2
+
+**Pull Request #182 – US 3.1 - Locate Room Indoors**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/182
+
+Issues discussed during code review:
+- Unit tests not following the AAA pattern
+- Variable name could be confusing with React hook naming convention
+- Using relative imports
+
+How issues were resolved:
+- Refactored unit tests across `IndoorMapView.test.tsx`, `RoomSearchBar.test.tsx`, and `IndoorMapContext.test.tsx` to follow the AAA pattern
+- Renamed variable name to remove confusing
+- Used alias imports instead of relative import
+
+
+**Pull Request #194 – Task 3.2.2 - Represent Rooms and Intersections as Nodes**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/194
+
+Issues discussed during code review:
+- Code duplication found across graph-building logic
+- Using enums for types for clarity and consistency
+- Code optimization for avoid multiple nested loops
+
+How issues were resolved:
+- Refactored to reduce code duplication across graph service functions
+- Optimized nested loops to improve graph-building performance
+
+---
+
+**Pull Request #227 – US-3.4 - Add Indoor Points of Interest with Toggle and Click Interaction**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/227
+
+Issues discussed during code review:
+- POI type definitions were embedded inline rather than extracted to a shared type
+- Test for the POI toggle was overly complex and not following clean test patterns
+
+How issues were resolved:
+- Extracted POI types into a dedicated shared definition for better reusability
+- Simplified the toggle unit test for readability and maintainability
+
+---
+
+**Pull Request #223 – US 3.3 - Accessible Indoor Directions**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/223
+
+Issues discussed during code review:
+- Magic numbers used throughout the accessible routing logic without named constants
+- Inconsistancy for the colours as the project uses HEX but rgba was used.
+- Unclear string abreviation
+
+How issues were resolved:
+- Extracted magic numbers into named constants for improved readability and maintainability
+- Changed to HEX format colours 
+- Changed the abreviation to the full string
+
+**Pull Request #255 – US-3.6 - Cross-Building Navigation with Story Mode**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/255
+
+Issues discussed during code review:
+- Inline import statements found within component files rather than at the top
+- Function was becoming bloated and had a lot of responsabilities
+- Comment was unclear about a special case
+
+How issues were resolved:
+- Moved all inline imports to the top of their respective files following standard conventions
+- Broke down the function to avoid a function too big
+- Added more description about the special case
 
 
 # 9. Refactoring Report
