@@ -14,7 +14,7 @@
 | US3.6 | 20 | DONE |
 | **Total** | **99** | **DONE** |
 
-## other points are associated to fix and bug, or PO address
+### ## other points are associated to fix and bug, or PO address
 ## Burndown
 
 <img width="1279" height="729" alt="Burndown Chart Iteration 4" src="https://github.com/user-attachments/assets/88f0a577-1a42-473a-8cef-4b0a21330f50" />
