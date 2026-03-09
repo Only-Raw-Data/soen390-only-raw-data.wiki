@@ -19,8 +19,6 @@ Created bug report issue template
 
 Fixed SonarCloud PR / branch analysis workflow
 
-
-Minor carryover of acceptance testing for US3.6
 ## Sprint Stats
 
 
