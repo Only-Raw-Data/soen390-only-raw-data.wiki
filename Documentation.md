@@ -406,6 +406,42 @@ This section lists the major libraries, frameworks, and external APIs used (or p
   - Where: Test scripts under `.maestro/*`
   - **Comparative Choice**: Preferred over *Appium* or *Detox*. Maestro's YAML-based syntax and lack of flaky "flakiness hunters" (like ID-based waits) make it significantly faster for the team to write and maintain mobile E2E flows compared to traditional Selenium-based alternatives.
 
+## 4.8 Software Architecture Implementation Evolution
+
+This section documents how the architectural design patterns outlined in Section 4.5 were implemented in the source code and evolved over time as new requirements emerged.
+
+### 1. Context + Observer Pattern
+
+| Commit SHA | Date       | Files Modified                       | Description of Change                                                                 |
+|------------|------------|-------------------------------------|--------------------------------------------------------------------------------------|
+| [f1f83e1](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/f1f83e15e8f38f865b0c8f1cd2370920b4a485e6)     | 2025-02-20 | `app/context/IndoorMapContext.tsx` | Added `IndoorMapProvider` and `IndoorMapContext` to manage indoor navigation state. Implements Context + Observer pattern: components can subscribe to selected building, floor, search, and highlighted room state without prop drilling. Provides reactive, centralized control for indoor map features. |
+| [5431011](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/5431011c6e2848ef7f0d19572172f17d21654a52)    | 2025-03-02 | `campus-guide/app/context/IndoorMapContext.tsx`        | Extended IndoorMapContext to support multi-point navigation: added startRoomRef, destinationRoomRef, separate search queries and error states, and corresponding functions (searchStartRoom, searchDestinationRoom, clearStartRoom, clearDestinationRoom). Demonstrates evolution of Context + Observer pattern to handle multiple independent search states while keeping a single source of truth. |
+
+**Notes:** These changes extended the Observer pattern by allowing more UI layers to react to indoor map state changes dynamically.
+
+---
+
+### 2. Service / Facade Pattern
+
+| Commit SHA | Date       | Files Modified                     | Description of Change                                                                 |
+|------------|------------|-----------------------------------|--------------------------------------------------------------------------------------|
+| [8d21e03](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/8d21e03eaf1ae8458b574d26c751b53ad227fe2b) | 2026-03-02 | `campus-guide/app/services/indoorGraphService.ts` | Added IndoorGraph service to build a navigation graph from IndoorGeoJSON. Abstracts rooms, waypoints, elevators, staircases, and weighted edges for indoor navigation and pathfinding. Provides a clean API for routing components without exposing graph construction details.|
+
+**Notes:** These commits show how services evolved to handle more complex business logic while keeping Contexts and Components decoupled.
+
+---
+
+### 3. Repository / Data Abstraction
+
+| Commit SHA | Date       | Files Modified                        | Description of Change                                                           |
+|------------|------------|--------------------------------------|--------------------------------------------------------------------------------|
+| [760386f](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/760386f35bf9afe9a1b54eeae53380133932f2cc)     | 2026-02-11 | `campus-guide/constants/weekday.ts` | Abstracted weekday into it's own enum type rather than hardcoding it |
+| [376d79d](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/376d79d5ed4b9d62820e6cbe4a0fd0ed59fd7836)     | 2026-02-15 | `campus-guide/app/utils/shuttleHours.ts` | Moved canonical Hall–Loyola shuttle route (coordinates, distance, duration) into a dedicated file for centralized access and data abstraction. |
+| [f1f83e1](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/f1f83e15e8f38f865b0c8f1cd2370920b4a485e6) | 2026-02-20 | `campus-guide/app/types/indoorMap.ts` | Added `IndoorFeature`, `IndoorGeoJSON`, and `IndoorBuildingConfig` interfaces. Abstracts indoor map data into typed contracts, enabling type-safe access to building floors, features, and coordinates. Supports repository and Context layers.|
+| [be4968d](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/be4968d0a11a242401cadd68e63d776ff6d02dba) | 2026-02-22 | `campus-guide/constants/shuttleSchedule.ts` | Extracted shuttle operating hours into `SHUTTLE_SERVICE_HOURS` constant. Decouples schedule data from logic in `isWithinShuttleHours()` and centralizes shuttle service configuration for maintainability and extensibility. |
+| [3fec569](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/3fec5690582ccbdf262ed52c47ffd80cb32cb988#diff-2901031a6392860857c3a9436b517674d0112c29fc38d3e29a670767f6991b69R37) | 2026-03-03 | `campus-guide/app/components/IndoorMapView.tsx` | Refactored room rendering styles by extracting hardcoded style objects into named constants (ROOM_STYLE_START, ROOM_STYLE_DESTINATION, ROOM_STYLE_HIGHLIGHTED, ROOM_STYLE_DEFAULT). Improves readability and maintainability by avoiding repeated inline styling values. |
+
+**Notes:** Illustrates the decoupling of application logic from configuration and data definitions, improving maintainability and enabling easier extension of application features.
 
 ---
 
