@@ -1357,6 +1357,18 @@ Sprint 4 refactoring focused on cleaning up individual functions and reducing du
 
 ---
 
+## Sprint 5 Refactorings
+
+| Refactoring Type | Link / PR |
+| :--- | :--- |
+| Simplify Conditional Logic | [PR #309 (Change 1)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/513a4b9bd06c32726659f18a17097316e1c7fd36) |
+| Reduce Cognitive Complexity | [PR #309 (Change 2)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/fe8a5eaff4d8425c3ce40c39a56a688e432900a1) |
+| Improve Code Readability & Structure | [PR #309 (Change 3)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/93955214a2d4140d762f62e6740584e5d9f142e7) |
+
+### Explanation
+
+Sprint 5 refactoring focused on addressing SonarQube issues by improving code readability, reducing cognitive complexity, and simplifying conditional logic. Complex expressions were broken down into clearer structures, redundant or nested conditions were simplified, and overall code maintainability was improved. These changes ensure the codebase is easier to understand, test, and extend while aligning with clean code principles and static analysis standards.
+
 ## Notes
 
 - All refactorings were performed **without changing external system behavior**  
