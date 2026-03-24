@@ -1059,6 +1059,18 @@ We initially researched **UXCam**, a platform offering session recordings and he
 #### Lookback SDK Evaluation
 We then evaluated **Lookback's embedded SDK**. Investigation revealed critical limitations: the [react-native-lookback](https://github.com/spotify/react-native-lookback) library is **unmaintained** (last update 7 years ago) and, more importantly, is **iOS-only**. Since our Campus Guide app targets both Android and iOS users, and our team primarily develops on Android through Expo, an iOS-only solution was incompatible with our requirements.
 
+#### Lyssna Evaluation 
+Lyssna looked promising at first glance, but it turns out it doesn't actually integrate with a mobile app at all. It's a web-based platform, separate from everything else, designed for sharing prototype links or design files with users and gathering their input. Unfortunately, that's a no-go for us. We need to see how people actually use the Campus Guide app, not just a static prototype sitting somewhere else.
+
+#### Smartlook Evaluation
+Smartlook seemed promising, especially with its session recording and heatmap capabilities. However, we hit the same snag we did with UXCam. Its React Native SDK demands native modules, which means it won't work in Expo Go. That would force every developer to create a custom EAS build. That's a few hours of setup per person plus ongoing maintenance headaches we'd rather avoid. On top of that, Smartlook is really built for passive behavior tracking rather than structured usability testing, so even if the integration were simpler, it might not give us what we're actually looking for.
+
+#### Firebase Analytics Evaluation 
+Firebase is already widely used and plays nicely with Expo's managed workflow, so the integration side of things wasn't a concern. The issue is that it's fundamentally a numbers game. It shows you where users are abandoning a process, but it doesn't explain the "why" behind it. We can't glean the kind of qualitative data we need for usability testing, such as pinpointing user confusion or understanding their expectations. While it's a robust analytics platform, it's simply not the right tool for the job at hand.
+
+#### Maze Evaluation 
+Maze is a polished tool, but like Lyssna, it lives entirely outside the app. It's built around testing Figma prototypes with external participants, which works well for early-stage design validation but not for evaluating a live mobile app. Since we want to see how real users navigate the actual Campus Guide experience, an external prototype testing tool doesn't get us there.
+
 #### Final Solution: Lookback Participate + Google Forms
 After evaluating these options, we selected **Lookback Participate** combined with **Google Forms**. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
 
