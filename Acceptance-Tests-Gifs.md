@@ -127,4 +127,4 @@
 
 ## US5.2
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/304">AT-5.2.2</a>.</p>
-<img src="" width="1200" />
+<img src="https://github.com/user-attachments/assets/a4868304-ac45-4e0a-bead-ac6652a1ea43" width="1200" />
