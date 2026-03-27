@@ -81,7 +81,13 @@ and technical documentation that will follow.
 | [#26](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/26) | US 3.4 | Indoor Points of Interest | As a user, I want indoor points of interest highlighted so that I can find facilities easily. | 11 | P2 |
 | [#27](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/27) | US 3.5 | Multi-Floor Indoor Directions | As a user, I want directions across floors so that I can navigate multi-level buildings. | 16 | P1 |
 | [#248](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/248) | US 3.6 | Cross-Building Navigation | As a user, I want directions between rooms in different buildings so that I can navigate from one indoor location to another even if it requires going outside. | 20 | P1 |
-|     |      | **Total** |  | **168** |      |
+| [#14](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/14) | US 4.1 | Connect to Google Calendar | As a user, I want to connect my Google Calendar so that the app can access my class or personal schedule. | 13 | P0 |
+| [#16](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/16) | US 4.2 | Select a Calendar | As a user, I want to choose which calendar to use so that the events are being considered. | 7 | P0 |
+| [#18](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/18) | US 4.3 | Find Upcoming Classroom Location | As a student, I want the app to detect my next class location so that I know how to get to my next class. | 8 | P1 |
+| [#19](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/19) | US 4.4 | Generate Directions to Next Class |  As a student, I want directions to my next class based on time so that I arrive on time. | 8 | P1 |
+| [#30](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/30) | US 5.1 | View Nearby Outdoor Points of Interest | As a User, I want to see nearby outdoor points of interest such as restaurants and coffee shops, so that I can quickly find useful services around campus. | 8 | P0 |
+| [#31](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/30) | US 5.2 | Get Directions to an Outdoor Point of Interest | As a student, I want to get directions to a selected outdoor point of interest, so that I can easily navigate to it from my current location. | 8 | P1 |
+|     |      | **Total** |  | **220** |      |
 
 ## Functional Requirements
 | FR ID | Related US | Functional Requirement |
@@ -117,8 +123,12 @@ and technical documentation that will follow.
 | FR-29 | US 3.5 | The system shall indicate floor transitions during multi-floor indoor navigation. |
 | FR-30 | US 3.6 | The system shall support route generation between indoor rooms located in different buildings. |
 | FR-31 | US 3.6 | The system shall combine indoor and outdoor navigation segments when cross-building routing is required. |
+| FR-32 | US 4.1 | The system shall support google calendar. |
+| FR-33 | US 4.2 | The system shall support multiple calendars. |
+| FR-34 | US 4.3 | The system shall support indoor and outdoor navigation segments when cross-building routing is required for next course. |
+| FR-35 | US 5.2 | The system shall support indoor and outdoor navigation segments when cross-building routing is required for POI. |
 
-The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. the system will allow users to have indoor navigation to classes, bathrooms, water fountains and cross-building navigation as well. In future iterations, students will be able to upload their schedules and get directions to outdoor POIs. 
+The system must satisfy user needs. To do so, the functional requirements will define how the users interact with the map, SGW campus map and Loyola map, how the users will visualize buildings, select buildings, obtain directions and pick a transportation mode. the system will allow users to have indoor navigation to classes, bathrooms, water fountains and cross-building navigation as well. In future iterations, students will be able to upload their schedules and get directions to outdoor POIs. The system will allow users to find near by POIs based on location and allow users to connect to their google calendar and select a work, school or personal calendar.
 
 ## Non-Functional Requirements
 | NFR ID | Category | Non-Functional Requirement |
@@ -141,7 +151,7 @@ The system must satisfy user needs. To do so, the functional requirements will d
 | NFR-18 | Reliability | If accessibility routing cannot be satisfied fully, the system shall inform the user clearly. |
 | NFR-19 | Compatibility | The system shall support multi-floor indoor navigation and cross-building navigation within a single application flow. |
 
-The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola. The system needs to be able to support navigation between classes, indoor point of interests, multi-floor and cross-buildings. Routes and instructions need to be readable and clear.
+The system needs to be efficient, being able to quickly load the map and let users with the app without delays. The system should be useable and accessible allowing any user to use the app without problems. The system should also be reliable and secure to make sure sensitive information follows proper privacy rules. Finally, the system must be compatible for students with IOS or Android and for students at SGW or Loyola. The system needs to be able to support navigation between classes, indoor point of interests, multi-floor and cross-buildings. Routes and instructions need to be readable and clear. Google Calendar needs to be compatible with the app.
 
 ## Technical Constraints
 | Constraint ID | Technical Constraint |
