@@ -679,6 +679,12 @@ The app is built for IOS users and Android users.
 
 ## 5.3 Mockups
 
+Link to figma with all flows and enhanced screens:
+
+https://www.figma.com/proto/Op8nyABW6RITflIvGWhaNt/SOEN390?node-id=29-21&p=f&t=KgAB3wsHLzlRtqSL-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=29%3A21&show-proto-sidebar=1
+
+https://www.figma.com/design/Op8nyABW6RITflIvGWhaNt/SOEN390?node-id=0-1&t=JnBptqD30nTM9SSH-1
+
 (Include screen mockups or wireframes:  
 - 
 ### Sprint 1
