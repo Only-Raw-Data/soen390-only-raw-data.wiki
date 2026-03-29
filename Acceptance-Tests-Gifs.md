@@ -15,6 +15,10 @@
 - [US3.4: Indoor Points of Interest](#us34)
 - [US3.5: Multi-Floor Indoor Directions](#us35)
 - [US3.6: Cross-Building Navigation](#us36)
+- [US4.1: Connect to Google Calendar](#us41)
+- [US4.2: Select a Calendar](#us42)
+- [US4.3: Find Upcoming Classroom Location](#us43)
+- [US4.4: Generate Directions to Next Class](#us44)
 - [US5.1: View Nearby Outdoor Points of Interest](#us51)
 - [US5.2: Get Directions to an Outdoor Point of Interest](#us52)
 
@@ -120,6 +124,22 @@
 ## US3.6
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/254">AT-3.6.6</a>.</p>
 <img src="https://github.com/user-attachments/assets/d4f4fe76-2fdd-4742-9893-0100289c8ea0" width="1200" />
+
+## US4.1
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/14">AT-5.1.2</a>.</p>
+<img src="" width="1200" />
+
+## US4.2
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/16">AT-5.1.2</a>.</p>
+<img src="" width="1200" />
+
+## US4.3
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/18">AT-5.1.2</a>.</p>
+<img src="" width="1200" />
+
+## US4.4
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/19">AT-5.1.2</a>.</p>
+<img src="" width="1200" />
 
 ## US5.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/302">AT-5.1.2</a>.</p>
