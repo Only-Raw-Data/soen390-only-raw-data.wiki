@@ -126,19 +126,19 @@
 <img src="https://github.com/user-attachments/assets/d4f4fe76-2fdd-4742-9893-0100289c8ea0" width="1200" />
 
 ## US4.1
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/14">AT-5.1.2</a>.</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/293">AT-4.1.3</a>.</p>
 <img src="" width="1200" />
 
 ## US4.2
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/16">AT-5.1.2</a>.</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/296">AT-4.2.2</a>.</p>
 <img src="" width="1200" />
 
 ## US4.3
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/18">AT-5.1.2</a>.</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/298">AT-4.3.2</a>.</p>
 <img src="" width="1200" />
 
 ## US4.4
-<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/19">AT-5.1.2</a>.</p>
+<p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/300">AT-4.4.2</a>.</p>
 <img src="" width="1200" />
 
 ## US5.1
