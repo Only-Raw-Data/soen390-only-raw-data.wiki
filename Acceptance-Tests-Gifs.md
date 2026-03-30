@@ -143,7 +143,7 @@
 <img src="https://github.com/user-attachments/assets/637d0432-97bf-47b4-a7e1-68c24cfc78ea" width="1200" />
 
 <p>Notification pop up:</p>
-<img src="https://github.com/user-attachments/assets/2f42c3ce-31a4-4f9a-8456-a4045697382d" width="1200" />
+<img src="https://github.com/user-attachments/assets/516937d1-4737-4703-8ef4-c1c4b940e90d" width="1200" />
 
 ## US5.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/302">AT-5.1.2</a>.</p>
