@@ -140,7 +140,7 @@
 ## US4.4
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/300">AT-4.4.2</a>.</p>
 <p>Schedule Screen:</p>
-<img src="https://github.com/user-attachments/assets/2626c3ca-ba1e-4d52-935c-6dd02ffc15f8" width="1200" />
+<img src="https://github.com/user-attachments/assets/637d0432-97bf-47b4-a7e1-68c24cfc78ea" width="1200" />
 
 <p>Notification pop up:</p>
 <img src="" width="1200" />
