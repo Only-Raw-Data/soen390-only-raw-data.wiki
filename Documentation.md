@@ -1228,14 +1228,15 @@ During the test, participants are presented with the following tasks. Each task 
 
 | Task ID | Description | Epic Covered | User Stories Covered |
 |---------|-------------|--------------|----------------------|
-| T1 | Toggle between SGW and Loyola campuses on the home page, then identify which campus you are viewing | Epic 1: Campus Map Exploration | US 1.1, US 1.2 |
-| T2 | Tap on a building on the map and read its name out loud. Without tapping again, determine whether this building is part of the university or a surrounding city building | Epic 1: Campus Map Exploration | US 1.3, US 1.5 |
+| T1 | Toggle between SGW and Loyola campuses on the home page, then observe the campus buildings displayed | Epic 1: Campus Map Exploration | US 1.1, US 1.2, US 1.3 |
+| T2 | Tap on a building on the map and read its information out loud | Epic 1: Campus Map Exploration | US 1.5 |
 | T3 | Get directions between two buildings of your choice on the same campus, selecting both a start and destination manually | Epic 2: Outdoor Directions | US 2.1, US 2.3 |
-| T4 | After generating directions, toggle between walking, driving, and public transit modes, and observe how the route and estimated time change | Epic 2: Outdoor Directions | US 2.5 |
-| T5 | Enter a building and find the shortest route to a specific room number within that building | Epic 3: Indoor Directions | US 3.1, US 3.2 |
-| T6 | Find the nearest accessible entrance or elevator route to a classroom on an upper floor | Epic 3: Indoor Directions | US 3.3, US 3.5 |
-| T7 | Connect your Google Calendar to the app and view your upcoming class location | Epic 4: Directions to My Next Class | US 4.1, US 4.3 |
-| T8 | Find a nearby outdoor point of interest (such as a food spot or study area) and generate directions to it | Epic 5: Outdoor Points of Interest Discovery | US 5.1, US 5.2 |
+| T4 | After generating directions, toggle between walking, driving, and public transit modes, and observe how the route polyline and estimated time change | Epic 2: Outdoor Directions | US 2.5 |
+| T5 | Generate directions using the Concordia shuttle service between campuses | Epic 2: Outdoor Directions | US 2.6 |
+| T6 | Enter a building and find the shortest route to a specific room number within that building | Epic 3: Indoor Directions | US 3.1, US 3.2 |
+| T7 | Find the accessible route to a classroom on an upper floor | Epic 3: Indoor Directions | US 3.3 |
+| T8 | Connect your Google Calendar to the app and view your upcoming class location | Epic 4: Directions to My Next Class | US 4.1, US 4.3 |
+| T9 | Find a nearby outdoor point of interest and generate directions to it | Epic 5: Outdoor Points of Interest Discovery | US 5.1, US 5.2 |
 
 While learnability is not one of our core metrics, we remain mindful of its role in usability testing. Learnability refers to how quickly a user can accomplish tasks on their first exposure to the interface, and repeated task performance can sometimes skew results if users become overly familiar with the app mid-session. To preserve the integrity of first-use observations, we deliberately avoided increasing the precision of task instructions beyond what a typical new user would naturally understand. Tasks are phrased in plain language without step-by-step guidance, allowing us to observe how participants discover features independently rather than following a script. This approach ensures that our metrics reflect authentic first-time interactions rather than learned behavior within a single test session.
 
