@@ -1050,24 +1050,24 @@ Maestro allows us to cover both typical usage and edge cases, such as searching 
 
 ## 6.5 Usability testing
 
-The data collected here serves as preliminary research as well as the base for our [Usability Testing (Wiki)](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing) solution.
-
 ### 6.5.1 Metrics
 
-To evaluate the usability of the Campus Guide app, we will conduct task-based testing where participants are asked to complete a series of specific actions that represent core app functionalities. Each participant will receive the same set of tasks (derived from our previously defined user stories). Their interactions will be recorded and analyzed to assess how effectively the app supports these key user goals. There will also be a post-use feedback system to gain supplementary insight.
+To evaluate the usability of the Campus Guide app, we will conduct task-based testing where participants are asked to complete a series of specific actions that represent core app functionalities. Each participant will receive the same set of tasks (derived from our previously defined user epics/stories). Their interactions will be recorded and analyzed to assess how effectively the app supports these key user goals. The testing will also be utilized as ground for UI improvements and bug reporting. There will be a post-use feedback system to gain supplementary insight.
 
 The following metrics will be used to measure usability:
 
 | Metric | Description | Measurement |
 |--------|-------------|------------------------|
 | **Task Success Rate** | The percentage of participants who successfully complete each assigned task without assistance. A task is considered successful if the user reaches the intended destination or outcome. | Each task will be scored as success (1) or failure (0); the rate will be calculated as (successful completions / total participants) × 100%. |
-| **Time on Task** | The duration (in seconds) each participant takes to complete a given task, measured from the moment they begin until they indicate completion or give up. | Task completion times will be extracted from session recordings; average, minimum, and maximum times will be calculated per task. |
+| **Time on Task** | The duration (in seconds) each participant takes to complete a given task, measured from the moment they begin until the task is completed or abandoned. | Task completion times will be captured automatically via event tracking, with timestamps logged at task initiation and task completion. Average, minimum, and maximum times will be given per task. |
 | **Error Rate** | The number of mistakes, wrong turns, or mis-clicks participants make while attempting each task. This includes navigating to incorrect screens, tapping non-interactive elements, or misunderstanding instructions. | Errors will be counted manually during session replay analysis; the average number of errors per task will be reported. |
 | **User Satisfaction** | Participants' subjective ratings of the app's ease of use and their overall experience after completing all tasks. | A post-test questionnaire based on a satisfaction-point scale system will be conducted by each sample user. An average satisfaction score will be calculated from their answers. |
 
 These metrics were selected because they provide a balanced view of usability: task success measures effectiveness, time on task measures efficiency, error rate reveals friction points, and user satisfaction captures the subjective experience. Together, they will help identify specific areas where the app's interface and navigation can be improved.
 
-### 6.5.2 Tools
+Here is the original text preserved exactly as you wrote it, with only the comparison table added at the end.
+
+### 6.5.2 Researched tools
 
 #### UXCam Evaluation
 We initially researched **UXCam**, a platform offering session recordings and heatmaps through their React Native library. However, UXCam requires **native modules**, meaning our app cannot run in Expo Go, our standard development environment. Implementing it would require custom development builds using EAS Build, adding a couple of hours of setup per developer and significant ongoing maintenance. This complexity outweighed the benefits that UXCam can offer for our basic usability testing needs.
@@ -1079,7 +1079,7 @@ We then evaluated **Lookback's embedded SDK**. Investigation revealed critical l
 Lyssna looked promising at first glance, but it turns out it doesn't actually integrate with a mobile app at all. It's a web-based platform, separate from everything else, designed for sharing prototype links or design files with users and gathering their input. Unfortunately, that's a no-go for us. We need to see how people actually use the Campus Guide app, not just a static prototype sitting somewhere else.
 
 #### Smartlook Evaluation
-Smartlook seemed promising, especially with its session recording and heatmap capabilities. However, we hit the same snag we did with UXCam. Its React Native SDK demands native modules, which means it won't work in Expo Go. That would force every developer to create a custom EAS build. That's a few hours of setup per person plus ongoing maintenance headaches we'd rather avoid. On top of that, Smartlook is really built for passive behavior tracking rather than structured usability testing, so even if the integration were simpler, it might not give us what we're actually looking for.
+Smartlook seemed promising, especially with its session recording and heatmap capabilities. However, we hit the same snag we did with UXCam. Its React Native SDK demands native modules, which means it won't work in Expo Go. That would force every developer to create a custom EAS build. That's a few hours of setup per person plus ongoing maintenance headaches we'd rather avoid. On top of that, Smartlook is really built for passive behavior tracking rather than structured usability testing, so even if the integration was simpler, it might not give us what we're actually looking for.
 
 #### Firebase Analytics Evaluation 
 Firebase is already widely used and plays nicely with Expo's managed workflow, so the integration side of things wasn't a concern. The issue is that it's fundamentally a numbers game. It shows you where users are abandoning a process, but it doesn't explain the "why" behind it. We can't glean the kind of qualitative data we need for usability testing, such as pinpointing user confusion or understanding their expectations. While it's a robust analytics platform, it's simply not the right tool for the job at hand.
@@ -1087,17 +1087,32 @@ Firebase is already widely used and plays nicely with Expo's managed workflow, s
 #### Maze Evaluation 
 Maze is a polished tool, but like Lyssna, it lives entirely outside the app. It's built around testing Figma prototypes with external participants, which works well for early-stage design validation but not for evaluating a live mobile app. Since we want to see how real users navigate the actual Campus Guide experience, an external prototype testing tool doesn't get us there.
 
-### PostHog Evaluation
-PostHog seemed to be the final element our analytics stack needed. It provides a React Native SDK that integrates seamlessly into Expo's managed workflow. No native modules are necessary, and there's no need for an EAS build; it's simply a matter of installing the package. More importantly, it captures exactly the kind of precision metrics the project calls for: time spent on each screen, time between user actions, interaction sequences, and custom events like task completions or errors. These are all logged automatically with timestamps, meaning we don't have to manually scrub through recordings to figure out how long someone spent on a screen. The one caveat is that PostHog's session replay feature does require a native development build, so we're leaving that off the table — but since Lookback Participate already handles screen and voice recording, that's not a gap we need to fill here. PostHog covers the quantitative side cleanly, and that's exactly what was missing from our original setup.
+#### PostHog Evaluation (Release 3 selection)
+PostHog seemed to be the final element our analytics stack needed. It provides a React Native SDK that integrates seamlessly into Expo's managed workflow. No native modules are necessary, and there's no need for an EAS build; it's simply a matter of installing the package. More importantly, it captures exactly the kind of precision metrics the project calls for: time spent on each screen, time between user actions, interaction sequences, and custom events like task completions or errors. These are all logged automatically with timestamps, meaning we don't have to manually scrub through recordings to figure out how long someone spent on a screen. The one caveat is that PostHog's session replay feature does require a native development build, so we're leaving that off the table, but since Lookback Participate already handles screen and voice recording, that's not a gap we need to fill here. PostHog covers the quantitative side cleanly, and that's exactly what was missing from our original setup.
 
-#### Final Solution: Lookback Participate + Google Forms
-After evaluating these options, we selected **Lookback Participate** combined with **Google Forms**. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
+#### Lookback Participate + Google Forms (Release 2 selection)
+**Lookback Participate** combined with **Google Forms** was our setup for Release 2. Lookback Participate is a mobile app that test users install on their own devices. They simply click a link, install the free application, and record their screen and voice while using our app normally. This approach requires **no code changes or library installation**, works for both iOS and Android, and captures qualitative data including think-aloud audio. Furthermore, Lookback Participate fulfills our metrics requirements by capturing task success rate, time per task (can be calculated) and error rate observation. We supplement this with **Google Forms** to collect organized satisfaction metrics that can be easily quantified and compared. This combination provides comprehensive usability insights without the technical overhead of native SDK integration.
 
-**A more precise representation of how we plan on using both of those tools can be found in the project Wiki: [Usability Testing - Method](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#2-method)**
+#### Tool Comparison
+
+| Tool | Type of Metrics / Data Collected | Native Support | Cost | Pros | Cons |
+|------|----------------------------------|----------------|------|------|------|
+| **UXCam** | Session recordings, heatmaps | Requires native modules (breaks Expo Go) | Free-tier | Rich session visualization; heatmap capabilities | Requires custom EAS builds; significant setup and maintenance overhead |
+| **Lookback SDK** | In-app screen recording, voice capture | iOS only; unmaintained library | Free-tier | Embedded recording experience | iOS-only; library stale (7+ years) |
+| **Lyssna** | Prototype feedback, design file input | Web-based only (no app integration) | Freemium | Quick for design validation | Cannot test live mobile apps |
+| **Smartlook** | Session recordings, heatmaps | Requires native modules (breaks Expo Go) | Free-tier | Comprehensive recording features | Requires EAS builds; built for passive tracking, not structured testing |
+| **Firebase Analytics** | Event tracking, user flows, drop-off data | Expo-compatible (managed workflow) | Free-tier | Already in stack; easy integration | No qualitative insights; lacks "why" behind user behavior |
+| **Maze** | Prototype testing, task success rates | Web-based only (no app integration) | Free-tier (limited) | Polished prototype testing workflows | Cannot test live mobile applications |
+| **PostHog** | Screen time, interaction sequences, custom events, timestamps | Expo-compatible (no native modules required) | Free-tier | Precise automated metrics; no EAS build needed; seamless integration | Session replay requires native build (gap filled by Lookback Participate) |
+| **Lookback Participate + Google Forms** | Task success rate, time on task, error observation (Lookback); satisfaction scores (Forms) | No integration required (standalone app) | Free (Lookback Participate); Free (Google Forms) | No code changes; works on both iOS and Android; captures think-aloud audio | Manual time calculation; two-tool workflow |
+
+#### Tool Research Summary
+
+After evaluating the available tools, we settled on a hybrid approach that leverages the strengths of both **PostHog and Lookback Participate**. PostHog integrates directly into our codebase with minimal setup, works seamlessly with Expo's managed workflow, and provides automated quantitative data that would otherwise require manual extraction from recordings. Examples of data that PostHog provides include task completion tracking with timestamps, screen time averages, interaction sequences, and repeated action counts that serve as error indicators. Lookback Participate, meanwhile, captures qualitative insights through screen and voice recordings without requiring any code changes or native library installations. By combining these two tools, we will be able to leave Google Forms aside, as PostHog's built-in survey functionality now handles satisfaction data collection within the same platform. This two-tool strategy gives us comprehensive coverage of both quantitative and qualitative usability metrics without the technical overhead or fragmented workflow of our release 2 approach (Lookback Participate + Google Forms).
 
 ### 6.5.3 User group characteristics/Load characteristics 
 
-For usability testing of the Campus Guide app, we will recruit **6-8 participants** from Concordia University's student population. This sample size should give us enough feedback to identify common usability issues without being too difficult to manage.
+For usability testing of the Campus Guide app, we will recruit **10-15 participants** (for full-scale testing) from Concordia University's student population. This sample size should give us enough feedback to identify common usability issues without being too difficult to manage.
 
 #### Participant Recruitment
 
@@ -1127,19 +1142,75 @@ We will ask students to help test the app by:
 
 While our test users are primarily Concordia students, the intended end-users also include faculty (professors), teaching assistants, and visitors such as CEGEP students touring the campus. Due to limited access to these groups, we will not include them in our testing. However, students represent the largest segment of app end-users, and our sample includes both new and returning students from various programs, which reasonably approximates the broader user population.
 
-**A detailed breakdown of participant demographics, including age, program, year, and device type, is maintained in the project wiki: [Usability Testing - Participants](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#3-participants)**
+### 6.5.4 Pilot test
 
-**A sample outreach message (which is one of our recruitment methods) can also be found in the project wiki: [Usability Testing - Method - Recruitment](https://github.com/Only-Raw-Data/soen390-only-raw-data/wiki/Usability-Testing#21-recruitment)**
+The pilot test serves as an initial validation of our usability testing methodology before full-scale testing in Release 3. For this pilot, we recruited one participant to complete a series of tasks using the Lookback Participate + Google Forms setup that was used for Release 2 testing. The goal was to identify any issues with the test procedure, task clarity, or data collection process that could be addressed before broader testing begins.
 
-### 6.5.4 Test results
+#### Pilot Test Method
+
+Our participant was recruited through direct messaging. Testing was conducted using **Lookback Participate** for screen and voice recording, supplemented by **Google Forms** for the post-test satisfaction questionnaire. The participant received a unique Lookback link, installed the Lookback Participate app on their device, and completed the following four tasks while thinking aloud:
+
+| Task # | Description |
+|--------|-------------|
+| 1 | Toggle to the Loyola Campus on the home page. |
+| 2 | Select a building (random) and read its information out loud. |
+| 3 | Navigate to destination page. Select a start and end building and click on the CTA button. |
+| 4 | Following task 3, toggle between different transportation modes and observe polyline / time difference. |
+
+After completing the tasks, the participant filled out an 8-question Google Forms survey using a 5-point scale to measure satisfaction with the app's ease of use, responsiveness, clarity, and overall reliability.
+
+| # | Question | 1 (Strongly Disagree) | 2 (Disagree) | 3 (Neutral) | 4 (Agree) | 5 (Strongly Agree) |
+|---|----------|:----------------------:|:-------------:|:------------:|:----------:|:-------------------:|
+| 1 | It was easy to find what I was looking for | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 2 | The map responded quickly when I moved around | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 3 | Building information (details) was clearly displayed | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 4 | I knew where to tap without guessing | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 5 | The app helped me understand where buildings are on campus | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 6 | I would use this app during my first week at Concordia | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 7 | The app felt reliable (no crashes or freezes) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 8 | I would recommend this app to other students | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+#### Participant
+
+The pilot test was conducted with one participant from the target user group:
+
+| Participant | Name | Age | Program | Year | Gender | Device |
+|-------------|------|-----|---------|------|--------|--------|
+| P-999 | Yousef Bisharah | 24 | Software Engineering | 3rd | Male | iPhone |
+
+#### Session Recording Observations
+
+The pilot session was successfully recorded through Lookback Participate. The recording captured clear think-aloud commentary from the participant, providing valuable qualitative insight into their thought process while navigating the app. The Lookback lobby dashboard displayed useful session data including task progression, time spent between tasks, and the participant's voice and video feed. These recordings served as a baseline for analyzing task success rates, time on task, and error rates when combined with the survey results. Another interesting feature was the live watch: testers had the option to observe the entire usability test while it was happening.
+
+#### Survey Results
+
+The participant completed the Google Forms questionnaire following the session. The responses were used alongside the session recording to evaluate the usability of the app and identify any friction points. As this was a pilot test, the primary goal was to verify the validity of our testing implementation.
+
+#### Pilot Test Reflection
+
+Although it seemed satisfactory at first glance, our pilot run exposed several weaknesses in our testing plan, which were reinforced by the instructor's feedback.
+
+First, we did not have enough participants to conduct a meaningful test. Our only tester was a SOEN390 student who was already familiar with the project requirements, meaning their prior knowledge of the app's functionality likely biased their interactions and did not accurately represent a first-time user experience. A proper usability test requires participants who reflect the target audience, Concordia students with varying levels of familiarity with the campus and with mobile navigation apps.
+
+Second, Lookback's analytics proved insufficiently precise for our needs. While the platform successfully captured screen and voice recordings, extracting our target metrics (task success rate, time on task, and error rate) required manual post-test calculations and extensive rewatch of session recordings. This introduced inefficiency and potential human error into the analysis process. Our goal is for session rewatch to serve as a supplementary tool for qualitative insight rather than a mandatory step for gathering quantitative data.
+
+Third, we experienced unnecessary fragmentation in our toolchain. While we are not opposed to using multiple tools in principle, both Lookback Participate and Google Forms operated entirely outside the app. This required participants to juggle between applications: installing Lookback, launching the Campus Guide app, and later switching to Google Forms to complete the survey. This fragmented workflow risked user exhaustion and may have detracted from the natural in-app experience we intended to observe.
+
+Finally, as pointed out by the instructor, our testing design required users to manually indicate when they completed each task. This reliance on self-reporting introduced inconsistency and removed the possibility of an automated system that could capture task completion events seamlessly without interrupting the user's flow. A more robust approach would leverage in-app event tracking to automatically log task completions, timestamps, and interaction sequences without requiring explicit user signals.
+
+These shortcomings made it clear that our initial testing approach needed refinement. We made it our goal to research additional tools before conducting full-scale testing in order to fill the gaps that the pilot test revealed. We sought solutions that would provide automated quantitative metrics, integrate directly into the app to reduce fragmentation, and eliminate the need for manual task reporting. This led us to evaluate tools that could complement Lookback's qualitative strengths with robust in-app analytics. The result of this research is a hybrid approach combining PostHog for automated quantitative tracking and Lookback Participate for qualitative screen and voice recordings, which together provide comprehensive usability insights while addressing the limitations exposed during our pilot test.
+
+### 6.5.5 Full-scale testing
 
 _*To be completed in Release #3_
 
-### 6.5.5 Analysis and actions
+### 6.5.6 Test results
 
 _*To be completed in Release #3_
 
----
+### 6.5.7 Analysis and actions
+
+_*To be completed in Release #3_
 
 # 7. Defect Tracking Report
 
