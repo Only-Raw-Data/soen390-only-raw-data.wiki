@@ -1230,7 +1230,7 @@ During the test, participants are presented with the following tasks. Each task 
 |---------|-------------|--------------|----------------------|
 | T1 | Toggle between SGW and Loyola campuses on the home page, then observe the campus buildings displayed | Epic 1: Campus Map Exploration | US 1.1, US 1.2, US 1.3 |
 | T2 | Tap on a building on the map and read its information out loud | Epic 1: Campus Map Exploration | US 1.5 |
-| T3 | Get directions between two buildings of your choice on the same campus, selecting both a start and destination manually | Epic 2: Outdoor Directions | US 2.1, US 2.3 |
+| T3 | Get directions between two buildings of your choice on different campuses, selecting both a start and destination manually | Epic 2: Outdoor Directions | US 2.1, US 2.3 |
 | T4 | After generating directions, toggle between walking, driving, and public transit modes, and observe how the route polyline and estimated time change | Epic 2: Outdoor Directions | US 2.5 |
 | T5 | Generate directions using the Concordia shuttle service between campuses | Epic 2: Outdoor Directions | US 2.6 |
 | T6 | Enter a building and find the shortest route to a specific room number within that building | Epic 3: Indoor Directions | US 3.1, US 3.2 |
