@@ -1202,7 +1202,52 @@ These shortcomings made it clear that our initial testing approach needed refine
 
 ### 6.5.5 Full-scale testing
 
-_*To be completed in Release #3_
+#### Recruitment
+
+Building on the lessons learned from our pilot test, where a single participant with prior knowledge of the project did not provide meaningful usability data, we revised our recruitment strategy to ensure a representative and sufficiently sized participant pool for full-scale testing. Each team member is responsible for recruiting at least one participant and at most two, targeting a total of 10 to 15 participants. Recruitment is conducted through direct outreach via Discord, WhatsApp, and in-person conversations within Concordia's campus community. Participants are drawn from the target user population defined in Section 6.5.3: Concordia University students across different programs, years of study, and levels of familiarity with the campus. This distributed approach ensures diversity in technical comfort, device type, and campus experience while maintaining a manageable recruitment workload for the team. We also make us of **Google Calendar** as a supplementary tool to schedule test runs, which allows us to organize the process and accomodate the participants while ensuring optimal availability matches.
+
+**SCREENSHOT**
+
+#### Test Environment
+
+As explained before, the full-scale testing environment combines two complementary tools: PostHog and Lookback Participate. PostHog is integrated directly into the Campus Guide app's codebase through its React Native SDK, which works seamlessly with Expo's managed workflow. No native modules or custom development builds are required. PostHog automatically captures quantitative metrics such as task initiation and completion events, screen time, interaction sequences, and repeated actions, all with precise timestamps. Participants take no action to enable PostHog; it runs silently in the background during their session. PostHog is also used for a post-use review.
+
+Lookback Participate, by contrast, is a standalone mobile application that participants install on their own devices. Before testing begins, each participant receives a unique Lookback link. After installing the Lookback Participate app, they launch the Campus Guide app normally, and Lookback records their screen, voice, and optionally their facial expressions throughout the session. The team has the option to spectate sessions in real time through the Lookback lobby dashboard (completely optional) and can also access recordings for later analysis. Both PostHog and Lookback provide centralized dashboards that consolidate data, allowing the team to view quantitative metrics and qualitative recordings side by side without toggling between fragmented tools.
+
+**SCREENSHOT (2)**
+
+#### Method
+
+Full-scale testing follows a structured protocol designed to capture both quantitative and qualitative usability data efficiently. Before testing begins, participants are given clear instructions: they will complete a series of tasks while thinking aloud, they should navigate the app naturally, and they do not need to manually indicate when a task is complete; PostHog will log task events automatically. Piror to the test, participants must install Lookback Participate using the provided link, confirm their screen and audio are being captured, and open the Campus Guide app to begin.
+
+**LOOKBACK LINK**
+
+**SCREENSHOT**
+
+During the test, participants are presented with the following tasks. Each task corresponds to one or more user stories and is tied to a specific epic:
+
+| Task ID | Description | Epic Covered | User Stories Covered |
+|---------|-------------|--------------|----------------------|
+| T1 | Toggle between SGW and Loyola campuses on the home page, then identify which campus you are viewing | Epic 1: Campus Map Exploration | US 1.1, US 1.2 |
+| T2 | Tap on a building on the map and read its name out loud. Without tapping again, determine whether this building is part of the university or a surrounding city building | Epic 1: Campus Map Exploration | US 1.3, US 1.5 |
+| T3 | Get directions between two buildings of your choice on the same campus, selecting both a start and destination manually | Epic 2: Outdoor Directions | US 2.1, US 2.3 |
+| T4 | After generating directions, toggle between walking, driving, and public transit modes, and observe how the route and estimated time change | Epic 2: Outdoor Directions | US 2.5 |
+| T5 | Enter a building and find the shortest route to a specific room number within that building | Epic 3: Indoor Directions | US 3.1, US 3.2 |
+| T6 | Find the nearest accessible entrance or elevator route to a classroom on an upper floor | Epic 3: Indoor Directions | US 3.3, US 3.5 |
+| T7 | Connect your Google Calendar to the app and view your upcoming class location | Epic 4: Directions to My Next Class | US 4.1, US 4.3 |
+| T8 | Find a nearby outdoor point of interest (such as a food spot or study area) and generate directions to it | Epic 5: Outdoor Points of Interest Discovery | US 5.1, US 5.2 |
+
+While learnability is not one of our core metrics, we remain mindful of its role in usability testing. Learnability refers to how quickly a user can accomplish tasks on their first exposure to the interface, and repeated task performance can sometimes skew results if users become overly familiar with the app mid-session. To preserve the integrity of first-use observations, we deliberately avoided increasing the precision of task instructions beyond what a typical new user would naturally understand. Tasks are phrased in plain language without step-by-step guidance, allowing us to observe how participants discover features independently rather than following a script. This approach ensures that our metrics reflect authentic first-time interactions rather than learned behavior within a single test session.
+
+Participants are encouraged to think aloud throughout each task, verbalizing their expectations, confusion, and decision-making process. They may ask clarifying questions, but the test administrator does not provide guidance on how to complete tasks. They have the option  (last resort) to abandon a task if they judge it too confusing.
+
+After completing all tasks, participants are directed to PostHog's built-in survey, which has replaced the external Google Forms workflow. The survey collects satisfaction ratings on a 5-point scale for ease of use, map responsiveness, clarity of information, navigation intuitiveness, and overall willingness to recommend the app. Because the survey lives within the app, participants do not need to switch to a separate application, reducing fragmentation and user exhaustion.
+
+**SCREENSHOT**
+
+Post-test analysis involves synthesizing data from both tools. Quantitative metrics (task success rate, time on task, and error rate) are extracted from PostHog's dashboard. Qualitative insights, including think-aloud commentary and observed friction points, are reviewed from Lookback recordings as well as PostHog's survey results. The team cross-references findings in the subsequent sections to identify patterns and fix issues: for example, a task with high success rates but unusually long completion times may indicate inefficiency that only becomes clear when examining both automated metrics and user commentary.
+
+**SCREENSHOT**
 
 ### 6.5.6 Test results
 
