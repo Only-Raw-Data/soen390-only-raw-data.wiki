@@ -1232,7 +1232,7 @@ During the test, participants are presented with the following tasks. Each task 
 | T4 | After generating directions, toggle between walking, driving, and public transit modes, and observe how the route polyline and estimated time change | Epic 2: Outdoor Directions | US 2.5 |
 | T5 | Generate directions using the Concordia shuttle service between campuses | Epic 2: Outdoor Directions | US 2.6 |
 | T6 | Enter a building and find the shortest route to a specific room number within that building | Epic 3: Indoor Directions | US 3.1, US 3.2 |
-| T7 | Find the accessible route to a classroom on an upper floor | Epic 3: Indoor Directions | US 3.3 |
+| T7 | Find indoors directions for two rooms in the same building but on different floors | Epic 3: Indoor Directions | US 3.3 |
 | T8 | Connect your Google Calendar to the app and view your upcoming class location | Epic 4: Directions to My Next Class | US 4.1, US 4.3 |
 | T9 | Find a nearby outdoor point of interest and generate directions to it | Epic 5: Outdoor Points of Interest Discovery | US 5.1, US 5.2 |
 
