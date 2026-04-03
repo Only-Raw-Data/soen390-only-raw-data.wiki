@@ -1290,8 +1290,10 @@ https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/168
 https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/219
 https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/202
 
-##release 3
-[Bugs closed for release 3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20milestone%3A%22Release%203%22)
+##sprint 5
+[Bugs closed for sprint 5](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues?q=is%3Aissue%20label%3Abug%20label%3A%22iteration%205%22)
+##sprint 6
+[Bugs closed for sprint 6](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues?q=is%3Aissue%20label%3Abug%20label%3A%22iteration%206%22)
 ---
 
 # 8. Code Review Report
