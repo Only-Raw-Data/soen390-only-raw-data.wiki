@@ -1290,12 +1290,8 @@ https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/168
 https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/219
 https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/202
 
-# Sprint 5 - 
-Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118)
-Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/102)
-# Sprint 6 - 
-Link: [fixed sonar issues + critical bug](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118)
-Link: [fixed missing import](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/102)
+##release 3
+[Bugs closed for release 3](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20milestone%3A%22Release%203%22)
 ---
 
 # 8. Code Review Report
