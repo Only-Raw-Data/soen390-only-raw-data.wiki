@@ -3,57 +3,57 @@
 ---
 ## What should we keep doing
 
-* Improving code quality remains important and should be continued as a team practice.
-* Recruiting users (1–2 each) for usability testing is a valuable practice that should be maintained going forward.
-* Keeping the codebase refactored periodically helps sustain good code quality and should continue.
-* The different bots we have are very useful and should continue to be leveraged for productivity.
-* The weekly meetings are very good and definitely help us stay in sync, so they should be continued.
-* Keep creating bots that increase our productivity, as automation has been a strong asset for the team.
+* Improving code quality.
+* Recruit users (1-2 each) for usability testing.
+* Keep refactoring codebase periodically to keep good code quality.
+* The different bots we have are very useful.
+* The weekly meetings are very good and definitely help us stay in sync.
+* Keep creating bots that increase our productivity.
 
 ---
 
 ## What should we start doing?
 
-* More people reviewing code would improve quality and catch issues earlier.
-* Fixing bugs discovered during usability testing should become a standard part of the workflow.
-* Compiling usability test results and deriving analytics will help make data-driven decisions.
-* Fixing bugs found in usability tests ensures the app remains stable and user-friendly.
-* Polishing the application, especially for iOS, should be prioritized going forward.
-* Starting to prepare for actual users to use the app consistently is an important next step.
+* More people reviewing
+* Fix bugs discovered during usability testing
+* Compile usability test results & derive analytics
+* Fix bugs found in usability tests
+* Polishing the application (especially for IOS)
+* Start preparing for actual users to use the app consistently.
 
 ---
 
 ## What should we stop doing?
 
-* Leaving things for the last minute creates unnecessary pressure and should be avoided.
-* Keeping documentation out of date leads to confusion and should be addressed consistently.
-* Getting behind schedule leads to a rough burndown chart and needs to be avoided through better planning.
-* Delaying pull request merges slows down the team and should be stopped.
+* Leaving things for the last minute
+* Keep documentation up to date
+* Getting behind schedule which leads to a rough burndown chart
+* Stop delaying pull request merges.
 
 ---
 
 ## What should we do more of?
 
-* Bug fixes and refactoring should be done more regularly to keep the codebase healthy.
-* Fixing bugs and completing usability tests more frequently will improve overall product quality.
-* Bug fixes for the final release should be prioritized as the sprint progresses.
-* More refactoring, especially with big files, will help maintain long-term code maintainability.
+* Bug fixes and refactoring
+* Fixing bugs and usability tests
+* Bug fixes for the final release
+* More refactoring with big files.
 
 ---
 
 ## What should we do less of
 
-* Stop delaying user stories and tasks that are depended on by other tasks, as this creates bottlenecks across the team.
-* Try to keep meetings under an hour and focus more on delivering value.
-* Creating overlapping issues leads to confusion and duplicated effort and should be reduced.
+* Stop delaying user stories/tasks that are depended on by other tasks
+* Try to keep meetings under an hour and focus more on delivering
+* Create less overlapping issues.
 
 ---
 
 ## Action Items
 
-* See if any bots or automations can be implemented to address identified issues and improve team efficiency.
-* Make the UX better for iOS by reducing crashes and slow program behavior.
-* Clear all the bug issues currently opened to reduce technical debt.
-* Close issues that contain other issues' content to keep the backlog clean and organized.
-* Check if other types of bots can increase productivity, similar to our PR, daily review, and burndown chart bot.
-* When pushing code, ensure code quality contains zero new issues so we can merge faster.
+* See if any bots or automations can be implemented to address identified issues
+* Make the UX better for IOS (reduce crashes/slow program)
+* Clear all the bug issues currently opened
+* Close issues that contain other issue's content.
+* Check if other types of bots can increase productivity like our PR, daily review and burndowchart bot.
+* When we push ensure code quality contains 0 new issues so we can merge faster.
