@@ -763,15 +763,16 @@ All tests follow the **Arrange–Act–Assert (AAA)** pattern:
 3. **Assert** : verify that the output, state, or side effects match expectations.
 
 Th tests uses Jest as the test runner with @testing-library/react-native for component testing.
+We also use jest.fn(), jest.mock(), and jest.spyOn() for mocking dependencies.
+Other testing tools are also used such as renderHook for testing custom React hooks in isolation, waitFor, act, and fireEvent for async interactions and user event simulation and AsyncStorage mock via @react-native-async-storage/async-storage.
+
+The relevant units to test on in the code are service functions, custom hooks, React components and context providers.
 ---
 
 ### Mocking Strategy
 
 To isolate unit tests from platform-specific or network-dependent behavior,  
 external dependencies are mocked in `jest.setup.js`.
-
-We also use jest.fn(), jest.mock(), and jest.spyOn() for mocking dependencies.
-Other testing tools are also used such as renderHook for testing custom React hooks in isolation, waitFor, act, and fireEvent for async interactions and user event simulation and AsyncStorage mock via @react-native-async-storage/async-storage
 
 ### What can not be covered
 
