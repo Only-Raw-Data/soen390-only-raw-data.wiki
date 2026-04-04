@@ -1,4 +1,9 @@
 ## Sprint Retrospective
+
+## Burndown Chart
+
+<img width="1671" height="950" alt="Burndown Chart Iteration 6" src="https://github.com/user-attachments/assets/d4fdaebd-010a-4e2f-8969-9f333eaeabe5" />
+
 ## [team meeting for retro](https://www.reetro.app/board/69cb3dcf1c2c99aa10d9a5cf/69cb3e3f1c2c99aa10d9a627)
 ---
 ## What should we keep doing
