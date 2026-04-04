@@ -767,6 +767,7 @@ We also use jest.fn(), jest.mock(), and jest.spyOn() for mocking dependencies.
 Other testing tools are also used such as renderHook for testing custom React hooks in isolation, waitFor, act, and fireEvent for async interactions and user event simulation and AsyncStorage mock via @react-native-async-storage/async-storage.
 
 The relevant units to test on in the code are service functions, custom hooks, React components and context providers.
+
 ---
 
 ### Mocking Strategy
