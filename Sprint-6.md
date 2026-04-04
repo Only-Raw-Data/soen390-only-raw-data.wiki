@@ -30,10 +30,10 @@
 
 ## What should we stop doing?
 
-* Leaving things for the last minute
-* Keep documentation up to date
-* Getting behind schedule which leads to a rough burndown chart
-* Stop delaying pull request merges.
+* Leaving things for the last minute that is caused by each member having a lot of assignments due.
+* Keep documentation up to date, which it tends not to be since members tend to wait towards deadline.
+* Getting behind schedule which leads to a rough burndown chart which was the case at the start due to other assignment but we recovered.
+* Stop delaying pull request merges which has been caused by end of session work keeping everyone busy however added to the PR reminder a daily reminder now reminds us.
 
 ---
 
@@ -61,7 +61,11 @@
 * Clear all the bug issues currently opened
 * Close issues that contain other issue's content.
 * Check if other types of bots can increase productivity like our PR, daily review and burndowchart bot.
-* When we push ensure code quality contains 0 new issues so we can merge faster.
+* Each member must ensure code quality contains 0 new issues before we merge.
+* Daily check on Sonar issues to prevent code quality issues.
+* Each member find 1 more user tester.
+* Have at minimum a refactoring commit and ensure to check for refactoring opportunities when reviewing code.
+* Continue using usability testing to catch bugs.
 
 ## PM Feedback
 
