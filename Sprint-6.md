@@ -62,3 +62,9 @@
 * Close issues that contain other issue's content.
 * Check if other types of bots can increase productivity like our PR, daily review and burndowchart bot.
 * When we push ensure code quality contains 0 new issues so we can merge faster.
+
+## PM Feedback
+
+* Find and explain issues regarding usability testing inaccurate results (analyze and address them if possible)
+* Report refactoring PRs and commits for release 3
+* Add actions for each goal in your retro
