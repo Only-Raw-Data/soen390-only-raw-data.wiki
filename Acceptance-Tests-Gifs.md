@@ -123,7 +123,10 @@
 
 ## US3.6
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/254">AT-3.6.6</a>.</p>
+<p>Same Campus: SGW</p>
 <img src="https://github.com/user-attachments/assets/d4f4fe76-2fdd-4742-9893-0100289c8ea0" width="1200" />
+<p>Cross Campus: Loyola to SGW</p>
+<img src="https://github.com/user-attachments/assets/3192d506-7d0a-49e3-88bf-fd54d487c974" width="1200" />
 
 ## US4.1
 <p>Links to <a href="https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/293">AT-4.1.3</a>.</p>
