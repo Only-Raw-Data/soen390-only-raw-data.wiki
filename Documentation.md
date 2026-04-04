@@ -761,12 +761,22 @@ All tests follow the **Arrange–Act–Assert (AAA)** pattern:
 1. **Arrange** : set up test data, mocks, and render the component or hook.  
 2. **Act** : perform the user interaction or invoke the function under test.  
 3. **Assert** : verify that the output, state, or side effects match expectations.
+
+Th tests uses Jest as the test runner with @testing-library/react-native for component testing.
 ---
 
 ### Mocking Strategy
 
 To isolate unit tests from platform-specific or network-dependent behavior,  
 external dependencies are mocked in `jest.setup.js`.
+
+We also use jest.fn(), jest.mock(), and jest.spyOn() for mocking dependencies.
+Other testing tools are also used such as renderHook for testing custom React hooks in isolation, waitFor, act, and fireEvent for async interactions and user event simulation and AsyncStorage mock via @react-native-async-storage/async-storage
+
+### What can not be covered
+
+For MapView, the native MapView, Polyline, Marker, and Polygon components render on native layers and cannot be meaningfully asserted through the React Native test renderer. They are mocked to plain View/TouchableOpacity elements so surrounding logic can be verified.
+For IndoorMapView map interactions, we have the same constraint: map tap events and camera animations on the native MapView layer cannot be triggered in Jest. Polygon press is exercised through the mock's onPress prop. For Google Sign-In OAuth, @react-native-google-signin/google-signin requires an actual device and actual Google credentials. The service functions had to be tested with mocked return values covering success and cancellations so OAuth redirect couldn't be automated. For PostHog session replay and surveys, these fire on device and depend on PostHog's SDK internals. They are tested only at the posthog.capture call level. Finally, layout files, prebuilt react-native files and styling files are excluded as they do not bring real information on the tests or can't be tested without being mocked such as expo-router's stack and tab transitions, therefore these files have a coverage of 0%.
 
 ---
 
