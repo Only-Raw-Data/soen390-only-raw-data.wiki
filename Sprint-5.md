@@ -1,8 +1,8 @@
 ## Date : March 8
 ## Sprint goal
-The goal of Sprint 4 was to complete the implementation of User Stories 3.2 to 3.6 while improving development quality through better CI automation, bug management, and preparation for the next release.
+The goal of Sprint 5 was to complete the implementation of User Stories 4.1 to 5.2 while working more directly in usability testing to find bugs in the ui. Additionally this sprint was dedicated to major refractoring for path aliases in the importing system to keep the code more generalize.
 ## Sprint Summary
-During Sprint 4, the team planned 106 story points and completed 104 story points. The sprint focused mainly on finishing User Stories 3.2 to 3.6, while the acceptance testing for User Story 3.6 was pushed to Sprint 5. In addition to feature implementation, the team resolved two bugs, including a critical Sonar/CI pipeline issue that affected analysis on non-main branches. Major work completed during the sprint included building a PR Bot, improving the CI pipeline by adding manual workflow execution and code coverage artifacts, and creating a structured GitHub bug report issue template to improve traceability. The main blocker encountered was related to SonarCloud configuration and branch analysis limitations, but the team still closed nearly all planned work successfully.
+During Sprint 5, the team planned  story points and completed 104 story points. The sprint focused mainly on finishing User Stories 3.2 to 3.6, while the acceptance testing for User Story 3.6 was pushed to Sprint 5. In addition to feature implementation, the team resolved two bugs, including a critical Sonar/CI pipeline issue that affected analysis on non-main branches. Major work completed during the sprint included building a PR Bot, improving the CI pipeline by adding manual workflow execution and code coverage artifacts, and creating a structured GitHub bug report issue template to improve traceability. The main blocker encountered was related to SonarCloud configuration and branch analysis limitations, but the team still closed nearly all planned work successfully.
 
 
 ## Major tasks completed
@@ -24,12 +24,11 @@ Fixed SonarCloud PR / branch analysis workflow
 
 | User Story | Story Points | Status |
 |---|---:|---|
-| US3.2 | 22 | DONE |
-| US3.3 | 30 | DONE |
-| US3.4 | 11 | DONE |
-| US3.5 | 16 | DONE |
-| US3.6 | 20 | DONE |
-| **Total** | **99** | **DONE** |
+| US4.1 | 13 | DONE |
+| US4.2 | 7 | DONE |
+| US5.1 | 8 | DONE |
+| US5.2 | 6 | DONE |
+| **Total** | **34** | **DONE** |
 
 Burndown 
 
