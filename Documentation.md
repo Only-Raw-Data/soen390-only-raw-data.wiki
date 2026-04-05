@@ -1557,6 +1557,53 @@ However, two questions dragged down the average:
 
 Despite these reliability concerns, users still expressed strong willingness to recommend the app (Q8: 4.81), suggesting the **core value proposition outweighs the technical friction**. These satisfaction gaps directly inform the bug fixes and UI improvements prioritized in Section 6.5.7.
 
+#### Additional Metric: Task Friction Score
+
+While the three core metrics (success rate, time on task, and error rate) each provide valuable insights individually, a consolidated score helps compare tasks across different dimensions. We introduced a **Task Friction Score** to identify which tasks or epics require UI improvements. This score combines all three metrics into a single value from 0 (lowest friction) to 1 (highest friction).
+
+**Formula**
+
+For each task, we calculate three normalized subscores:
+
+1. **Drop Subscore** = (1 - Success Rate)  
+   Example: T3 at 86.67% success = 1 - 0.8667 = 0.1333
+
+2. **Time Subscore** = (Task Avg Time) / (Max Avg Time across all tasks)  
+   Max avg time among all tasks is T3 at 245 seconds.  
+   Example: T4 at 185s = 185 / 245 = 0.755
+
+3. **Error Subscore** = (Task Total Errors) / (Max Total Errors across all tasks)  
+   Max total errors among all tasks is T9 at 4 errors.  
+   Example: T7 at 3 errors = 3 / 4 = 0.75
+
+**Friction Score** = (Drop Subscore + Time Subscore + Error Subscore) / 3
+
+The score ranges from 0 to 1. Higher scores indicate more friction (harder tasks), while lower scores indicate smoother experiences.
+
+**Results**
+
+| Task | Drop Subscore | Time Subscore | Error Subscore | Friction Score |
+|------|---------------|---------------|----------------|----------------|
+| T1 | 0.000 | 0.057 | 0.000 | 0.019 |
+| T2 | 0.000 | 0.073 | 0.000 | 0.024 |
+| T3 | 0.133 | 1.000 | 0.250 | 0.461 |
+| T4 | 0.000 | 0.755 | 0.000 | 0.252 |
+| T5 | 0.000 | 0.114 | 0.000 | 0.038 |
+| T6 | 0.067 | 0.090 | 0.750 | 0.302 |
+| T7 | 0.200 | 0.196 | 0.750 | 0.382 |
+| T8 | 0.000 | 0.335 | 0.500 | 0.278 |
+| T9 | 0.200 | 0.114 | 1.000 | 0.438 |
+
+**Interpretation**
+
+Tasks with the lowest friction scores are T1 (0.019), T2 (0.024), and T5 (0.038). These correspond to simple exploration and shuttle directions, confirming these features are already polished.
+
+Tasks with the highest friction scores are T3 (0.461), T9 (0.438), and T7 (0.382). T3 (directions between campuses) is driven primarily by time (245s avg), T9 (POI directions) by errors (4 total), and T7 (accessible route) by both drops (20%) and errors (3 total).
+
+The friction score clearly isolates **indoor navigation (T6, T7) and POI discovery (T9)** as the highest priority for UI improvements. T4 (transport modes) scores 0.252 despite 100% success, which is entirely due to the intentional pause time (185s) required for observing polyline changes. This is an acceptable trade-off, not a usability flaw.
+
+These scores will directly guide the bug fixes and UI improvements prioritized in Section 6.5.7.
+
 ### 6.5.7 Analysis and actions
 
 [Brief paragraph summarizing the analysis approach: cross-referencing quantitative metrics (task success, time, errors) with qualitative insights from PostHog session recordings and survey responses. Explain how findings are prioritized based on severity (task failure, high time/error rates) and frequency (issues affecting multiple participants).]
