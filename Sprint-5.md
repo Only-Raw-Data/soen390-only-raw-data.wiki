@@ -1,4 +1,4 @@
-## Date : March 8
+## Date : March 8 - March 21st
 ## Sprint goal
 The goal of Sprint 5 was to complete the implementation of User Stories 4.1 to 5.2 while working more directly in usability testing to find bugs in the ui. Additionally this sprint was dedicated to major refractoring for path aliases in the importing system to keep the code more generalize.
 ## Sprint Summary
