@@ -1748,8 +1748,19 @@ Sprint 5 refactoring focused on addressing SonarQube issues by improving code re
 - Refactoring types are based on recognized **refactoring catalogs**  
 - All changes were reviewed through the team’s **code review process**
 
-
 ---
+
+## Sprint 6 Refactorings
+
+| Refactoring Type | Link / PR |
+| :--- | :--- |
+| Reduce Cognitive Complexity | [PR #348 (Change 1)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98d) |
+| Improve Test Readability & Structure | [PR #348 (Change 2)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-5c68092ce117d21cc3e9c37ea414625c16ccc0cd87102969a6551fef23734791) |
+
+### Explanation
+
+Sprint 6 refactoring focused on addressing SonarQube issues by improving test readability, and reducing cognitive complexity. The overall number of issues for this sprint was greatly reduced to the refactoring done in Sprint 5. However, some maintainability issues appeared where duplicated logic was extracted into methods to be reused in a specific component.
+
 
 ---
 
