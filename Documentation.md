@@ -1394,8 +1394,6 @@ PostHog collapsed dashboard preview
 
 #### Participant Summary
 
-#### Participant Summary
-
 A total of 15 participants were recruited from Concordia University's student population. The characteristics of the participants were: age range of 18-30 years old, mixed gender (male/female/other), varying levels of technical comfort (some tech-savvy, some not), both new and returning students with different amounts of time spent at Concordia, representation from different faculties and programs, and a mix of iPhone and Android users. None of the participants had prior experience with the Campus Guide app, ensuring that our metrics reflect first-time user behavior. The 15 tests were staggered over several days rather than conducted simultaneously. This allowed us to observe critical bugs early (e.g., crashes or broken features) and deploy hotfixes before later participants tested, improving their experience. As a result, early and late participants faced slightly different app versions, introducing a small disparity in results. However, this staggered approach did not compromise overall accuracy and actually helped validate that our fixes resolved real issues without breaking existing functionality.
 
 #### PostHog Limitations
@@ -1441,6 +1439,25 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 #### Error Rate
 
 **Summary**
+
+| User | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 |
+|------|----|----|----|----|----|----|----|----|----|
+| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 6 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 8 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 11 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 13 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
+| 15 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| **Total** | **0** | **0** | **1** | **0** | **0** | **3** | **3** | **2** | **4** |
 
 <img width="1653" alt="errors_graph" src="https://github.com/user-attachments/assets/ab0710c1-4764-4688-96e1-2a368d79b51a" />
 
