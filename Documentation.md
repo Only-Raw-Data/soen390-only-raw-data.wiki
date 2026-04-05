@@ -1340,7 +1340,8 @@ These shortcomings made it clear that our initial testing approach needed refine
 
 Building on the lessons learned from our pilot test, where a single participant with prior knowledge of the project did not provide meaningful usability data, we revised our recruitment strategy to ensure a representative and sufficiently sized participant pool for full-scale testing. Each team member is responsible for recruiting at least one participant and at most two, targeting a total of 10 to 15 participants. Recruitment is conducted through direct outreach via Discord, WhatsApp, and in-person conversations within Concordia's campus community. Participants are drawn from the target user population defined in Section 6.5.3: Concordia University students across different programs, years of study, and levels of familiarity with the campus. This distributed approach ensures diversity in technical comfort, device type, and campus experience while maintaining a manageable recruitment workload for the team. We also make use of **Google Calendar** as a supplementary tool to schedule test runs, which allows us to organize the process and accommodate the participants while ensuring optimal availability matches.
 
-**SCREENSHOT**
+<img width="489" height="671" alt="image" src="https://github.com/user-attachments/assets/290b855a-4701-4fdf-926e-a30eab7ab85d" />
+Usability testing schedule on March 31st (3 tests appointed for 15 minutes each)
 
 #### Test Environment
 
@@ -1386,11 +1387,83 @@ Post-test analysis involves synthesizing data from PostHog's dashboard. Quantita
 
 ### 6.5.6 Test results
 
-_*To be completed in Release #3_
+#### Participant Summary
+
+#### Participant Summary
+
+A total of 15 participants were recruited from Concordia University's student population. The characteristics of the participants were: age range of 18-30 years old, mixed gender (male/female/other), varying levels of technical comfort (some tech-savvy, some not), both new and returning students with different amounts of time spent at Concordia, representation from different faculties and programs, and a mix of iPhone and Android users. None of the participants had prior experience with the Campus Guide app, ensuring that our metrics reflect first-time user behavior. The 15 tests were staggered over several days rather than conducted simultaneously. This allowed us to observe critical bugs early (e.g., crashes or broken features) and deploy hotfixes before later participants tested, improving their experience. As a result, early and late participants faced slightly different app versions, introducing a small disparity in results. However, this staggered approach did not compromise overall accuracy and actually helped validate that our fixes resolved real issues without breaking existing functionality.
+
+#### PostHog Limitations
+
+PostHog performed exceptionally well, providing precise automated metrics including time per step within a single task (granular breakdown of each interaction), task drop rates with exact identification of which step users abandoned, repeated action counts (serving as error indicators), full session recordings with click tracking, and user-specific data showing exactly which tasks each participant dropped and at what timestamp. The only limitation encountered was that task completion events failed to register for approximately 2-3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we were able to recover this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a self-correcting mechanism for its own event tracking gaps, making the limitation minor and fully recoverable.
+
+#### Task Success Rate
+
+| Task | # Participants Completed (1) | # Participants Dropped (0) | Success Rate (%) |
+|------|------------------------------|----------------------------|------------------|
+| T1 - Toggle between SGW and Loyola campuses | 15 | 0 | 100% |
+| T2 - Tap on a building and read its information | 15 | 0 | 100% |
+| T3 - Get directions between two buildings on different campuses | 13 | 2 | 86.67% |
+| T4 - Toggle between walking, driving, and public transit modes | 15 | 0 | 100% |
+| T5 - Generate directions using Concordia shuttle service | 15 | 0 | 100% |
+| T6 - Enter a building and find shortest route to a specific room | 14 | 1 | 93.33% |
+| T7 - Find accessible route to a classroom on an upper floor | 12 | 3 | 80% |
+| T8 - Connect Google Calendar and view class location | 15 | 0 | 100% |
+| T9 - Find nearby POI and generate directions | 12 | 3 | 80% |
+
+**Highlights**  
+- T9 picture (drop rate -> bug fix)
+- T4 picture (100% success)
+
+**Interpretation**  
+[Analysis of what the success rate data reveals about app effectiveness. Identify systemic issues (e.g., poor affordance for indoor navigation) and highlight features that naturally align with user expectations.]
+
+#### Time on Task
+
+**Metric Summary**  
+[Placeholder for a graph or image showing average, minimum, and maximum completion times per task (e.g., box plot or bar chart with error bars).]
+
+**Performance by Task**  
+[Discuss tasks that were completed quickly (e.g., T1 toggle campus, T2 read building info) and tasks that took unusually long (e.g., T5 shuttle directions, T6 indoor room routing). Correlate long times with potential confusion or navigation inefficiencies observed in session recordings.]
+
+**Interpretation**  
+[Interpret time-on-task data in relation to task complexity and user expectations. Differentiate between acceptable longer times (complex tasks) and problematic delays caused by poor UI/UX. Identify specific bottlenecks where users hesitated or backtracked.]
+
+#### Error Rate
+
+**Metric Summary**  
+[Placeholder for a graph or image showing average number of errors (mis-clicks, wrong turns, incorrect screens) per task across all participants.]
+
+**Performance by Task**  
+[Highlight tasks with high error rates (e.g., T8 Google Calendar auth flow, T6 indoor floor switching). Describe common error types observed in session recordings (e.g., tapping non-interactive elements, misinterpreting icons, navigating to wrong sections).]
+
+**Interpretation**  
+[Analyze error patterns to identify friction points in the interface. Discuss whether errors were recoverable or caused task abandonment. Relate error frequency to specific design elements (button placement, labeling, feedback mechanisms).]
+
+#### User Satisfaction
+
+**Metric Summary**  
+[Placeholder for a graph or image showing average satisfaction scores per survey question (5-point scale for ease of use, map responsiveness, clarity, navigation intuitiveness, reliability, and willingness to recommend).]
+
+**Performance by Task**  
+[Correlate satisfaction scores with task performance. For example, tasks with low success rates or high errors likely correspond to low satisfaction on questions like “I knew where to tap without guessing.” Highlight any divergence between objective metrics and subjective ratings (e.g., high success but low satisfaction due to sluggish response).]
+
+**Interpretation**  
+[Summarize overall user sentiment. Identify the most and least satisfying aspects of the app based on survey responses. Discuss whether satisfaction aligns with the team’s expectations and which areas need prioritization to improve user experience.]
+
+#### Additional Metrics of Interest
 
 ### 6.5.7 Analysis and actions
 
-_*To be completed in Release #3_
+[Brief paragraph summarizing the analysis approach: cross-referencing quantitative metrics (task success, time, errors) with qualitative insights from PostHog session recordings and survey responses. Explain how findings are prioritized based on severity (task failure, high time/error rates) and frequency (issues affecting multiple participants).]
+
+#### Bug fixes
+
+[List of identified bugs with severity and reproduction steps. Examples: T8 Google Calendar OAuth failure on Android devices, T5 shuttle directions not rendering polyline for some users, T6 indoor room search returning wrong floor numbers. For each bug, note whether it caused task failure and assign a fix priority (high/medium/low).]
+
+#### UI improvements
+
+[List of usability-driven interface changes not strictly bugs. Examples: relocating the campus toggle for better discoverability, adding clearer labels for indoor floor selection, simplifying the Google Calendar connection flow, providing feedback when a task is completed, or redesigning the directions screen to reduce mode-switching confusion. Include low-fidelity sketches or references to specific session recording timestamps where users struggled.]
 
 # 7. Defect Tracking Report
 
