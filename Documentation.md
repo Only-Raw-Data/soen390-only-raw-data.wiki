@@ -1388,15 +1388,32 @@ PostHog collapsed dashboard preview
 
 ### 6.5.6 Test results
 
-The following subsections present the data collected from full-scale usability testing using images, graphs, tables, summaries, and hypotheses drawn from session recording observations. Specific bug fixes and UI improvements derived from this analysis are detailed in Section 6.5.7.
+The following subsections present the data collected from full-scale usability testing using images, graphs, tables, summaries, and hypotheses drawn from session recording observations. **Specific bug fixes and UI improvements** derived from this analysis are detailed in Section 6.5.7.
 
 #### Participant Summary
 
-A total of 15 participants were recruited from Concordia University's student population. The characteristics of the participants were: age range of 18-30 years old, mixed gender (male/female/other), varying levels of technical comfort (some tech-savvy, some not), both new and returning students with different amounts of time spent at Concordia, representation from different faculties and programs, and a mix of iPhone and Android users. None of the participants had prior experience with the Campus Guide app, ensuring that our metrics reflect first-time user behavior. The 15 tests were staggered over several days rather than conducted simultaneously. This allowed us to observe critical bugs early (e.g., crashes or broken features) and deploy hotfixes before later participants tested, improving their experience. As a result, early and late participants faced slightly different app versions, introducing a small disparity in results. However, this staggered approach did not compromise overall accuracy and actually helped validate that our fixes resolved real issues without breaking existing functionality.
+A total of 15 participants were recruited from Concordia University's student population. The characteristics of the participants were:
+- **Age range:** 18-30 years old
+- **Gender:** Mixed (male/female/other)
+- **Technical comfort:** Varying levels (some tech-savvy, some not)
+- **Time at Concordia:** Both new and returning students
+- **Program:** Different faculties and programs
+- **Phone type:** Mix of iPhone and Android users
+
+None of the participants had prior experience with the Campus Guide app, ensuring that our metrics reflect first-time user behavior.
+
+The 15 tests were **staggered over several days** rather than conducted simultaneously. This allowed us to observe critical bugs early (e.g., crashes or broken features) and deploy hotfixes before later participants tested, improving their experience. As a result, early and late participants faced slightly different app versions, introducing a small disparity in results. However, this staggered approach did not compromise overall accuracy and helped validate that our fixes resolved real issues without breaking existing functionality.
 
 #### PostHog Limitations
 
-PostHog performed exceptionally well, providing precise automated metrics including time per step within a single task (granular breakdown of each interaction), task drop rates with exact identification of which step users abandoned, repeated action counts (serving as error indicators), full session recordings with click tracking, and user-specific data showing exactly which tasks each participant dropped and at what timestamp. The only limitation encountered was that task completion events failed to register for 3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we were able to recover this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a self-correcting mechanism for its own event tracking gaps, making the limitation minor and fully recoverable.
+PostHog performed well, providing precise automated metrics including:
+- Time per step within a single task (granular breakdown of each interaction)
+- Task drop rates with exact identification of which step users abandoned
+- Repeated action counts (serving as error indicators)
+- Full session recordings with click tracking
+- User-specific data showing exactly which tasks each participant dropped and at what timestamp
+
+**The only limitation** was that task completion events failed to register for 3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we recovered this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a **self-correcting mechanism** for its own event tracking gaps, making the limitation minor and fully recoverable.
 
 #### Task Success Rate
 
@@ -1414,19 +1431,25 @@ The table below shows completion and dropout counts for all nine tasks, with suc
 | T8 - Connect Google Calendar and view class location | 15 | 0 | 100% |
 | T9 - Find nearby POI and generate directions | 12 | 3 | 80% |
 
-**Highlights**  
+**Highlights**
 
 <img width="844" alt="image" src="https://github.com/user-attachments/assets/7fbf0528-d384-4c28-bc70-1255aead030d" />
 
-As shown in the funnel above, 15 users completed step 1 of T9, but only 12 (80%) completed all three steps. The 3 dropouts were caused by BUG - [UT] POIs keep requesting from API causing app to crash (iteration 6), which will be explained below. Session recordings confirmed the crash occurred during step 3 when the user tried obtaining directions, which caused the map's center to change position, and consequently re-request POIs. We fixed this bug by fetching POIs only on explicit click and not on every relocation event, all thanks to usability testing.
+As shown in the funnel above, 15 users completed step 1 of T9, but only 12 (80%) completed all three steps. The 3 dropouts were caused by **BUG - [UT] POIs keep requesting from API causing app to crash** (iteration 6). Session recordings confirmed the crash occurred during step 3 when the user tried obtaining directions, which caused the map's center to change position and consequently re-request POIs. We fixed this bug by fetching POIs only on explicit click and not on every relocation event, thanks to usability testing.
 
 <img width="845" alt="image" src="https://github.com/user-attachments/assets/ca8e1729-4854-4b49-8a71-10a3b0dd5228" />
 
-This task is an example of a successfully implemented feature, achieving 100% completion with zero drop-offs. The average completion time of 185 seconds is justified by the nature of the task, which requires users to pause after each toggle and observe the polyline and estimated time change before proceeding to the next mode.
+This task is an **example of a successfully implemented feature**, achieving 100% completion with zero drop-offs. The average completion time of 185 seconds is justified by the nature of the task, which requires users to pause after each toggle and observe the polyline and estimated time change before proceeding to the next mode.
 
-**Interpretation**  
+**Interpretation**
 
-Most tasks were completed by the vast majority of users, with 6 out of 9 tasks achieving 100% success. T1, T2, T4, T5, and T8 all saw perfect completion rates, indicating core navigation and information retrieval features are intuitive and functional. T6 (93.33%) had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number. T3 (86.67%) had two dropouts where users struggled to manually select start and destination on different campuses. T7 and T9 had the lowest success rates at 80%. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the floor selector. For T9, dropouts were caused by a known API crash bug. Coupling the completion rates with recordings helped derive those early conclusions, but the results will be further analyzed in Section 6.5.7.
+Most tasks were completed by the vast majority of users, with **6 out of 9 tasks achieving 100% success**. T1, T2, T4, T5, and T8 all saw perfect completion rates, indicating core navigation and information retrieval features are intuitive and functional.
+
+- **T6 (93.33%)** had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number.
+- **T3 (86.67%)** had two dropouts where users struggled to manually select start and destination on different campuses.
+- **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the floor selector. For T9, dropouts were caused by a known API crash bug.
+
+Coupling the completion rates with recordings helped derive these early conclusions. Further analysis is provided in Section 6.5.7.
 
 #### Time on Task
 
@@ -1436,15 +1459,24 @@ The bar chart displays minimum, maximum, and average completion times per task i
 
 <img width="1653" alt="time_graph" src="https://github.com/user-attachments/assets/8d3b7fa9-2f23-4c7b-bab1-b31cc80ddb1c" />
 
-**Interpretation**  
+**Interpretation**
 
-The time data generally aligns with task complexity and success rates. T1 (campus toggle) and T2 (building info) had moderate times (avg 14s and 18s) due to Expo Go map tile loading delays, despite being simple tasks with 100% success. T3 (directions between campuses) had the highest avg time (245s) and wide range (180-320s), reflecting the complexity of selecting start and destination on different campuses plus API wait times; this aligns with its 86.67% success rate. T4 (transport modes) averaged 185s, justified by users pausing after each toggle to observe polyline changes. T8 (Google Calendar) averaged 82s (max 130s) due to auth flow overhead, yet achieved 100% completion. T7 (accessible route) averaged 48s (max 75s) with 80% success, suggesting the three dropouts occurred within typical time ranges rather than from extreme delays. T5 (shuttle), T6 (indoor routing), and T9 (POI directions) all averaged between 22-28s with max times under 45s, indicating that where dropouts occurred (T6 at 93.33%, T9 at 80%), they were not caused by time-related frustration. Specific time-related issues that warrant bug fixes or UI improvements will be addressed in Section 6.5.7.
+The time data generally aligns with task complexity and success rates.
+
+- **T1 (campus toggle)** and **T2 (building info)** had moderate times (avg 14s and 18s) due to Expo Go map tile loading delays, despite being simple tasks with 100% success.
+- **T3 (directions between campuses)** had the highest average time (245s) and wide range (180-320s), reflecting the complexity of selecting start and destination on different campuses plus API wait times. This aligns with its 86.67% success rate.
+- **T4 (transport modes)** averaged 185s, justified by users pausing after each toggle to observe polyline changes.
+- **T8 (Google Calendar)** averaged 82s (max 130s) due to authentication flow overhead, yet achieved 100% completion.
+- **T7 (accessible route)** averaged 48s (max 75s) with 80% success, suggesting the three dropouts occurred within typical time ranges rather than from extreme delays.
+- **T5 (shuttle), T6 (indoor routing), and T9 (POI directions)** all averaged between 22 and 28 seconds with maximum times under 45s, indicating that dropouts (T6 at 93.33%, T9 at 80%) were not caused by time-related frustration.
+
+Specific time-related issues that warrant bug fixes or UI improvements are addressed in Section 6.5.7.
 
 #### Error Rate
 
 **Summary**
 
-The table below shows error distribution across all 15 users and 9 tasks. Errors are defined as misclicks (tapping non-interactive elements or wrong buttons), wrong turns (navigating to incorrect screens), and repeated failed actions that did not advance task progress. Errors were recorded primarily through manual review of PostHog session recordings, with each misclick or incorrect navigation logged per user per task.
+The table below shows error distribution across all 15 users and 9 tasks. **Errors are defined as** misclicks (tapping non-interactive elements or wrong buttons), wrong turns (navigating to incorrect screens), and repeated failed actions that did not advance task progress. Errors were recorded primarily through manual review of PostHog session recordings, with each misclick or incorrect navigation logged per user per task.
 
 | User | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 |
 |------|----|----|----|----|----|----|----|----|----|
@@ -1467,25 +1499,30 @@ The table below shows error distribution across all 15 users and 9 tasks. Errors
 
 <img width="1653" alt="errors_graph" src="https://github.com/user-attachments/assets/ab0710c1-4764-4688-96e1-2a368d79b51a" />
 
-As shown in the graph above, errors increase as we progress through epics and task complexity. Simple exploration tasks (T1-T5) produced nearly zero errors, while later tasks involving indoor navigation (T6-T7), authentication (T8), and POIs (T9) account for all 13 total errors.
+As shown in the graph above, **errors increase as we progress through epics and task complexity**. Simple exploration tasks (T1-T5) produced nearly zero errors, while later tasks involving indoor navigation (T6-T7), authentication (T8), and POIs (T9) account for all 13 total errors.
 
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/ad30683f-6cbe-4fa8-9563-84b34930078c" />
 
-This view of repeated actions is encouraging: the top-triggered events are exactly what we would expect users to repeat naturally—campus toggling (26 times) and transport mode switching (37 times)—rather than error-driven repeats. This suggests the app's core interactive elements are being used as intended.
+This view of repeated actions is **encouraging**. The top-triggered events are exactly what we would expect users to repeat naturally: campus toggling (26 times) and transport mode switching (37 times), rather than error-driven repeats. This suggests the app's core interactive elements are being used as intended.
 
-**Highlights**  
+**Highlights**
 
-Two tasks present an interesting contrast between success rate and error count. T3 (directions between campuses) had only 1 total error but an 86.67% success rate, meaning the two dropouts failed without making repeated mistakes—they likely abandoned early when confused by the start/destination selector. Conversely, T9 (POI directions) had the highest error count (4) and an 80% success rate, indicating users struggled persistently (misclicking POI pins, triggering the API crash bug) but many still managed to complete the task. This suggests T9 has high friction but recoverable errors, while T3's errors are more fatal.
+Two tasks present an interesting contrast between success rate and error count.
 
-**Interpretation**  
+- **T3 (directions between campuses)** had only 1 total error but an 86.67% success rate. The two dropouts failed without making repeated mistakes; they likely abandoned early when confused by the start and destination selector.
+- **T9 (POI directions)** had the highest error count (4) and an 80% success rate. Users struggled persistently (misclicking POI pins, triggering the API crash bug) but many still completed the task.
 
-Error data confirms that simpler, well-defined tasks (T1, T2, T4, T5) produce zero errors, while tasks requiring discovery or multi-step workflows (T6-T9) account for all errors. The total of 13 errors across 15 users is relatively low, indicating the app is generally intuitive. However, the concentration of errors in indoor navigation and POI features points directly to where UI improvements are needed. Specific fixes will be detailed in Section 6.5.7.
+This suggests **T9 has high friction but recoverable errors**, while **T3's errors are more fatal**.
+
+**Interpretation**
+
+Error data confirms that simpler, well-defined tasks (T1, T2, T4, T5) produce zero errors, while tasks requiring discovery or multi-step workflows (T6-T9) account for all errors. The total of 13 errors across 15 users is relatively low, indicating the app is generally intuitive. However, the concentration of errors in indoor navigation and POI features points directly to **where UI improvements are needed**. Specific fixes are detailed in Section 6.5.7.
 
 #### User Satisfaction
 
 **Summary**
 
-A post-test survey was administered to all participants, yielding 16 responses from 15 test users (the extra response came from the pilot test user, who tested PostHog's survey feature for us with his prior knowledge of our app). The survey used a 5-point scale (1 = Disagree, 5 = Strongly). Results per question are as follows.
+A post-test survey was administered to all participants, yielding **16 responses from 15 test users** (the extra response came from the pilot test user, who tested PostHog's survey feature with prior knowledge of the app). The survey used a 5-point scale (1 = Disagree, 5 = Strongly Agree).
 
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
@@ -1505,9 +1542,20 @@ A post-test survey was administered to all participants, yielding 16 responses f
 
 **Overall Average Satisfaction Score: 4.50 / 5**
 
-**Interpretation**  
+**Interpretation**
 
-Overall user satisfaction was high, with an average score of 4.50 out of 5. The app excelled in clarity of building information (Q3: 4.81), willingness to recommend (Q8: 4.81), and perceived usefulness during a student's first week (Q6: 4.81). Map responsiveness (Q2: 4.75) and ease of finding information (Q1: 4.69) also scored strongly. However, two questions dragged down the average. Q4 (knew where to tap without guessing) scored 4.19, with 3 users responding neutrally, reflecting the discoverability issues observed in T3 (campus-to-campus directions) and T7 (accessible route toggle). The biggest concern is Q7 (app reliability), which scored only 3.25—the lowest by a wide margin. 9 users responded neutrally and 2 disagreed, which aligns with the crashes experienced during T9 (POI API loop) and the general Expo Go sluggishness noted in session recordings. Despite these reliability concerns, users still expressed strong willingness to recommend the app (Q8: 4.81), suggesting the core value proposition outweighs the technical friction. These satisfaction gaps directly inform the bug fixes and UI improvements prioritized in Section 6.5.7.
+Overall user satisfaction was high, with an average score of **4.50 out of 5**. The app excelled in:
+- Clarity of building information (Q3: 4.81)
+- Willingness to recommend (Q8: 4.81)
+- Perceived usefulness during a student's first week (Q6: 4.81)
+
+Map responsiveness (Q2: 4.75) and ease of finding information (Q1: 4.69) also scored strongly.
+
+However, two questions dragged down the average:
+- **Q4 (knew where to tap without guessing)** scored 4.19, with 3 users responding neutrally. This reflects the discoverability issues observed in T3 (campus-to-campus directions) and T7 (accessible route toggle).
+- **Q7 (app reliability)** scored **3.25**, the lowest by a wide margin. Nine users responded neutrally and two disagreed. This aligns with the crashes experienced during T9 (POI API loop) and the general Expo Go sluggishness noted in session recordings.
+
+Despite these reliability concerns, users still expressed strong willingness to recommend the app (Q8: 4.81), suggesting the **core value proposition outweighs the technical friction**. These satisfaction gaps directly inform the bug fixes and UI improvements prioritized in Section 6.5.7.
 
 ### 6.5.7 Analysis and actions
 
