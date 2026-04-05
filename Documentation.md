@@ -806,11 +806,11 @@ line, branch, and function coverage trends across the codebase.
 <img width="1296" height="427" alt="Screenshot 2026-03-08 at 9 14 19 PM" src="https://github.com/user-attachments/assets/fa250d17-fef7-435e-bad6-13afed197394" />
 
 Release 3:
-<img width="1900" height="743" alt="image" src="https://github.com/user-attachments/assets/20e44ab5-031f-423b-a855-415b641da7f0" />
-<img width="1900" height="743" alt="image" src="https://github.com/user-attachments/assets/bb68bc2f-4b0d-4345-98c1-44e14cfd4680" />
-<img width="1900" height="743" alt="image" src="https://github.com/user-attachments/assets/a5eb602d-1475-4dab-880a-987d922eb1f1" />
-<img width="1900" height="743" alt="image" src="https://github.com/user-attachments/assets/b78045e7-9d95-4130-bbb7-084547a530f3" />
-<img width="1900" height="743" alt="image" src="https://github.com/user-attachments/assets/55f368ed-2ae6-49f0-9884-3b968ad19e40" />
+<img width="1296" height="427" alt="image" src="https://github.com/user-attachments/assets/20e44ab5-031f-423b-a855-415b641da7f0" />
+<img width="1296" height="427" alt="image" src="https://github.com/user-attachments/assets/bb68bc2f-4b0d-4345-98c1-44e14cfd4680" />
+<img width="1296" height="427" alt="image" src="https://github.com/user-attachments/assets/a5eb602d-1475-4dab-880a-987d922eb1f1" />
+<img width="1296" height="427" alt="image" src="https://github.com/user-attachments/assets/b78045e7-9d95-4130-bbb7-084547a530f3" />
+<img width="1296" height="427" alt="image" src="https://github.com/user-attachments/assets/55f368ed-2ae6-49f0-9884-3b968ad19e40" />
 
 
 
