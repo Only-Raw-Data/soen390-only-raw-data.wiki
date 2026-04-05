@@ -1527,7 +1527,7 @@ A post-test survey was administered to all participants, yielding **16 responses
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/a1aa1632-7c65-4795-9454-f5ab674c6bd4" />
-<img width="1682" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
 
 | Question | Avg Score |
 |----------|-----------|
