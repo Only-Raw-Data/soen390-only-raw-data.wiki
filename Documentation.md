@@ -1394,7 +1394,7 @@ A total of 15 participants were recruited from Concordia University's student po
 
 #### PostHog Limitations
 
-PostHog performed exceptionally well, providing precise automated metrics including time per step within a single task (granular breakdown of each interaction), task drop rates with exact identification of which step users abandoned, repeated action counts (serving as error indicators), full session recordings with click tracking, and user-specific data showing exactly which tasks each participant dropped and at what timestamp. The only limitation encountered was that task completion events failed to register for approximately 2-3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we were able to recover this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a self-correcting mechanism for its own event tracking gaps, making the limitation minor and fully recoverable.
+PostHog performed exceptionally well, providing precise automated metrics including time per step within a single task (granular breakdown of each interaction), task drop rates with exact identification of which step users abandoned, repeated action counts (serving as error indicators), full session recordings with click tracking, and user-specific data showing exactly which tasks each participant dropped and at what timestamp. The only limitation encountered was that task completion events failed to register for 3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we were able to recover this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a self-correcting mechanism for its own event tracking gaps, making the limitation minor and fully recoverable.
 
 #### Task Success Rate
 
@@ -1414,14 +1414,15 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 <img width="844" alt="image" src="https://github.com/user-attachments/assets/7fbf0528-d384-4c28-bc70-1255aead030d" />
 
-- discuss T9
+As shown in the funnel above, 15 users completed step 1 of T9, but only 12 (80%) completed all three steps. The 3 dropouts were caused by BUG - [UT] POIs keep requesting from API causing app to crash (iteration 6), which will be explained below. Session recordings confirmed the crash occurred during step 3 when the user tried obtaining directions, which caused the map's center to change position, and consequently re-request POIs. We fixed this bug by fetching POIs only on explicit click and not on every relocation event, all thanks to usability testing.
 
 <img width="845" alt="image" src="https://github.com/user-attachments/assets/ca8e1729-4854-4b49-8a71-10a3b0dd5228" />
 
-- discuss T4
+This task is an example of a successfully implemented feature, achieving 100% completion with zero drop-offs. The average completion time of 185 seconds is justified by the nature of the task, which requires users to pause after each toggle and observe the polyline and estimated time change before proceeding to the next mode.
 
 **Interpretation**  
-[Analysis of what the success rate data reveals about app effectiveness. Identify systemic issues (e.g., poor affordance for indoor navigation) and highlight features that naturally align with user expectations.]
+
+Most tasks were completed by the vast majority of users, with 6 out of 9 tasks achieving 100% success. T1, T2, T4, T5, and T8 all saw perfect completion rates, indicating core navigation and information retrieval features are intuitive and functional. T6 (93.33%) had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number. T3 (86.67%) had two dropouts where users struggled to manually select start and destination on different campuses. T7 and T9 had the lowest success rates at 80%. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the floor selector. For T9, dropouts were caused by a known API crash bug. Coupling the completion rates with recordings helped derive those early conclusions, but the results will be further analyzed in Section 6.5.7.
 
 #### Time on Task
 
