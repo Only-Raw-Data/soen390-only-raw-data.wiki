@@ -1413,7 +1413,7 @@ PostHog performed well, providing precise automated metrics including:
 - Full session recordings with click tracking
 - User-specific data showing exactly which tasks each participant dropped and at what timestamp
 
-**The only limitation** was that task completion events failed to register for 3 users on certain tasks due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we recovered this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a **self-correcting mechanism** for its own event tracking gaps, making the limitation minor and fully recoverable.
+**The only limitation** was that task completion events failed to register for 3 users accross certain tasks due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we recovered this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a **self-correcting mechanism** for its own event tracking gaps, making the limitation minor and fully recoverable.
 
 #### Task Success Rate
 
@@ -1447,9 +1447,9 @@ Most tasks were completed by the vast majority of users, with **6 out of 9 tasks
 
 - **T6 (93.33%)** had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number.
 - **T3 (86.67%)** had two dropouts where users struggled to manually select start and destination on different campuses.
-- **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the ui. For T9, dropouts were caused by a known API crash bug.
+- **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the UI. For T9, dropouts were caused by a known API crash bug.
 
-Coupling the completion rates with recordings helped derive these early conclusions. Further analysis is provided in Section 6.5.7.
+Coupling the completion rates with recordings helped derive these early conclusions. A consolidated friction score that uses the success rate metric is presented later in the results section. Further development is provided in Section 6.5.7.
 
 #### Time on Task
 
@@ -1512,7 +1512,7 @@ Two tasks present an interesting contrast between success rate and error count.
 - **T3 (directions between campuses)** had only 1 total error but an 86.67% success rate. The two dropouts failed without making repeated mistakes; they likely abandoned early when confused by the start and destination selector.
 - **T9 (POI directions)** had the highest error count (4) and an 80% success rate. Users struggled persistently (misclicking POI pins, triggering the API crash bug) but many still completed the task.
 
-This suggests **T9 has high friction but recoverable errors**, while **T3's errors are more fatal**.
+This suggests **T9 has high friction but recoverable errors**, while **T3's errors are more critical**.
 
 **Interpretation**
 
@@ -1525,9 +1525,20 @@ Error data confirms that simpler, well-defined tasks (T1, T2, T4, T5) produce ze
 A post-test survey was administered to all participants, yielding **16 responses from 15 test users** (the extra response came from the pilot test user, who tested PostHog's survey feature with prior knowledge of the app). The survey used a 5-point scale (1 = Disagree, 5 = Strongly Agree).
 
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
+
+Questions 1-2
+
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
+
+Questions 3-4
+
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/a1aa1632-7c65-4795-9454-f5ab674c6bd4" />
+
+Questions 5-6
+
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
+
+Questions 7-8
 
 | Question | Avg Score |
 |----------|-----------|
@@ -1606,11 +1617,19 @@ These scores will directly guide the bug fixes and UI improvements prioritized i
 
 ### 6.5.7 Analysis and actions
 
-[Brief paragraph summarizing the analysis approach: cross-referencing quantitative metrics (task success, time, errors) with qualitative insights from PostHog session recordings and survey responses. Explain how findings are prioritized based on severity (task failure, high time/error rates) and frequency (issues affecting multiple participants).]
+Section 6.5.6 presented quantitative and qualitative data from 15 participants across nine tasks. The core metrics were task success rates (80% to 100%), time on task (14s to 245s average), error counts (13 total errors across all users), and user satisfaction (4.50/5 overall). We also calculated a Task Friction Score that combines drop rates, time, and errors into a single scale from 0 to 1. This score highlighted indoor navigation (T6, T7) and POI discovery (T9) as the highest friction areas, even though most tasks had success rates above 86%.
+
+Session recordings added context that numbers alone could not provide. Watching users tap the wrong elements, backtrack through screens, or pause for several seconds showed us exactly where the interface became unclear. For example, T7 had an 80% success rate and an average time of 48 seconds, but recordings revealed that multiple users struggled with the floor selector and could not find the accessible route. The metrics told us something was wrong; the recordings told us what.
+
+From this analysis, we separated our findings into two categories:
+
+- **Bug fixes** come first. These are functional failures that block task completion, such as the POI API crash loop in T9. Fixing these ensures the app works before we refine the interface.
+
+- **UI improvements** address friction where the app technically works but causes confusion, errors, or delays. These changes rely on the results from the previous section, but are heavily informed by session recordings, which showed exactly where users clicked, what they expected to happen, and when they gave up.
+
+The following subsections list each bug fix and UI improvement with reproduction steps (BUG), and before/after screenshots (UI). Prioritization depends on how many users were affected and whether the issue caused task failure or just frustration.
 
 #### Bug fixes
-
-[List of identified bugs with severity and reproduction steps. Examples: T8 Google Calendar OAuth failure on Android devices, T5 shuttle directions not rendering polyline for some users, T6 indoor room search returning wrong floor numbers. For each bug, note whether it caused task failure and assign a fix priority (high/medium/low).]
 
 #### UI improvements
 
