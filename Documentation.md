@@ -824,6 +824,12 @@ The detailed coverage report showing line coverage, statement coverage, function
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/f95b06a1-98d2-44d6-921c-fac7f11ce91f" />
 
+Release 3: 
+<img width="827" height="825" alt="image" src="https://github.com/user-attachments/assets/06cd78a6-53e1-484f-9676-5fc2ab462bef" />
+<img width="827" height="825" alt="image" src="https://github.com/user-attachments/assets/628294ec-3c4e-4d8a-bc88-ef09c56c5371" />
+
+
+
 Coverage reports are generated automatically by Jest, capturing metrics for all business logic, navigation components, data fetching modules, and utility functions. The reports are uploaded to Codecov, allowing both the team and CI pipelines to track progress toward the coverage goal.
 
 ## 6.3 Acceptance Testing
