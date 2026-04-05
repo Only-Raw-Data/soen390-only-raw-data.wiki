@@ -1350,9 +1350,9 @@ The full-scale testing environment relies on **PostHog** as our single tool for 
 
 The team accesses all data through PostHog's centralized dashboard, where session recordings, quantitative metrics, and survey responses are available side by side. This unified approach eliminates the fragmentation we experienced in Release 2, where Lookback Participate and Google Forms required toggling between separate tools and manual data merging.
 
-<img width="1691" alt="image" src="https://github.com/user-attachments/assets/475cbc82-2a23-48f4-bee3-50db903a1d11" />
+<img width="1677" alt="image" src="https://github.com/user-attachments/assets/5055c860-69f5-4c8f-aa24-1943ec1c6800" />
 
-PostHog survey summary (trial entries will be removed)
+PostHog survey summary
 
 <img width="1795" alt="image" src="https://github.com/user-attachments/assets/0d47e175-2e93-4a43-b4a4-625b791eb7d8" />
 
@@ -1471,16 +1471,15 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 #### User Satisfaction
 
-**Metric Summary**  
-[Placeholder for a graph or image showing average satisfaction scores per survey question (5-point scale for ease of use, map responsiveness, clarity, navigation intuitiveness, reliability, and willingness to recommend).]
+**Summary**  
 
-**Performance by Task**  
-[Correlate satisfaction scores with task performance. For example, tasks with low success rates or high errors likely correspond to low satisfaction on questions like “I knew where to tap without guessing.” Highlight any divergence between objective metrics and subjective ratings (e.g., high success but low satisfaction due to sluggish response).]
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/a1aa1632-7c65-4795-9454-f5ab674c6bd4" />
+<img width="1682" height="701" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
 
 **Interpretation**  
 [Summarize overall user sentiment. Identify the most and least satisfying aspects of the app based on survey responses. Discuss whether satisfaction aligns with the team’s expectations and which areas need prioritization to improve user experience.]
-
-#### Additional Metrics of Interest
 
 ### 6.5.7 Analysis and actions
 
