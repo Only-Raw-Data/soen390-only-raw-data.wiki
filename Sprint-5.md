@@ -1,3 +1,36 @@
+## Date : March 8
+## Sprint goal
+The goal of Sprint 4 was to complete the implementation of User Stories 3.2 to 3.6 while improving development quality through better CI automation, bug management, and preparation for the next release.
+## Sprint Summary
+During Sprint 4, the team planned 106 story points and completed 104 story points. The sprint focused mainly on finishing User Stories 3.2 to 3.6, while the acceptance testing for User Story 3.6 was pushed to Sprint 5. In addition to feature implementation, the team resolved two bugs, including a critical Sonar/CI pipeline issue that affected analysis on non-main branches. Major work completed during the sprint included building a PR Bot, improving the CI pipeline by adding manual workflow execution and code coverage artifacts, and creating a structured GitHub bug report issue template to improve traceability. The main blocker encountered was related to SonarCloud configuration and branch analysis limitations, but the team still closed nearly all planned work successfully.
+
+
+## Major tasks completed
+
+Implemented PR Bot
+
+Improved CI pipeline
+
+Added manual workflow run support
+
+Added code coverage artifacts
+
+Created bug report issue template
+
+Fixed SonarCloud PR / branch analysis workflow
+
+## Sprint Stats
+
+
+| User Story | Story Points | Status |
+|---|---:|---|
+| US3.2 | 22 | DONE |
+| US3.3 | 30 | DONE |
+| US3.4 | 11 | DONE |
+| US3.5 | 16 | DONE |
+| US3.6 | 20 | DONE |
+| **Total** | **99** | **DONE** |
+
 Burndown 
 
 <img width="1284" height="724" alt="Iteration 5 - Burndown Chart" src="https://github.com/user-attachments/assets/1a239d98-f63f-40b9-a61c-1f3e848ab2d6" />
