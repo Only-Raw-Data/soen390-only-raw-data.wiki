@@ -1431,19 +1431,19 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 #### Time on Task
 
-**Metric Summary**  
-[Placeholder for a graph or image showing average, minimum, and maximum completion times per task (e.g., box plot or bar chart with error bars).]
+**Summary**  
 
-**Performance by Task**  
-[Discuss tasks that were completed quickly (e.g., T1 toggle campus, T2 read building info) and tasks that took unusually long (e.g., T5 shuttle directions, T6 indoor room routing). Correlate long times with potential confusion or navigation inefficiencies observed in session recordings.]
+<img width="1653" alt="time_graph" src="https://github.com/user-attachments/assets/8d3b7fa9-2f23-4c7b-bab1-b31cc80ddb1c" />
 
 **Interpretation**  
 [Interpret time-on-task data in relation to task complexity and user expectations. Differentiate between acceptable longer times (complex tasks) and problematic delays caused by poor UI/UX. Identify specific bottlenecks where users hesitated or backtracked.]
 
 #### Error Rate
 
-**Metric Summary**  
-[Placeholder for a graph or image showing average number of errors (mis-clicks, wrong turns, incorrect screens) per task across all participants.]
+**Summary**  
+
+<img width="787" alt="image" src="https://github.com/user-attachments/assets/ad30683f-6cbe-4fa8-9563-84b34930078c" />
+
 
 **Performance by Task**  
 [Highlight tasks with high error rates (e.g., T8 Google Calendar auth flow, T6 indoor floor switching). Describe common error types observed in session recordings (e.g., tapping non-interactive elements, misinterpreting icons, navigating to wrong sections).]
