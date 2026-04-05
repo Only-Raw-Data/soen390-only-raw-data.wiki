@@ -1559,7 +1559,7 @@ Despite these reliability concerns, users still expressed strong willingness to 
 
 #### Additional Metric: Task Friction Score
 
-While the three core metrics (success rate, time on task, and error rate) each provide valuable insights individually, a consolidated score helps compare tasks across different dimensions. We introduced a **Task Friction Score** to identify which tasks or epics require UI improvements. This score combines all three metrics into a single value from 0 (lowest friction) to 1 (highest friction).
+While the three core metrics (success rate, time on task, and error rate) each provide valuable insights individually, a consolidated score helps compare tasks across different dimensions. We introduce a **Task Friction Score** to identify which tasks or epics require UI improvements, on top of the reported bugs to fix. This score combines all three metrics into a single value from 0 (lowest friction) to 1 (highest friction).
 
 **Formula**
 
