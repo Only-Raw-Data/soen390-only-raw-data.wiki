@@ -1340,7 +1340,7 @@ These shortcomings made it clear that our initial testing approach needed refine
 
 Building on the lessons learned from our pilot test, where a single participant with prior knowledge of the project did not provide meaningful usability data, we revised our recruitment strategy to ensure a representative and sufficiently sized participant pool for full-scale testing. Each team member is responsible for recruiting at least one participant and at most two, targeting a total of 10 to 15 participants. Recruitment is conducted through direct outreach via Discord, WhatsApp, and in-person conversations within Concordia's campus community. Participants are drawn from the target user population defined in Section 6.5.3: Concordia University students across different programs, years of study, and levels of familiarity with the campus. This distributed approach ensures diversity in technical comfort, device type, and campus experience while maintaining a manageable recruitment workload for the team. We also make use of **Google Calendar** as a supplementary tool to schedule test runs, which allows us to organize the process and accommodate the participants while ensuring optimal availability matches.
 
-<img width="489" height="671" alt="image" src="https://github.com/user-attachments/assets/290b855a-4701-4fdf-926e-a30eab7ab85d" />
+<img width="489" alt="image" src="https://github.com/user-attachments/assets/290b855a-4701-4fdf-926e-a30eab7ab85d" />
 
 Team calendar on March 31st (3 tests appointed for 15 minutes each)
 
@@ -1350,11 +1350,11 @@ The full-scale testing environment relies on **PostHog** as our single tool for 
 
 The team accesses all data through PostHog's centralized dashboard, where session recordings, quantitative metrics, and survey responses are available side by side. This unified approach eliminates the fragmentation we experienced in Release 2, where Lookback Participate and Google Forms required toggling between separate tools and manual data merging.
 
-<img width="1691" height="894" alt="image" src="https://github.com/user-attachments/assets/475cbc82-2a23-48f4-bee3-50db903a1d11" />
+<img width="1691" alt="image" src="https://github.com/user-attachments/assets/475cbc82-2a23-48f4-bee3-50db903a1d11" />
 
 PostHog survey summary (trial entries will be removed)
 
-<img width="1795" height="896" alt="image" src="https://github.com/user-attachments/assets/0d47e175-2e93-4a43-b4a4-625b791eb7d8" />
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/0d47e175-2e93-4a43-b4a4-625b791eb7d8" />
 
 PostHog session replay example
 
@@ -1386,7 +1386,7 @@ After completing all tasks, participants are directed to PostHog's built-in surv
 
 Post-test analysis involves synthesizing data from PostHog's dashboard. Quantitative metrics (task success rate, time on task, and error rate) are extracted directly from PostHog's event tracking. Qualitative insights, including think-aloud commentary and observed friction points, are reviewed from PostHog's session recordings alongside the survey results. The team cross-references findings in the subsequent sections to identify patterns and fix issues: for example, a task with high success rates but unusually long completion times may indicate inefficiency that only becomes clear when examining both automated metrics and session recordings.
 
-<img width="1901" height="765" alt="image" src="https://github.com/user-attachments/assets/15386118-f511-4d2d-aef8-ec4342106658" />
+<img width="1901" alt="image" src="https://github.com/user-attachments/assets/15386118-f511-4d2d-aef8-ec4342106658" />
 
 PostHog collapsed dashboard preview
 
@@ -1418,11 +1418,11 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 **Highlights**  
 
-<img width="844" height="488" alt="image" src="https://github.com/user-attachments/assets/7fbf0528-d384-4c28-bc70-1255aead030d" />
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/7fbf0528-d384-4c28-bc70-1255aead030d" />
 
 - discuss T9
 
-<img width="845" height="482" alt="image" src="https://github.com/user-attachments/assets/ca8e1729-4854-4b49-8a71-10a3b0dd5228" />
+<img width="845" alt="image" src="https://github.com/user-attachments/assets/ca8e1729-4854-4b49-8a71-10a3b0dd5228" />
 
 - discuss T4
 
