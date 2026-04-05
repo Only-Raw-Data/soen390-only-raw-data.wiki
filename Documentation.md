@@ -1413,7 +1413,7 @@ PostHog performed well, providing precise automated metrics including:
 - Full session recordings with click tracking
 - User-specific data showing exactly which tasks each participant dropped and at what timestamp
 
-**The only limitation** was that task completion events failed to register for 3 users due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we recovered this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a **self-correcting mechanism** for its own event tracking gaps, making the limitation minor and fully recoverable.
+**The only limitation** was that task completion events failed to register for 3 users on certain tasks due to intermittent network or SDK event flushing delays. However, because PostHog includes its own session recording feature, we recovered this lost data by manually reviewing the affected users' recordings and determining task completion status retroactively. In essence, PostHog's session recordings served as a **self-correcting mechanism** for its own event tracking gaps, making the limitation minor and fully recoverable.
 
 #### Task Success Rate
 
