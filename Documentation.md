@@ -1440,10 +1440,11 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 #### Error Rate
 
-**Summary**  
+**Summary**
+
+<img width="1653" alt="errors_graph" src="https://github.com/user-attachments/assets/ab0710c1-4764-4688-96e1-2a368d79b51a" />
 
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/ad30683f-6cbe-4fa8-9563-84b34930078c" />
-
 
 **Performance by Task**  
 [Highlight tasks with high error rates (e.g., T8 Google Calendar auth flow, T6 indoor floor switching). Describe common error types observed in session recordings (e.g., tapping non-interactive elements, misinterpreting icons, navigating to wrong sections).]
