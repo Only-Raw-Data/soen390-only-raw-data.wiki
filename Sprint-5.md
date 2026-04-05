@@ -2,24 +2,11 @@
 ## Sprint goal
 The goal of Sprint 5 was to complete the implementation of User Stories 4.1 to 5.2 while working more directly in usability testing to find bugs in the ui. Additionally this sprint was dedicated to major refractoring for path aliases in the importing system to keep the code more generalize.
 ## Sprint Summary
-During Sprint 5, the team planned  story points and completed 104 story points. The sprint focused mainly on finishing User Stories 3.2 to 3.6, while the acceptance testing for User Story 3.6 was pushed to Sprint 5. In addition to feature implementation, the team resolved two bugs, including a critical Sonar/CI pipeline issue that affected analysis on non-main branches. Major work completed during the sprint included building a PR Bot, improving the CI pipeline by adding manual workflow execution and code coverage artifacts, and creating a structured GitHub bug report issue template to improve traceability. The main blocker encountered was related to SonarCloud configuration and branch analysis limitations, but the team still closed nearly all planned work successfully.
+During Sprint 5, the team planned 54 story points and completed 48 story points. The sprint focused mainly on finishing User Stories 4.1 to 5.2. To help the team keep track of the burndown chart , we focused on implementing a new bot generating a daily burndown chart in discord. We also focused on tackling refractoring , sonar issues and code coverage while implementing new features for system reliability.
 
 
-## Major tasks completed
 
-Implemented PR Bot
-
-Improved CI pipeline
-
-Added manual workflow run support
-
-Added code coverage artifacts
-
-Created bug report issue template
-
-Fixed SonarCloud PR / branch analysis workflow
-
-## Sprint Stats
+## Sprint Stats for User Story
 
 
 | User Story | Story Points | Status |
@@ -29,6 +16,7 @@ Fixed SonarCloud PR / branch analysis workflow
 | US5.1 | 8 | DONE |
 | US5.2 | 6 | DONE |
 | **Total** | **34** | **DONE** |
+
 
 Burndown 
 
