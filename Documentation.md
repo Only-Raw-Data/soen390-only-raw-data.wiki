@@ -1447,7 +1447,7 @@ Most tasks were completed by the vast majority of users, with **6 out of 9 tasks
 
 - **T6 (93.33%)** had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number.
 - **T3 (86.67%)** had two dropouts where users struggled to manually select start and destination on different campuses.
-- **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the floor selector. For T9, dropouts were caused by a known API crash bug.
+- **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the ui. For T9, dropouts were caused by a known API crash bug.
 
 Coupling the completion rates with recordings helped derive these early conclusions. Further analysis is provided in Section 6.5.7.
 
@@ -1527,7 +1527,7 @@ A post-test survey was administered to all participants, yielding **16 responses
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/a1aa1632-7c65-4795-9454-f5ab674c6bd4" />
-<img width="1682" height="701" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
+<img width="1682" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
 
 | Question | Avg Score |
 |----------|-----------|
