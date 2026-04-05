@@ -1050,6 +1050,114 @@ Test Case: Multi-Segment Route
 - **And** walk outdoors to the destination building
 - **And** navigate inside the destination building to the target room
 
+### Epic 4: Directions to My Next Class
+
+Scenario: Connecting to Google Calendar
+
+Related User Stories: US 4.1 – Connect to Google Calendar
+
+Context: A user wants to connect their Google Calendar so that the app can access their class or personal schedule for navigation purposes.
+
+Test Case: Connect Calendar Successfully
+
+- **Given** the user is not connected to Google Calendar
+- **When** the user initiates calendar connection
+- **Then** Google authentication is completed successfully
+- **And** the app gains access to the user's calendar
+
+Scenario: Selecting a Calendar
+
+Related User Stories: US 4.2 – Select a Calendar
+
+Context: A user wants to choose which calendar (personal or school) the app should use when detecting upcoming classes.
+
+Test Case: View Available Calendars
+
+- **Given** multiple calendars exist in the user's account
+- **When** the calendar selection screen is opened
+- **Then** all available calendars are listed
+
+Test Case: Save Calendar Selection
+
+- **Given** a calendar is selected
+- **When** the user confirms selection
+- **Then** the app uses that calendar for class detection
+
+Scenario: Finding the Upcoming Classroom Location
+
+Related User Stories: US 4.3 – Find Upcoming Classroom Location
+
+Context: A student wants the app to detect their next class location from their calendar so they know where to go.
+
+Test Case: Detect Next Class
+
+- **Given** upcoming events exist in the selected calendar
+- **When** the app checks for the next event
+- **Then** the next chronological class is identified
+- **And** the location is indicated
+
+Scenario: Generating Directions to the Next Class
+
+Related User Stories: US 4.4 – Generate Directions to Next Class
+
+Context: A student wants directions to their next class generated automatically based on the current time so they can arrive on time.
+
+Test Case: Generate Directions Automatically
+
+- **Given** a next class is detected
+- **When** the current time approaches class start
+- **Then** directions are generated automatically
+
+### Epic 5: Outdoor Points of Interest Discovery
+
+Scenario: Viewing Nearby Outdoor Points of Interest
+
+Related User Stories: US 5.1 – View Nearby Outdoor Points of Interest
+
+Context: A user wants to see nearby outdoor points of interest such as restaurants and coffee shops so they can quickly find useful services around campus.
+
+Test Case: Fetch Nearby Points of Interest
+
+- **Given** location access is granted
+- **When** the system retrieves nearby outdoor locations
+- **Then** points of interest are fetched based on the nearest X locations or a configurable distance range
+
+Test Case: Display Map Markers
+
+- **Given** nearby outdoor points of interest are available
+- **When** the map is displayed
+- **Then** each valid outdoor location is shown as a marker on the map
+
+Scenario: Getting Directions to an Outdoor Point of Interest
+
+Related User Stories: US 5.2 – Get Directions to an Outdoor Point of Interest
+
+Context: A student wants to get directions to a selected outdoor point of interest so they can easily navigate to it from their current location.
+
+Test Case: Show Directions Option for Selected POI
+
+- **Given** an outdoor point of interest is selected
+- **When** the selection is made
+- **Then** an option to view directions is provided
+
+Test Case: Calculate Directions from Current Location
+
+- **Given** a point of interest is selected and location access is available
+- **When** the user requests directions
+- **Then** directions are calculated from the user's current location
+
+Test Case: Display Route on Map
+
+- **Given** directions have been calculated
+- **When** the route is shown
+- **Then** the route is clearly displayed on the map
+
+Test Case: Preserve Map Interactions
+
+- **Given** directions are displayed
+- **When** the user interacts with the map
+- **Then** normal map interactions remain available
+
 ### Validation and Traceability
 
 Acceptance criteria are validated through multiple stages:
