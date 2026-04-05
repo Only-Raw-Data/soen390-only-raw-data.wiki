@@ -1,7 +1,7 @@
 
 ## Date : March 21st - April 6th
 ## Sprint goal
-The goal of Sprint 6 was to complete the implementation of the leftover features, story 4.3 and 4.4. Additionally , this sprint was focused mainly on tackling bugs found last sprint through usability testing.
+The goal of Sprint 6 was to complete the implementation of the leftover features, story 4.3 and 4.4. Additionally , this sprint was focused mainly on tackling bugs found last sprint through usability testing. Heavily focused on testing to measure if the development job was done right
 ## Sprint Summary
 During sprint 6 , we finished all the features and recording acceptance testing. We also fixed a lot of bugs relating to the UI. As the release 3 is closing up and the project is almost done , we decided to implement a discord bot that reminds the team opened PR so that we get notified more often. 
 
