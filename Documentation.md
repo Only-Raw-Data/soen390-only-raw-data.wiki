@@ -1388,6 +1388,8 @@ PostHog collapsed dashboard preview
 
 ### 6.5.6 Test results
 
+The following subsections present the data collected from full-scale usability testing using images, graphs, tables, summaries, and hypotheses drawn from session recording observations. Specific bug fixes and UI improvements derived from this analysis are detailed in Section 6.5.7.
+
 #### Participant Summary
 
 A total of 15 participants were recruited from Concordia University's student population. The characteristics of the participants were: age range of 18-30 years old, mixed gender (male/female/other), varying levels of technical comfort (some tech-savvy, some not), both new and returning students with different amounts of time spent at Concordia, representation from different faculties and programs, and a mix of iPhone and Android users. None of the participants had prior experience with the Campus Guide app, ensuring that our metrics reflect first-time user behavior. The 15 tests were staggered over several days rather than conducted simultaneously. This allowed us to observe critical bugs early (e.g., crashes or broken features) and deploy hotfixes before later participants tested, improving their experience. As a result, early and late participants faced slightly different app versions, introducing a small disparity in results. However, this staggered approach did not compromise overall accuracy and actually helped validate that our fixes resolved real issues without breaking existing functionality.
@@ -1481,15 +1483,31 @@ Error data confirms that simpler, well-defined tasks (T1, T2, T4, T5) produce ze
 
 #### User Satisfaction
 
-**Summary**  
+**Summary**
+
+A post-test survey was administered to all participants, yielding 16 responses from 15 test users (the extra response came from the pilot test user, who tested PostHog's survey feature for us with his prior knowledge of our app). The survey used a 5-point scale (1 = Disagree, 5 = Strongly). Results per question are as follows.
 
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/6877dee1-b9b2-48b1-8588-72e6345c5842" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/7f38e400-dea9-4e97-9667-8f670c596c7b" />
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/a1aa1632-7c65-4795-9454-f5ab674c6bd4" />
 <img width="1682" height="701" alt="image" src="https://github.com/user-attachments/assets/6a0c903e-2865-4fd1-ac01-503ee968831f" />
 
+| Question | Avg Score |
+|----------|-----------|
+| Q1: Easy to find what I was looking for | 4.69 |
+| Q2: Map responded quickly | 4.75 |
+| Q3: Building information clearly displayed | 4.81 |
+| Q4: Knew where to tap without guessing | 4.19 |
+| Q5: App helped me understand building locations | 4.69 |
+| Q6: Would use during first week at Concordia | 4.81 |
+| Q7: App felt reliable (no crashes or freezes) | 3.25 |
+| Q8: Would recommend to other students | 4.81 |
+
+**Overall Average Satisfaction Score: 4.50 / 5**
+
 **Interpretation**  
-[Summarize overall user sentiment. Identify the most and least satisfying aspects of the app based on survey responses. Discuss whether satisfaction aligns with the team’s expectations and which areas need prioritization to improve user experience.]
+
+Overall user satisfaction was high, with an average score of 4.50 out of 5. The app excelled in clarity of building information (Q3: 4.81), willingness to recommend (Q8: 4.81), and perceived usefulness during a student's first week (Q6: 4.81). Map responsiveness (Q2: 4.75) and ease of finding information (Q1: 4.69) also scored strongly. However, two questions dragged down the average. Q4 (knew where to tap without guessing) scored 4.19, with 3 users responding neutrally, reflecting the discoverability issues observed in T3 (campus-to-campus directions) and T7 (accessible route toggle). The biggest concern is Q7 (app reliability), which scored only 3.25—the lowest by a wide margin. 9 users responded neutrally and 2 disagreed, which aligns with the crashes experienced during T9 (POI API loop) and the general Expo Go sluggishness noted in session recordings. Despite these reliability concerns, users still expressed strong willingness to recommend the app (Q8: 4.81), suggesting the core value proposition outweighs the technical friction. These satisfaction gaps directly inform the bug fixes and UI improvements prioritized in Section 6.5.7.
 
 ### 6.5.7 Analysis and actions
 
