@@ -1398,6 +1398,8 @@ PostHog performed exceptionally well, providing precise automated metrics includ
 
 #### Task Success Rate
 
+The table below shows completion and dropout counts for all nine tasks, with success rates ranging from 80% to 100%.
+
 | Task | # Participants Completed (1) | # Participants Dropped (0) | Success Rate (%) |
 |------|------------------------------|----------------------------|------------------|
 | T1 - Toggle between SGW and Loyola campuses | 15 | 0 | 100% |
@@ -1426,16 +1428,21 @@ Most tasks were completed by the vast majority of users, with 6 out of 9 tasks a
 
 #### Time on Task
 
-**Summary**  
+**Summary**
+
+The bar chart displays minimum, maximum, and average completion times per task in seconds.
 
 <img width="1653" alt="time_graph" src="https://github.com/user-attachments/assets/8d3b7fa9-2f23-4c7b-bab1-b31cc80ddb1c" />
 
 **Interpretation**  
-[Interpret time-on-task data in relation to task complexity and user expectations. Differentiate between acceptable longer times (complex tasks) and problematic delays caused by poor UI/UX. Identify specific bottlenecks where users hesitated or backtracked.]
+
+The time data generally aligns with task complexity and success rates. T1 (campus toggle) and T2 (building info) had moderate times (avg 14s and 18s) due to Expo Go map tile loading delays, despite being simple tasks with 100% success. T3 (directions between campuses) had the highest avg time (245s) and wide range (180-320s), reflecting the complexity of selecting start and destination on different campuses plus API wait times; this aligns with its 86.67% success rate. T4 (transport modes) averaged 185s, justified by users pausing after each toggle to observe polyline changes. T8 (Google Calendar) averaged 82s (max 130s) due to auth flow overhead, yet achieved 100% completion. T7 (accessible route) averaged 48s (max 75s) with 80% success, suggesting the three dropouts occurred within typical time ranges rather than from extreme delays. T5 (shuttle), T6 (indoor routing), and T9 (POI directions) all averaged between 22-28s with max times under 45s, indicating that where dropouts occurred (T6 at 93.33%, T9 at 80%), they were not caused by time-related frustration. Specific time-related issues that warrant bug fixes or UI improvements will be addressed in Section 6.5.7.
 
 #### Error Rate
 
 **Summary**
+
+The table below shows error distribution across all 15 users and 9 tasks. Errors are defined as misclicks (tapping non-interactive elements or wrong buttons), wrong turns (navigating to incorrect screens), and repeated failed actions that did not advance task progress. Errors were recorded primarily through manual review of PostHog session recordings, with each misclick or incorrect navigation logged per user per task.
 
 | User | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 |
 |------|----|----|----|----|----|----|----|----|----|
@@ -1458,13 +1465,19 @@ Most tasks were completed by the vast majority of users, with 6 out of 9 tasks a
 
 <img width="1653" alt="errors_graph" src="https://github.com/user-attachments/assets/ab0710c1-4764-4688-96e1-2a368d79b51a" />
 
+As shown in the graph above, errors increase as we progress through epics and task complexity. Simple exploration tasks (T1-T5) produced nearly zero errors, while later tasks involving indoor navigation (T6-T7), authentication (T8), and POIs (T9) account for all 13 total errors.
+
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/ad30683f-6cbe-4fa8-9563-84b34930078c" />
 
-**Performance by Task**  
-[Highlight tasks with high error rates (e.g., T8 Google Calendar auth flow, T6 indoor floor switching). Describe common error types observed in session recordings (e.g., tapping non-interactive elements, misinterpreting icons, navigating to wrong sections).]
+This view of repeated actions is encouraging: the top-triggered events are exactly what we would expect users to repeat naturally—campus toggling (26 times) and transport mode switching (37 times)—rather than error-driven repeats. This suggests the app's core interactive elements are being used as intended.
+
+**Highlights**  
+
+Two tasks present an interesting contrast between success rate and error count. T3 (directions between campuses) had only 1 total error but an 86.67% success rate, meaning the two dropouts failed without making repeated mistakes—they likely abandoned early when confused by the start/destination selector. Conversely, T9 (POI directions) had the highest error count (4) and an 80% success rate, indicating users struggled persistently (misclicking POI pins, triggering the API crash bug) but many still managed to complete the task. This suggests T9 has high friction but recoverable errors, while T3's errors are more fatal.
 
 **Interpretation**  
-[Analyze error patterns to identify friction points in the interface. Discuss whether errors were recoverable or caused task abandonment. Relate error frequency to specific design elements (button placement, labeling, feedback mechanisms).]
+
+Error data confirms that simpler, well-defined tasks (T1, T2, T4, T5) produce zero errors, while tasks requiring discovery or multi-step workflows (T6-T9) account for all errors. The total of 13 errors across 15 users is relatively low, indicating the app is generally intuitive. However, the concentration of errors in indoor navigation and POI features points directly to where UI improvements are needed. Specific fixes will be detailed in Section 6.5.7.
 
 #### User Satisfaction
 
