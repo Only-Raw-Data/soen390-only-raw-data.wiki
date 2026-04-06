@@ -2123,20 +2123,23 @@ improvements in code quality and security.
 This chart groups maintainability-related metrics, including cognitive complexity, technical debt,
 and code smells.
 
-<img width="1773" height="1017" alt="maintainability_metrics_grouped" src="https://github.com/user-attachments/assets/3d693aa0-6abf-48d1-ae91-ff7d49fd659e" />
+<img width="571" height="455" alt="output" src="https://github.com/user-attachments/assets/19bc4e49-a8a0-46f1-961f-24ccf150ec0d" />
+
 
 
 #### Code Structure and Documentation
 This chart highlights metrics related to code structure and readability, including duplication
 percentage and comment density.
 
-<img width="1771" height="1017" alt="code_structure_and_documentation_grouped" src="https://github.com/user-attachments/assets/4b2921f3-0d03-4d91-bafa-3bbd01f35184" />
+<img width="554" height="455" alt="output (3)" src="https://github.com/user-attachments/assets/8ad0a7f0-8e67-4b03-b69f-9b130a8fa293" />
 
 
 #### Security
 This chart shows the number of security vulnerabilities detected per sprint.
+<img width="554" height="455" alt="output (1)" src="https://github.com/user-attachments/assets/975f0eab-32c6-4bda-9b05-192bebc7d77a" />
 
-<img width="1772" height="1017" alt="security_vulnerabilities_grouped" src="https://github.com/user-attachments/assets/6adc4a14-7141-4161-a777-8878329f06ff" />
+
+
 
 
 ---
