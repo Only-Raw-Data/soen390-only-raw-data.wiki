@@ -1634,9 +1634,9 @@ Usability testing uncovered several functional failures that blocked task comple
 
 | Issue | Related Task | Title | Severity | Estimated Weight | Fixed |
 |----------|------|-------------|----------|------------------|--------|
-| [#350](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/350) | T9 | [POI Directions Button Puts The POI Location As the Start And Not Destination](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/350) | High | 1 | Fixed |
-| [#351](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/351) | T9 | [POIs keep requesting from API causing app to crash](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/351) | Low | 2 | Fixed |
-| [#353](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/353) | T5 | [Pressing shuttle when getting destination between 2 buildings...](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/353) | Medium | 1 | Fixed |
+| [#350](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/350) | T9 | POI Directions Button Puts The POI Location As the Start And Not Destination | High | 1 | Fixed |
+| [#351](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/351) | T9 | POIs keep requesting from API causing app to crash | Low | 2 | Fixed |
+| [#353](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/353) | T5 | Pressing shuttle when getting destination between 2 buildings... | Medium | 1 | Fixed |
 | [#355](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/355) | T9 | POI Inconsistency | High | 1 | Fixed |
 | [#356](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/356) | T9 | POI Directions Fluctuation | High | 1 | Fixed |
 
