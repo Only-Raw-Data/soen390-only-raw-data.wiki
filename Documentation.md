@@ -2071,6 +2071,9 @@ Sprint 5 refactoring focused on addressing SonarQube issues by improving code re
 | :--- | :--- |
 | Reduce Cognitive Complexity | [PR #348 (Change 1)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98d) |
 | Improve Test Readability & Structure | [PR #348 (Change 2)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-5c68092ce117d21cc3e9c37ea414625c16ccc0cd87102969a6551fef23734791) |
+| Readability & Structure | [PR #342](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342) |
+| Reduce Cognitive Complexity | [PR #344](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/344) |
+| Reduce Cognitive Complexity | [PR #342](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342) |
 
 ### Explanation
 
@@ -2122,22 +2125,20 @@ improvements in code quality and security.
 #### Maintainability and Design Quality
 This chart groups maintainability-related metrics, including cognitive complexity, technical debt,
 and code smells.
-
-<img width="571" height="455" alt="output" src="https://github.com/user-attachments/assets/19bc4e49-a8a0-46f1-961f-24ccf150ec0d" />
-
+<img width="571" height="455" alt="output (5)" src="https://github.com/user-attachments/assets/10668e4f-5f76-49d7-ace4-e022159bdb73" />
 
 
 #### Code Structure and Documentation
 This chart highlights metrics related to code structure and readability, including duplication
 percentage and comment density.
+<img width="554" height="455" alt="output (6)" src="https://github.com/user-attachments/assets/5f71327b-1542-4ba9-aade-6da1fe867e66" />
 
-<img width="554" height="455" alt="output (3)" src="https://github.com/user-attachments/assets/8ad0a7f0-8e67-4b03-b69f-9b130a8fa293" />
 
 
 #### Security
 This chart shows the number of security vulnerabilities detected per sprint.
 
-<img width="554" height="455" alt="output (1)" src="https://github.com/user-attachments/assets/975f0eab-32c6-4bda-9b05-192bebc7d77a" />
+<img width="554" height="455" alt="output (7)" src="https://github.com/user-attachments/assets/0250c3b0-a657-429f-ac80-006ced3a3a44" />
 
 
 
