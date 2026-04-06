@@ -1642,7 +1642,81 @@ Usability testing uncovered several functional failures that blocked task comple
 
 #### UI improvements
 
-[List of usability-driven interface changes not strictly bugs. Examples: relocating the campus toggle for better discoverability, adding clearer labels for indoor floor selection, simplifying the Google Calendar connection flow, providing feedback when a task is completed, or redesigning the directions screen to reduce mode-switching confusion. Include low-fidelity sketches or references to specific session recording timestamps where users struggled.]
+The following changes target friction points identified in usability testing, particularly for indoor navigation (T6), POI discovery (T9), and directions input (T3, T4). Each improvement is informed by friction scores, error counts, and session recording observations.
+
+**Improvement 1: Replace start/destination placeholders with descriptive examples [UT] #365**
+
+The search fields originally showed generic "Start location" and "Destination" text, which did not guide users on expected input format. This led to hesitation and incorrect entries.
+
+The old layout:
+
+<img width="400" alt="1-start_destination_labels" src="https://github.com/user-attachments/assets/d7b2a116-8cfc-4b08-bd6b-e4b4d33726e2" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="1-start_destination_labels-done" src="https://github.com/user-attachments/assets/4606b597-5ee0-4672-a17c-44fe28b6bafd" />
+
+**Improvement 2: Improve swap button visibility [UT] #366**
+
+The swap button was previously embedded inside the start input field, making it easy to miss. Users struggled to reverse start and destination quickly.
+
+The old layout:
+
+<img width="400" alt="2-swap-button" src="https://github.com/user-attachments/assets/57119c75-2283-43b0-a8dd-82e30625ca3c" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="2-swap-button-done" src="https://github.com/user-attachments/assets/2173bd4d-88a7-4338-a2ca-65e5e177fd08" />
+
+**Improvement 3: Show which building each room belongs to in search results [UT] #367**
+
+When users searched for a room number, the results did not indicate which building the room was located in. This caused confusion, especially for common room numbers that exist in multiple buildings.
+
+The old layout:
+
+<img width="400" alt="3-room_search" src="https://github.com/user-attachments/assets/338973b7-2baf-4662-9170-c345e64adc56" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="3-room_search-done" src="https://github.com/user-attachments/assets/9feaac2a-fd3e-4815-bad9-e79bb27e23fc" />
+
+**Improvement 4: Replace POI button with recognizable icon/CTA [UT] #368**
+
+The POI button was small and blended into the map interface. Users could not find it or understand what it did.
+
+The old layout:
+
+<img width="400" alt="4-POI_button" src="https://github.com/user-attachments/assets/aed2978f-f2f2-4b3c-a446-1c3f2a24404f" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="4-POI_button-done" src="https://github.com/user-attachments/assets/411ca7e9-f10f-467c-a23c-756f64b3fea1" />
+
+**Improvement 5: Add first-load tooltip or label for POI functionality [UT] #369**
+
+First-time users did not know what the POI feature did or where to find it. A tooltip on first load explains the functionality without cluttering the interface.
+
+The old layout:
+
+<img width="400" alt="5-first_load" src="https://github.com/user-attachments/assets/f41e2a66-cc15-4fbe-a17e-51ec6bdddd87" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="5-first_load-done" src="https://github.com/user-attachments/assets/1a72c43e-fc13-431f-a49f-02e34643de77" />
+
+**Improvement 6: Change indoor navigation label to "Room Search" [UT] #370**
+
+The original "Indoor" label was ambiguous. Users did not immediately understand that this feature was for finding specific rooms. Changing the label to "Room Search" makes the purpose clear.
+
+The old layout:
+
+<img width="400" alt="6-indoor_label" src="https://github.com/user-attachments/assets/2b4c7eea-e4cd-4f91-ba13-91f143cc10e6" />
+
+The new layout after changes from usability testing:
+
+<img width="400" alt="6-indoor_label-done" src="https://github.com/user-attachments/assets/9954f41e-e204-44ff-be75-59beb91b838b" />
+
+These improvements aim to reduce cognitive load, improve navigation clarity, and increase overall user satisfaction. All changes were tracked in GitHub issues with the [UT] tag to indicate they originated from usability testing findings.
 
 # 7. Defect Tracking Report
 
