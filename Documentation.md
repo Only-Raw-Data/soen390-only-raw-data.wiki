@@ -2136,6 +2136,7 @@ percentage and comment density.
 
 #### Security
 This chart shows the number of security vulnerabilities detected per sprint.
+
 <img width="554" height="455" alt="output (1)" src="https://github.com/user-attachments/assets/975f0eab-32c6-4bda-9b05-192bebc7d77a" />
 
 
