@@ -2125,12 +2125,14 @@ improvements in code quality and security.
 #### Maintainability and Design Quality
 This chart groups maintainability-related metrics, including cognitive complexity, technical debt,
 and code smells.
+
 <img width="571" height="455" alt="output (5)" src="https://github.com/user-attachments/assets/10668e4f-5f76-49d7-ace4-e022159bdb73" />
 
 
 #### Code Structure and Documentation
 This chart highlights metrics related to code structure and readability, including duplication
 percentage and comment density.
+
 <img width="554" height="455" alt="output (6)" src="https://github.com/user-attachments/assets/5f71327b-1542-4ba9-aade-6da1fe867e66" />
 
 
