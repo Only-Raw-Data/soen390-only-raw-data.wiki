@@ -22,7 +22,6 @@ The platform is developed as a **mobile application** using **React Native** wit
 **Expo**, enabling cross-platform compatibility, modern UI design, and seamless
 performance on both Android and iOS devices.
 
-
 ## Objectives
 
 - Provide a **user-friendly digital map** for both SGW and Loyola campuses.  
@@ -1630,6 +1629,16 @@ From this analysis, we separated our findings into two categories:
 The following subsections list each bug fix and UI improvement with reproduction steps (BUG), and before/after screenshots (UI). Prioritization depends on how many users were affected and whether the issue caused task failure or just frustration.
 
 #### Bug fixes
+
+Usability testing uncovered several functional failures that blocked task completion. The table below lists each bug, its severity, and the task it affected. All issues were labeled with [UT] in our issue tracker to indicate they were discovered during usability testing. Each issue includes reproduction steps, root cause, affected screen, summary, and expected versus actual behavior. Most of the observed bugs originated from the POI screens/events.
+
+| Issue | Related Task | Title | Severity | Estimated Weight | Fixed |
+|----------|------|-------------|----------|------------------|--------|
+| [#350](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/350) | T9 | [POI Directions Button Puts The POI Location As the Start And Not Destination](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/350) | High | 1 | Fixed |
+| [#351](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/351) | T9 | [POIs keep requesting from API causing app to crash](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/351) | Low | 2 | Fixed |
+| [#353](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/353) | T5 | [Pressing shuttle when getting destination between 2 buildings...](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/353) | Medium | 1 | Fixed |
+| [#355](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/355) | T9 | POI Inconsistency | High | 1 | Fixed |
+| [#356](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/356) | T9 | POI Directions Fluctuation | High | 1 | Fixed |
 
 #### UI improvements
 
