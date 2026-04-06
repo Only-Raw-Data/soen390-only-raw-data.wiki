@@ -19,7 +19,7 @@ During sprint 6 , we finished all the features and recording acceptance testing.
 
 ## Burndown Chart
 
-<img width="1674" height="957" alt="Burndown Chart Iteration 6 (2)" src="https://github.com/user-attachments/assets/7c9069eb-a9a7-46ad-a2f1-4445991b79be" />
+<img width="1673" height="952" alt="Burndown Chart Iteration 6 (3)" src="https://github.com/user-attachments/assets/0b47563a-9899-4e76-85c3-5b64ff055fcc" />
 
 119 points planned and 116 points completed
 
