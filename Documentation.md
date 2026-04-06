@@ -1357,6 +1357,12 @@ PostHog session replay example
 
 Full-scale testing follows a structured protocol designed to capture both quantitative and qualitative usability data efficiently. Before testing begins, participants are given clear instructions: they will complete a series of tasks, they should navigate the app naturally, and they do not need to manually indicate when a task is complete; PostHog will log task events automatically. PostHog records their screen and interactions automatically without requiring any additional installation or setup.
 
+User will be asked to hold on the app's header. Once done, this window will pop up, presenting usability testing.
+
+<img width="388" height="875" alt="Usability Setup" src="https://github.com/user-attachments/assets/9ae1a640-63c8-426f-954e-87472120b2e5" />
+
+The user can then write his initials and click start session to start usability testing.
+
 During the test, participants are presented with the following tasks. Each task corresponds to one or more user stories and is tied to a specific epic:
 
 | Task ID | Description | Epic Covered | User Stories Covered |
@@ -1377,7 +1383,7 @@ While learnability is not one of our core metrics, we remain mindful of its role
 
 Participants are encouraged to think aloud throughout each task, verbalizing their expectations, confusion, and decision-making process. They may ask clarifying questions, but the test administrator does not provide guidance on how to complete tasks. They have the option (last resort) to abandon a task if they judge it too confusing.
 
-After completing all tasks, participants are directed to PostHog's built-in survey, which has replaced the external Google Forms workflow. The survey collects satisfaction ratings on a 5-point scale for ease of use, map responsiveness, clarity of information, navigation intuitiveness, and overall willingness to recommend the app. Because the survey lives within the app, participants do not need to switch to a separate application, reducing fragmentation and user exhaustion.
+After completing all tasks, participants are told to once again hold on the app's header to reopen the usability window to then press "Mark Usability Testing Complete", which will redirect them to PostHog's built-in survey, which has replaced the external Google Forms workflow. The survey collects satisfaction ratings on a 5-point scale for ease of use, map responsiveness, clarity of information, navigation intuitiveness, and overall willingness to recommend the app. Because the survey lives within the app, participants do not need to switch to a separate application, reducing fragmentation and user exhaustion.
 
 Post-test analysis involves synthesizing data from PostHog's dashboard. Quantitative metrics (task success rate, time on task, and error rate) are extracted directly from PostHog's event tracking. Qualitative insights, including think-aloud commentary and observed friction points, are reviewed from PostHog's session recordings alongside the survey results. The team cross-references findings in the subsequent sections to identify patterns and fix issues: for example, a task with high success rates but unusually long completion times may indicate inefficiency that only becomes clear when examining both automated metrics and session recordings.
 
