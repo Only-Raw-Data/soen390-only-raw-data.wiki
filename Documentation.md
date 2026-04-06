@@ -1444,7 +1444,7 @@ This task is an **example of a successfully implemented feature**, achieving 100
 
 Most tasks were completed by the vast majority of users, with **6 out of 9 tasks achieving 100% success**. T1, T2, T4, T5, and T8 all saw perfect completion rates, indicating core navigation and information retrieval features are intuitive and functional.
 
-- **T6 (93.33%)** had one dropout because we did not provide an explicit list of rooms, so the user could not find a valid room number.
+- **T6 (93.33%)** had one dropout because the application was getting slow and we didn't support the room they wanted.
 - **T3 (86.67%)** had two dropouts where users struggled to manually select start and destination on different campuses.
 - **T7 and T9 (80%)** had the lowest success rates. For T7, dropouts were caused by both the same issue as T6 (unknown room numbers) and general confusion with the UI. For T9, dropouts were caused by a known API crash bug.
 
