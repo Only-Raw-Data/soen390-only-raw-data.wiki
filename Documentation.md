@@ -1901,6 +1901,74 @@ How issues were resolved:
 - Broke down the function to avoid a function too big
 - Added more description about the special case
 
+## Release 3
+
+**Pull Request #287 – US 5.1 - View Nearby Outdoor Points of Interest (POIs)**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/287
+
+Issues discussed during code review:
+- Unit tests not following the AAA pattern
+- Magic number within a component class
+- Try/catch exception doesn't log or show any error when exception happens
+- No logs when there's a cache miss
+
+How issues were resolved:
+- Refactored unit tests across modified files to follow the AAA pattern
+- Extracted magic numbers into named constants
+- Added logs when exception happens and when there's a cache miss
+
+**Pull Request #361 – Change request skip personal events directions and needs to show indoor directions**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/361
+
+Issues discussed during code review:
+- Array of prefixes was inside a component instead of a constants file
+- Variable was added in the .env.example, but also in the file where the variable was being used
+- Setting values in the .env.example
+
+How issues were resolved:
+- Array of prefixes moved to a file where the sole responsability is to manage variables
+- Using only the .env as the source of truth instead
+- Removed values from .env.example
+
+**Pull Request #334 – Us 4.2and4.3 : Multi calendar feature and next classroom detection**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/334
+
+Issues discussed during code review:
+- Multiple source of truth for the scope URL
+- Storing token in plain text
+- No documentation for a new environment variable added
+
+How issues were resolved:
+- Changed to one single variable to hold the scope of the URL
+- Encrypt the token instead of the plain text
+- Created a PDF documenting the steps on how to get the values
+
+**Pull Request #306 – Us 5.2 get directions to outdoor poi**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/306
+
+Issues discussed during code review:
+- `searchCenterRef` could become stale if `searchCenter` is updated elsewhere. Suggested syncing it with a `useEffect`
+- Missing cleanup for the debounce timer on unmount, which could cause memory leaks.
+- Context value object in `POIContext` was being recreated on every render
+
+How issues were resolved:
+- Added a `useEffect` to keep `searchCenterRef` in sync with `searchCenter` state changes
+- Adding a `useEffect` with a cleanup function to clear `debounceTimerRef` on unmount
+- Wrapped the context inside a useMemo hook to memoize it to prevent unnecessary re-render
+
+**Pull Request #342 – Add implementation for US.4-4**
+Link: https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342
+
+Issues discussed during code review:
+- Variable with multiple ternary expression and function calls was difficult to understand for the reviewer
+- Unnecessary `as any` type assertion on `router.push("/moderator")`
+- Unit tests not following the AAA pattern
+
+How issues were resolved:
+- Using clear conditional to avoid too many compact ternary expressions and function calls
+- Suggested removing the `as any` cast and instead adding the route to the app's typed route definitions
+- Refactored unit tests across modified files to follow the AAA pattern
+
 
 # 9. Refactoring Report
 
