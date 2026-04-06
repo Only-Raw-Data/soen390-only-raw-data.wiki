@@ -2095,6 +2095,7 @@ No metrics were collected for Sprint 1, as no implementation work was performed 
 | Sprint 3 | 6971 | 0.50% | 7.5% | 259 | 0.42 | 0 | 10 |
 | Sprint 4 | 5967 | 0.61% | 3.4% | 491 | 0.60 | 0 | 7 |
 | Sprint 5 | 7859 | 0.1% | 8% | 284 | 0.57 | 0 | 15 |
+| Sprint 6 | 11951 | 0.1% | 3% | 922 | 0.33 | 0 | 1 |
        
 ### Actions Taken to Improve Code Quality
 
