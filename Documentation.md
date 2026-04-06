@@ -1355,7 +1355,7 @@ PostHog session replay example
 
 #### Method
 
-Full-scale testing follows a structured protocol designed to capture both quantitative and qualitative usability data efficiently. Before testing begins, participants are given clear instructions: they will complete a series of tasks, they should navigate the app naturally, and they do not need to manually indicate when a task is complete; PostHog will log task events automatically. PostHog records their screen and interactions automatically without requiring any additional installation or setup.
+Full-scale testing follows a structured protocol designed to capture both quantitative and qualitative usability data efficiently. Before testing begins, participants are given clear instructions: they will complete a series of tasks, they should navigate the app naturally, and they do not need to manually indicate when a task is complete; PostHog will log task events automatically. PostHog records their screen and interactions automatically without requiring any additional installation or setup. They only need to install Expo Go on their mobile device and scan the provided QR code to launch our app.
 
 User will be asked to hold on the app's header. Once done, this window will pop up, presenting usability testing.
 
