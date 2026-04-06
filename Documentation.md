@@ -1442,10 +1442,6 @@ The table below shows completion and dropout counts for all nine tasks, with suc
 
 As shown in the funnel above, 15 users completed step 1 of T9, but only 12 (80%) completed all three steps. The 3 dropouts were caused by **BUG - [UT] POIs keep requesting from API causing app to crash** (iteration 6). Session recordings confirmed the crash occurred during step 3 when the user tried obtaining directions, which caused the map's center to change position and consequently re-request POIs. We fixed this bug by fetching POIs only on explicit click and not on every relocation event, thanks to usability testing.
 
-<img width="845" alt="image" src="https://github.com/user-attachments/assets/ca8e1729-4854-4b49-8a71-10a3b0dd5228" />
-
-This task is an **example of a successfully implemented feature**, achieving 100% completion with zero drop-offs. The average completion time of 185 seconds is justified by the nature of the task, which requires users to pause after each toggle and observe the polyline and estimated time change before proceeding to the next mode.
-
 **Interpretation**
 
 Most tasks were completed by the vast majority of users, with **6 out of 9 tasks achieving 100% success**. T1, T2, T4, T5, and T8 all saw perfect completion rates, indicating core navigation and information retrieval features are intuitive and functional.
