@@ -1644,7 +1644,7 @@ Usability testing uncovered several functional failures that blocked task comple
 
 The following changes target friction points identified in usability testing, particularly for indoor navigation (T6), POI discovery (T9), and directions input (T3, T4). Each improvement is informed by friction scores, error counts, and session recording observations.
 
-**Improvement 1: Replace start/destination placeholders with descriptive examples [UT] #365**
+**Improvement #1: Replace start/destination placeholders with descriptive examples [#365](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/365)**
 
 The search fields originally showed generic "Start location" and "Destination" text, which did not guide users on expected input format. This led to hesitation and incorrect entries.
 
@@ -1656,7 +1656,7 @@ The new layout after changes from usability testing:
 
 <img width="400" alt="1-start_destination_labels-done" src="https://github.com/user-attachments/assets/4606b597-5ee0-4672-a17c-44fe28b6bafd" />
 
-**Improvement 2: Improve swap button visibility [UT] #366**
+**Improvement #2: Improve swap button visibility [#366](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/366)**
 
 The swap button was previously embedded inside the start input field, making it easy to miss. Users struggled to reverse start and destination quickly.
 
@@ -1668,7 +1668,7 @@ The new layout after changes from usability testing:
 
 <img width="400" alt="2-swap-button-done" src="https://github.com/user-attachments/assets/2173bd4d-88a7-4338-a2ca-65e5e177fd08" />
 
-**Improvement 3: Show which building each room belongs to in search results [UT] #367**
+**Improvement #3: Show which building each room belongs to in search results [#367](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/367)**
 
 When users searched for a room number, the results did not indicate which building the room was located in. This caused confusion, especially for common room numbers that exist in multiple buildings.
 
@@ -1680,7 +1680,7 @@ The new layout after changes from usability testing:
 
 <img width="400" alt="3-room_search-done" src="https://github.com/user-attachments/assets/9feaac2a-fd3e-4815-bad9-e79bb27e23fc" />
 
-**Improvement 4: Replace POI button with recognizable icon/CTA [UT] #368**
+**Improvement #4: Replace POI button with recognizable icon/CTA [#368](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/368)**
 
 The POI button was small and blended into the map interface. Users could not find it or understand what it did.
 
@@ -1692,7 +1692,7 @@ The new layout after changes from usability testing:
 
 <img width="400" alt="4-POI_button-done" src="https://github.com/user-attachments/assets/411ca7e9-f10f-467c-a23c-756f64b3fea1" />
 
-**Improvement 5: Add first-load tooltip or label for POI functionality [UT] #369**
+**Improvement #5: Add first-load tooltip or label for POI functionality [#369](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/369)**
 
 First-time users did not know what the POI feature did or where to find it. A tooltip on first load explains the functionality without cluttering the interface.
 
@@ -1704,7 +1704,7 @@ The new layout after changes from usability testing:
 
 <img width="400" alt="5-first_load-done" src="https://github.com/user-attachments/assets/1a72c43e-fc13-431f-a49f-02e34643de77" />
 
-**Improvement 6: Change indoor navigation label to "Room Search" [UT] #370**
+**Improvement #6: Change indoor navigation label to "Room Search" [#370](https://github.com/Only-Raw-Data/soen390-only-raw-data/issues/370)**
 
 The original "Indoor" label was ambiguous. Users did not immediately understand that this feature was for finding specific rooms. Changing the label to "Room Search" makes the purpose clear.
 
