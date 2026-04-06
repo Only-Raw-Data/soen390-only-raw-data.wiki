@@ -2107,6 +2107,10 @@ The table below lists the commits and pull requests in which technical debt, sec
 |--------|------------------|-------------------|--------------|-----------------------|
 | Sprint 2 | Code Smells and Complexity | Code smells and high complexity for a function | Remove unused imports and reduce cognitive complexity of function | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/118) |
 | Sprint 4 | Code Smells and Complexity | Code smells and high complexity identified in the codebase | Refactored affected code to improve maintainability and reduce cognitive complexity | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/246) |
+| Sprint 6 | Readability Code Smells | Code smells affecting readability were identified in the codebase | Refactored affected code to improve readability | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342) |
+90-only-raw-data/pull/246) |
+| Sprint 6 | Maintainability/Complexity Code Smells | Code smells affecting functions cognitive complexity were identified in the codebase | Refactored affected code by extracting conditional and loop logic into helper functions to reduce complexity | [PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342)
+[PR](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/344) |
 
 ### Evolution of Metrics Across Sprints
 
