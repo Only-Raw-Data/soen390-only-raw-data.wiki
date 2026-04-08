@@ -2042,68 +2042,60 @@ Sprint 4 refactoring focused on cleaning up individual functions and reducing du
 
 ## Sprint 5 Refactorings
 
-| Refactoring Type | Relevant GitHub PR Diff |
+| Refactoring Type | Relevant GitHub Link |
 | :--- | :--- |
-| Extract Component / Extract Method | [PR #309 – `IndoorMapView.tsx` extracted UI sections](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/commits/513a4b9bd06c32726659f18a17097316e1c7fd36#diff-2901031a6392860857c3a9436b517674d0112c29fc38d3e29a670767f6991b69R2414-R3184) |
+| Extract Component / Extract Method | [PR #309 – `IndoorMapView.tsx` extracted UI sections](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-2901031a6392860857c3a9436b517674d0112c29fc38d3e29a670767f6991b69R2414-R3184) |
 | Hoist Function | [PR #309 – `DirectionsHeader.tsx` imported shuttle helper](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-fab725e7722a71cea91e9cb57781123b73b4f1d42c5686dd857a02ec6201db8aR6-R7), [removed inline helper from component](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-fab725e7722a71cea91e9cb57781123b73b4f1d42c5686dd857a02ec6201db8aL32-L57) |
 | Simplify Conditional Logic | [PR #309 – `DirectionsHeader.tsx` `startDisplayValue` rewrite](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-fab725e7722a71cea91e9cb57781123b73b4f1d42c5686dd857a02ec6201db8aR96-R105) |
-| Improve Readability / Prefer Modern Collection Access | [PR #309 – `StoryOutdoorMap.tsx` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/commits/93955214a2d4140d762f62e6740584e5d9f142e7#diff-b7cf3f6f17748251c36e880729c1e0dd7b821562c6f8b09b5a6b7ec1421fe457R904-R909), [PR #309 – `crossBuildingRouteService.ts` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/commits/93955214a2d4140d762f62e6740584e5d9f142e7#diff-276b0048f223bf6bf99a8aa3ba923c482ff48d94af95accee29b78dbcaa29fb4R697-R717), [PR #309 – `indoorGraphService.ts` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/commits/93955214a2d4140d762f62e6740584e5d9f142e7#diff-3a65aaf5f717a7dcb01722fd5495032f9b1b9df8803792aa537e87c073665d35R1157-R1165) |
-| Improve Null Safety / Remove Unnecessary Assertions | [PR #309 – `IndoorMapView.tsx` safer optional access](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/commits/93955214a2d4140d762f62e6740584e5d9f142e7#diff-2901031a6392860857c3a9436b517674d0112c29fc38d3e29a670767f6991b69R2907-R2937) |
+| Improve Readability / Prefer Modern Collection Access | [PR #309 – `StoryOutdoorMap.tsx` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-b7cf3f6f17748251c36e880729c1e0dd7b821562c6f8b09b5a6b7ec1421fe457R904-R909), [PR #309 – `crossBuildingRouteService.ts` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-276b0048f223bf6bf99a8aa3ba923c482ff48d94af95accee29b78dbcaa29fb4R697-R717), [PR #309 – `indoorGraphService.ts` `.at(-1)` cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-3a65aaf5f717a7dcb01722fd5495032f9b1b9df8803792aa537e87c073665d35R1157-R1165) |
+| Improve Null Safety / Remove Unnecessary Assertions | [PR #309 – `IndoorMapView.tsx` safer optional access](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/files#diff-2901031a6392860857c3a9436b517674d0112c29fc38d3e29a670767f6991b69R2907-R2937) |
+| Extract Constants / Move Constants to Dedicated File | [Commit `b86a775` – `constants/poi.ts`](https://github.com/Only-Raw-Data/soen390-only-raw-data/commit/b86a77598be77bb7763bc270ff90a6a65561dc87) |
 
 ### Explanation
 
-Sprint 5 refactoring mainly focused on resolving SonarQube maintainability issues by restructuring a large UI component and cleaning up smaller code smells.
+Sprint 5 includes both the dedicated **fix PR** and one important **implementation-time refactor**.  
+For issues that were later addressed in a dedicated Sonar cleanup PR, the report should cite **PR #309**, since that is the explicit fix/refactor PR for Sprint 5. However, the POI constants change is still worth including even though it was not part of PR #309, because moving constants into a dedicated file is a real structural refactoring that improves separation of concerns and reduces duplication.
 
-The most significant refactoring was in `IndoorMapView.tsx`, where rendering logic was extracted into smaller sections instead of keeping everything inside one large component. This is a strong example of **Extract Component** and **Extract Method** refactoring because responsibilities that were previously grouped together were split into more focused units. This improved readability, reduced cognitive complexity, and made the component easier to maintain.
+The main Sprint 5 refactoring work in **PR #309** focused on reducing cognitive complexity in `IndoorMapView.tsx`, simplifying control flow in `DirectionsHeader.tsx`, and cleaning up smaller readability issues across service and utility files. These changes improved maintainability without changing the intended external behavior.
 
-Another important Sprint 5 refactoring was in `DirectionsHeader.tsx`. The shuttle-time calculation was moved outside the component and reused through an imported helper instead of being defined inline. The `startDisplayValue` computation was also rewritten into a clearer conditional structure. These changes are best described as **Hoist Function** and **Simplify Conditional Logic** because they made the control flow easier to follow and reduced unnecessary logic inside the UI component.
-
-Sprint 5 also included smaller readability refactorings across multiple files. In several places, older collection-access patterns were replaced with clearer `.at(-1)` usage, and optional access was used more safely to avoid unnecessary assertions. These changes did not alter the intended system behavior, but they improved consistency, readability, and internal code quality.
+The additional Sprint 5 commit, **`b86a775`**, moved POI constants into `constants/poi.ts`. This is included because it centralizes shared values, improves maintainability, and makes the codebase easier to evolve. Even though it happened during implementation work rather than a later fix PR, it is still a valid refactoring and should be documented as part of the sprint’s technical improvements.
 
 ### Sprint 5 Summary
 
 Sprint 5 focused on:
-- reducing cognitive complexity in a large UI component,
+- reducing cognitive complexity in large UI code,
 - simplifying conditional logic,
-- improving readability through small cleanup refactorings,
-- and making code safer by removing unnecessary assertions.
+- improving readability and safety through Sonar cleanup,
+- and improving separation of concerns by moving shared POI constants into a dedicated file.
 
 ---
 
 ## Sprint 6 Refactorings
 
-| Refactoring Type | Relevant GitHub PR Diff |
+| Refactoring Type | Relevant GitHub Link |
 | :--- | :--- |
-| Extract Method | [PR #342 – `schedule.tsx` helper extraction](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342/commits/41662513e3e2a7d7664112c3d6c81d98949ef298#diff-d97cef44d651e01921100f3ebdec4f7dcbbe9f76dc8916ea45f167e65ceb7ae7R3533-R3589) |
-| Extract Component | [PR #342 – `schedule.tsx` extracted UI subcomponents](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342/commits/41662513e3e2a7d7664112c3d6c81d98949ef298#diff-d97cef44d651e01921100f3ebdec4f7dcbbe9f76dc8916ea45f167e65ceb7ae7R3591-R3934) |
-| Extract Hook / Better Separation of Concerns | [PR #342 – `useNextClassDirections.ts`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342/commits/581e18b18235c8ca173eb9e4ed85dfe38197bbf6#diff-be19be28a6e1f63fbbcb2e0fad007f1fcb8b1a5dafb8dab47d0a948dda10f6c3R548-R564), [PR #342 – `nextClassDirectionsService.ts`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342/commits/581e18b18235c8ca173eb9e4ed85dfe38197bbf6#diff-59ce48c6c9da8f27db3d25ddcf99ed67149d6ae735e545c53918ebeda7c295d5R638-R825) |
-| Extract Method / Reduce Cognitive Complexity | [PR #344 – `IndoorMapContext.tsx` extracted `collectRoomPrefixMatches`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/344/files#diff-12fbcaec60aff43dfd260b7517784761a497121fc2d556fdefac580de6eca392R241-R286) |
-| Extract Async Helper | [PR #348 – `moderator.tsx` extracted `captureSessionEvent`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/files#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98dR18-R23), [replacement usage in effect](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/files#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98dR61-R78) |
+| Extract Component | [PR #306 – refactored `InfoModal` into its own component](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/306/changes/88f766cbd9eea27549cdb41130f8a43c9cff2ca1) |
+| Remove Duplication / Consolidate Styling | [PR #306 – removed duplicated CSS in `poi.tsx`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/306/changes/da0cda98ecc0735a942c1490725d0465035d54a5) |
+| Extract Context / Improve Separation of Concerns | [PR #306 – refactored `POIContext` into its own file](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/306/changes/4cfdd3bc59bbc42922155780bb18b0ed78e55def) |
+| Extract Async Helper / Reduce Cognitive Complexity | [PR #348 – `moderator.tsx` extracted `captureSessionEvent`](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/files#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98dR18-R23), [replacement usage in effect](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/files#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98dR61-R78) |
 | Improve Test Readability / Structure | [PR #348 – `schedule.test.tsx` save-flow test cleanup](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/files#diff-5c68092ce117d21cc3e9c37ea414625c16ccc0cd87102969a6551fef23734791R370-R401) |
 
 ### Explanation
 
-Sprint 6 refactoring was more modular and targeted than Sprint 5. Instead of mainly restructuring one large component, Sprint 6 focused on splitting screen logic into helpers, components, hooks, and service-level functions.
+Sprint 6 includes both the dedicated **fix PR** and several meaningful **implementation-time refactorings**.  
+Where a later refactor/fix PR exists, the report should use that fix PR. For Sprint 6, that is **PR #348**, which captures the dedicated maintainability cleanup. At the same time, some important structural refactorings happened directly inside **PR #306** during implementation, so those should also be included because they represent real improvements to the internal design of the codebase.
 
-In `schedule.tsx`, helper methods were separated from the main screen logic. This is a clear example of **Extract Method** refactoring because logic that was previously mixed into the screen component was moved into dedicated functions with more specific responsibilities. This made the main screen easier to read and reduced cognitive complexity.
+The implementation PR **#306** contains three meaningful refactorings. First, `InfoModal` was extracted into its own component, which is a clear **Extract Component** refactoring because it separates a UI concern from a larger file and makes the code easier to reuse and maintain. Second, duplicated CSS was removed from `poi.tsx`, which reduced repetition and improved readability. Third, `POIContext` was moved into its own file, which improved separation of concerns by isolating shared POI state management from the surrounding feature code.
 
-Sprint 6 also extracted multiple UI sections from `schedule.tsx` into smaller subcomponents. This is a strong example of **Extract Component** refactoring because it reduced the amount of mixed layout and behavior inside a single large screen file. As a result, the screen became more modular and easier to maintain.
-
-Another important Sprint 6 refactoring involved moving next-class direction behavior into a dedicated hook and service-level helpers. The hook grouped state-related logic, while the service handled reusable decision logic. This improved separation of concerns by keeping business logic outside the main UI layer.
-
-In `IndoorMapContext.tsx`, the extraction of `collectRoomPrefixMatches` is a textbook **Extract Method** refactoring. Instead of leaving all room-suggestion logic inside one larger function, the prefix-matching logic was isolated into a helper. This reduced cognitive complexity and made the code easier to understand and maintain.
-
-Sprint 6 also included smaller but valuable refactorings in `moderator.tsx` and `schedule.test.tsx`. The asynchronous analytics flow was moved into `captureSessionEvent`, and the schedule save-flow test was rewritten so it waits for the correct UI state before performing actions and assertions. These changes improved readability and robustness without changing the intended behavior.
+The dedicated Sprint 6 fix PR, **PR #348**, focused on maintainability cleanup after implementation. In `moderator.tsx`, the asynchronous analytics logic was extracted into `captureSessionEvent`, which reduced complexity and made the code easier to follow. In `schedule.test.tsx`, the save-flow test was cleaned up so it waits for the correct UI state before actions and assertions, improving readability and reducing brittleness.
 
 ### Sprint 6 Summary
 
 Sprint 6 focused on:
-- extracting helper methods from large screen logic,
-- extracting reusable UI sections into subcomponents,
-- separating business logic into hooks and services,
-- reducing cognitive complexity,
-- and improving the structure and readability of test code.
-
+- extracting UI logic into dedicated components,
+- removing duplicated styling code,
+- moving shared context logic into its own file,
+- and then using the dedicated fix PR to further improve maintainability and test structure.
 
 ---
 
