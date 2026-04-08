@@ -2042,38 +2042,62 @@ Sprint 4 refactoring focused on cleaning up individual functions and reducing du
 
 ## Sprint 5 Refactorings
 
-| Refactoring Type | Link / PR |
+| Refactoring Type | Relevant GitHub Section |
 | :--- | :--- |
-| Simplify Conditional Logic | [PR #309 (Change 1)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/513a4b9bd06c32726659f18a17097316e1c7fd36) |
-| Reduce Cognitive Complexity | [PR #309 (Change 2)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/fe8a5eaff4d8425c3ce40c39a56a688e432900a1) |
-| Improve Code Readability & Structure | [PR #309 (Change 3)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/309/changes/93955214a2d4140d762f62e6740584e5d9f142e7) |
+| Extract Component / Extract Method | [CrossBuildingBanner](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L2414-L2479), [StoryModeSection](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L2567-L2624), [TransitionMarkerItem](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L2779-L2836), [RoomLabelsOverlay](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L2851-L2873), [RouteInfo](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L3011-L3050), [HighlightedRoomInfo](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L3083-L3137), [BottomInfoSection](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L3141-L3184) |
+| Hoist Function / Simplify Conditional Logic | [DirectionsHeader – imported shuttle helper usage](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/DirectionsHeader.tsx#L1190-L1254), [DirectionsHeader – `startDisplayValue` logic](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/DirectionsHeader.tsx#L1365-L1379) |
+| Improve Readability / Remove Unnecessary Assertions / Prefer Modern Collection Access | [StoryOutdoorMap – `.at(-1)` for end coordinate](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/StoryOutdoorMap.tsx#L904-L909), [crossBuildingRouteService – `.at(-1)` for path end node](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/services/crossBuildingRouteService.ts#L697-L717), [indoorGraphService – `.at(-1)` in centroid logic](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/services/indoorGraphService.ts#L1157-L1165), [IndoorMapView – safer optional access for room labels](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/components/IndoorMapView.tsx#L2907-L2937) |
 
 ### Explanation
 
-Sprint 5 refactoring focused on addressing SonarQube issues by improving code readability, reducing cognitive complexity, and simplifying conditional logic. Complex expressions were broken down into clearer structures, redundant or nested conditions were simplified, and overall code maintainability was improved. These changes ensure the codebase is easier to understand, test, and extend while aligning with clean code principles and static analysis standards.
+Sprint 5 refactoring mainly focused on resolving SonarQube maintainability issues by restructuring a large UI component and cleaning up smaller code smells.
 
-## Notes
+The most important refactoring was done in `IndoorMapView.tsx`, where several sections of rendering logic were extracted into smaller helper components such as `CrossBuildingBanner`, `StoryModeSection`, `TransitionMarkerItem`, `RoomLabelsOverlay`, `RouteInfo`, `HighlightedRoomInfo`, and `BottomInfoSection`. This is a strong example of **Extract Component** and **Extract Method** refactoring because responsibilities that were previously concentrated inside one large component were split into smaller, more focused units. As a result, the code became easier to read, easier to test, and easier to maintain.
 
-- All refactorings were performed **without changing external system behavior**  
-- Each refactoring is linked directly to its corresponding commit  
-- Refactoring types are based on recognized **refactoring catalogs**  
-- All changes were reviewed through the team’s **code review process**
+Another Sprint 5 refactoring improved `DirectionsHeader.tsx`. The shuttle-time logic was separated into a helper instead of being kept inline inside the component, and the `startDisplayValue` computation was rewritten in a clearer way. This is best described as **Hoist Function** and **Simplify Conditional Logic**, since the control flow became more explicit and the UI component became easier to follow.
+
+Sprint 5 also included smaller readability refactorings across multiple files. In files such as `StoryOutdoorMap.tsx`, `crossBuildingRouteService.ts`, and `indoorGraphService.ts`, older collection-access patterns were replaced with clearer `.at(-1)` usage. In `IndoorMapView.tsx`, optional access was also used more safely when working with nested room-label data. These changes did not alter the intended system behavior, but they improved consistency, safety, and internal code quality.
+
+### Sprint 5 Summary
+
+Sprint 5 focused on:
+- reducing cognitive complexity in a large UI component,
+- simplifying conditional logic,
+- and improving readability and safety in smaller utility and service files.
 
 ---
 
 ## Sprint 6 Refactorings
 
-| Refactoring Type | Link / PR |
+| Refactoring Type | Relevant GitHub Section |
 | :--- | :--- |
-| Reduce Cognitive Complexity | [PR #348 (Change 1)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-d0841dcf9976409f27fd81086cb262964f6a70d58dae86a0074c355367ffc98d) |
-| Improve Test Readability & Structure | [PR #348 (Change 2)](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/348/changes#diff-5c68092ce117d21cc3e9c37ea414625c16ccc0cd87102969a6551fef23734791) |
-| Readability & Structure | [PR #342](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342) |
-| Reduce Cognitive Complexity | [PR #344](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/344) |
-| Reduce Cognitive Complexity | [PR #342](https://github.com/Only-Raw-Data/soen390-only-raw-data/pull/342) |
+| Extract Method | [schedule.tsx – `getConnectButtonLabel`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/schedule.tsx#L3533-L3541), [schedule.tsx – `navigateScheduleToNextClassDirections`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/schedule.tsx#L3543-L3589) |
+| Extract Component | [schedule.tsx – `ScheduleWeekDaysHeader`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/schedule.tsx#L3591-L3622), [schedule.tsx – `ScheduleScreenBottomBar`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/schedule.tsx#L3673-L3716), [schedule.tsx – `ScheduleCalendarPickerModal`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/schedule.tsx#L3865-L3934) |
+| Extract Hook / Better Separation of Concerns | [useNextClassDirections hook](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/hooks/useNextClassDirections.ts#L548-L564), [nextClassDirectionsService – building resolution](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/services/nextClassDirectionsService.ts#L638-L683), [nextClassDirectionsService – state evaluation](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/services/nextClassDirectionsService.ts#L725-L825) |
+| Extract Method / Reduce Cognitive Complexity | [IndoorMapContext – `collectRoomPrefixMatches`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/context/IndoorMapContext.tsx#L2127-L2165), [IndoorMapContext – `getRoomSuggestions`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/context/IndoorMapContext.tsx#L2167-L2183) |
+| Extract Async Helper / Improve Test Readability | [moderator.tsx – `captureSessionEvent`](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/moderator.tsx#L690-L719), [schedule.test.tsx – save flow test waits and assertions](https://github.com/Only-Raw-Data/soen390-only-raw-data/blob/main/campus-guide/app/%28tabs%29/__tests__/schedule.test.tsx#L2843-L2899) |
 
 ### Explanation
 
-Sprint 6 refactoring focused on addressing SonarQube issues by improving test readability, and reducing cognitive complexity. The overall number of issues for this sprint was greatly reduced to the refactoring done in Sprint 5. However, some maintainability issues appeared where duplicated logic was extracted into methods to be reused in a specific component.
+Sprint 6 refactoring was more modular and targeted than Sprint 5. Instead of mainly restructuring one large component, Sprint 6 focused on splitting screen logic into helpers, components, hooks, and service-level functions.
+
+In `schedule.tsx`, helper methods such as `getConnectButtonLabel` and `navigateScheduleToNextClassDirections` were separated from the main screen logic. This is a clear example of **Extract Method** refactoring because procedural logic that was previously mixed into the screen component was moved into dedicated functions with specific responsibilities. This improves readability and makes the main component easier to understand.
+
+Sprint 6 also extracted multiple UI sections from `schedule.tsx`, including `ScheduleWeekDaysHeader`, `ScheduleScreenBottomBar`, and `ScheduleCalendarPickerModal`. This is a strong example of **Extract Component** refactoring. By separating UI sections into dedicated subcomponents, the schedule screen became more modular and less cognitively complex.
+
+Another important Sprint 6 refactoring involved moving next-class direction behavior into a dedicated hook and service-level helpers. The `useNextClassDirections` hook handles state-related logic, while `nextClassDirectionsService.ts` contains reusable logic such as building resolution and notification-threshold evaluation. This improved separation of concerns by keeping business logic outside the main UI layer.
+
+In `IndoorMapContext.tsx`, the introduction of `collectRoomPrefixMatches` is a textbook **Extract Method** refactoring. Instead of keeping all room-suggestion logic inside one larger function, the prefix-matching behavior was isolated into its own helper and then reused by `getRoomSuggestions`. This reduced cognitive complexity and made the matching logic easier to read and maintain.
+
+Sprint 6 also included a smaller but valid refactoring in `moderator.tsx`, where the asynchronous analytics logic was moved into `captureSessionEvent`. In addition, `schedule.test.tsx` was improved by restructuring the save-flow test so it waits for the UI to reach the correct state before firing actions and assertions. This improved readability and reduced brittleness in the tests without changing their intended purpose.
+
+### Sprint 6 Summary
+
+Sprint 6 focused on:
+- extracting helper methods from large screen logic,
+- extracting reusable UI sections into subcomponents,
+- separating business logic into hooks and services,
+- and reducing cognitive complexity in both production code and test code.
 
 
 ---
